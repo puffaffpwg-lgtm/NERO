@@ -1,0 +1,7 @@
+.discord-bot { width: 100%; color: var(--text); font-size: 16px; line-height: 1.7; margin-top: 20px; }
+.discord-bot p { color: var(--muted); }
+.discord-bot code { color: var(--ice); overflow-wrap: anywhere; }
+.discord-bot label { display: block; margin: 18px 0 8px; }
+.discord-bot input { width: 100%; }
+.discord-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.discord-bot + .discord-bot { margin-top: 32px; border-top: 1px solid var(--line); padding-top: 20px; }

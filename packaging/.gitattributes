@@ -1,0 +1,2 @@
+# Unified diff context lines intentionally contain the prefix space.
+audio-pyav-bootstrap.patch -whitespace

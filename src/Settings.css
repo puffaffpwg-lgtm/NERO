@@ -1,0 +1,16 @@
+.provider-settings { width: 100%; max-width: 800px; color: var(--text); font-size: 16px; line-height: 1.7; }
+.provider-settings > h2 { color: var(--purple); margin: 36px 0 16px; padding-top: 26px; border-top: 1px solid var(--line); }
+.provider-settings > p, .provider-settings form > p { color: var(--muted); }
+.provider-settings label { display: block; margin: 18px 0 8px; }
+.provider-settings input, .provider-settings select { width: 100%; }
+.provider-settings input[readonly] { color: var(--muted); cursor: default; }
+.provider-settings input[type="checkbox"] { width: auto; }
+.settings-note { color: var(--muted); font-size: 13px; }
+.provider-settings code { color: var(--ice); overflow-wrap: anywhere; }
+.settings-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.system-permissions { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; margin: 26px 0; }
+.system-permissions h2 { margin-top: 0; color: var(--purple); }
+.system-permissions p { color: var(--muted); font-size: 14px; }
+.system-permissions input[type="checkbox"] { width: auto; padding: 0; margin-right: 9px; }
+.system-permissions details { color: var(--muted); font-size: 13px; margin-top: 20px; }.system-permissions summary { cursor: pointer; }
+@media(max-width: 700px) { .system-permissions { padding: 16px; } }

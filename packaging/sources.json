@@ -1,0 +1,13 @@
+{
+  "python": {
+    "version": "3.12.16",
+    "url": "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz",
+    "sha256": "710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
+  },
+  "ffmpeg": {
+    "tag": "autobuild-2026-12-22-12-44",
+    "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-22-12-44/ffmpeg-n8.1.4-43-gfc652537fd-win64-lgpl-shared-8.1.zip",
+    "sha256": "19bcd5be9beb28c6dc9574bf9305c69132b265c23105ad576f5e7e4e95d4883f",
+    "variant": "lgpl-shared"
+  }
+}

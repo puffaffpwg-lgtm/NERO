@@ -1,0 +1,14 @@
+{
+  "ctranslate2": {
+    "url": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/v4.9.4/LICENSE",
+    "sha256": "54aa79d9fe3c09e67a16dcd95b9e88676405a6ec174efda31036983cf7672ecb"
+  },
+  "tokenizers": {
+    "url": "https://raw.githubusercontent.com/huggingface/tokenizers/v0.23.3/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "davey": {
+    "url": "https://raw.githubusercontent.com/Snazzah/davey/py-0.2.1/LICENSE",
+    "sha256": "90760006b6e6c76a67476de39bee25e42e584679eac5d608765355d5d54e8afa"
+  }
+}

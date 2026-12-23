@@ -1,0 +1,8 @@
+faster-whisper==1.2.1
+# faster-whisper 1.2.1 uses av.open(..., metadata_errors=...) removed in PyAV 19.
+av==15.1.0
+fastapi==0.115.12
+uvicorn==0.34.2
+httpx==0.28.1
+pytest==8.3.5
+webrtcvad-wheels==2.0.14.post1

@@ -1,0 +1,5004 @@
+{
+  "schema": 1,
+  "baseline": "22c4c17",
+  "redistribution_ready": false,
+  "archives": [
+    {
+      "id": "2f7b0b5be16c03a1",
+      "label": "NERO Cargo: alloc-stdlib 0.3.0",
+      "url": "https://static.crates.io/crates/alloc-stdlib/alloc-stdlib-0.3.0.crate",
+      "sha256": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 6922,
+      "local_file": "2f7b0b5be16c03a1.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "1ca808470fd59113"
+      ],
+      "component": {
+        "name": "alloc-stdlib",
+        "version": "0.3.0",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/dropbox/rust-alloc-no-stdlib"
+      }
+    },
+    {
+      "id": "9d60bf6c05d320cb",
+      "label": "NERO Cargo: cssparser 0.38.0",
+      "url": "https://static.crates.io/crates/cssparser/cssparser-0.38.0.crate",
+      "sha256": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 57272,
+      "local_file": "9d60bf6c05d320cb.source",
+      "notices": [
+        {
+          "path": "cssparser-0.38.0/LICENSE",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "cssparser",
+        "version": "0.38.0",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/servo/rust-cssparser"
+      }
+    },
+    {
+      "id": "564b18fb93b61ed6",
+      "label": "NERO Cargo: cssparser-macros 0.7.1",
+      "url": "https://static.crates.io/crates/cssparser-macros/cssparser-macros-0.7.1.crate",
+      "sha256": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 8197,
+      "local_file": "564b18fb93b61ed6.source",
+      "notices": [
+        {
+          "path": "cssparser-macros-0.7.1/LICENSE",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "cssparser-macros",
+        "version": "0.7.1",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/servo/rust-cssparser"
+      }
+    },
+    {
+      "id": "6fa2e5e1e9793fbb",
+      "label": "NERO Cargo: dtoa-short 0.3.5",
+      "url": "https://static.crates.io/crates/dtoa-short/dtoa-short-0.3.5.crate",
+      "sha256": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 8287,
+      "local_file": "6fa2e5e1e9793fbb.source",
+      "notices": [
+        {
+          "path": "dtoa-short-0.3.5/LICENSE",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "dtoa-short",
+        "version": "0.3.5",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/upsuper/dtoa-short"
+      }
+    },
+    {
+      "id": "1b07b53b25f8a0f2",
+      "label": "NERO Cargo: option-ext 0.2.0",
+      "url": "https://static.crates.io/crates/option-ext/option-ext-0.2.0.crate",
+      "sha256": "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 7345,
+      "local_file": "1b07b53b25f8a0f2.source",
+      "notices": [
+        {
+          "path": "option-ext-0.2.0/LICENSE.txt",
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "option-ext",
+        "version": "0.2.0",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/soc/option-ext.git"
+      }
+    },
+    {
+      "id": "49d8fd19203ff8e4",
+      "label": "NERO Cargo: plist 1.10.5",
+      "url": "https://static.crates.io/crates/plist/plist-1.10.5.crate",
+      "sha256": "cb7a42747bbcc4374e6922a15040dccacf720e4ce48a77e668f7116b9aa19a0a",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 65513,
+      "local_file": "49d8fd19203ff8e4.source",
+      "notices": [
+        {
+          "path": "plist-1.10.5/LICENCE",
+          "sha256": "5b0ae40d1a35f7ae6591a28e44771240e6a88cb03a66c9189a45b9681639b466"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "plist",
+        "version": "1.10.5",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/ebarnard/rust-plist/"
+      }
+    },
+    {
+      "id": "f299c65370d843ef",
+      "label": "NERO Cargo: selectors 0.41.0",
+      "url": "https://static.crates.io/crates/selectors/selectors-0.41.0.crate",
+      "sha256": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 69626,
+      "local_file": "f299c65370d843ef.source",
+      "notices": [],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "selectors",
+        "version": "0.41.0",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/servo/stylo"
+      }
+    },
+    {
+      "id": "44e6e6859f414761",
+      "label": "NERO Cargo: tauri-plugin 2.8.1",
+      "url": "https://static.crates.io/crates/tauri-plugin/tauri-plugin-2.8.1.crate",
+      "sha256": "c458aa06455c8fe2a142e696b736e329ea8c79c4a9663a8f828aa379c9e323ff",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 21604,
+      "local_file": "44e6e6859f414761.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "04973e9ca920d184",
+        "6d8ad4e370f3772c",
+        "a4a18ad4cd485d85"
+      ],
+      "component": {
+        "name": "tauri-plugin",
+        "version": "2.8.1",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/tauri-apps/tauri"
+      }
+    },
+    {
+      "id": "324e9caa4de70dbb",
+      "label": "NERO Cargo: webview2-com 0.39.1",
+      "url": "https://static.crates.io/crates/webview2-com/webview2-com-0.39.1.crate",
+      "sha256": "3f89fca7a704cee10dcb3654c1dbb8941d1783132f1917358af75bec37a7d7e6",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 19283,
+      "local_file": "324e9caa4de70dbb.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "f0e3df9e4c2d4d1a"
+      ],
+      "component": {
+        "name": "webview2-com",
+        "version": "0.39.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/wravery/webview2-rs"
+      }
+    },
+    {
+      "id": "f295f3c139e440ed",
+      "label": "NERO Cargo: webview2-com-macros 0.8.1",
+      "url": "https://static.crates.io/crates/webview2-com-macros/webview2-com-macros-0.8.1.crate",
+      "sha256": "67a921c1b6914c367b2b823cd4cde6f96beec77d30a939c8199bb377cf9b9b54",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 3416,
+      "local_file": "f295f3c139e440ed.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "6e0b3b085a2bb182"
+      ],
+      "component": {
+        "name": "webview2-com-macros",
+        "version": "0.8.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/wravery/webview2-rs"
+      }
+    },
+    {
+      "id": "11ea728a23e4e547",
+      "label": "NERO Cargo: webview2-com-sys 0.39.1",
+      "url": "https://static.crates.io/crates/webview2-com-sys/webview2-com-sys-0.39.1.crate",
+      "sha256": "b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb",
+      "relation": "exact crate source from NERO Cargo.lock",
+      "bytes": 5768930,
+      "local_file": "11ea728a23e4e547.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "f0e3df9e4c2d4d1a"
+      ],
+      "component": {
+        "name": "webview2-com-sys",
+        "version": "0.39.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/wravery/webview2-rs"
+      }
+    },
+    {
+      "id": "18add3019332df92",
+      "label": "PyAV FFmpeg base 7.1.1",
+      "url": "https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz",
+      "sha256": "733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1",
+      "relation": "base source; requires recorded PyAV patches and dependencies",
+      "bytes": 11019500,
+      "local_file": "18add3019332df92.source",
+      "notices": [
+        {
+          "path": "ffmpeg-7.1.1/COPYING.LGPLv2.1",
+          "sha256": "b634ab5640e258563c536e658cad87080553df6f34f62269a21d554844e58bfe"
+        },
+        {
+          "path": "ffmpeg-7.1.1/COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "path": "ffmpeg-7.1.1/COPYING.LGPLv3",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "path": "ffmpeg-7.1.1/COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "path": "ffmpeg-7.1.1/doc/authors.texi",
+          "sha256": "fb5fac6dd8f7474033e933814491a8297d8723c52be4dcbcc82eef9c4f008dd2"
+        },
+        {
+          "path": "ffmpeg-7.1.1/LICENSE.md",
+          "sha256": "cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2"
+        }
+      ],
+      "supplemental_notice_ids": []
+    },
+    {
+      "id": "2b11f4a29d195248",
+      "label": "PyAV vendor recipes/patches 7.1.1-6",
+      "url": "https://codeload.github.com/PyAV-Org/pyav-ffmpeg/tar.gz/f665a9654da201e8d5c9ec2b7597ae90fbdedba5",
+      "sha256": "32383b593b2b069c7c12e5d9fe3e7612b014feb33b8ebd31b2cd1176a6ac5ec3",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 16612,
+      "local_file": "2b11f4a29d195248.source",
+      "notices": [],
+      "supplemental_notice_ids": []
+    },
+    {
+      "id": "73f2f6cd641cc8a4",
+      "label": "PyAV wrapper 15.1.0",
+      "url": "https://codeload.github.com/PyAV-Org/PyAV/tar.gz/e3f2efd85e8c36c1f7b1a14660e05b5c7909a6e6",
+      "sha256": "602d43556a77a14e70fe2cf06f2af8d34b8e13f97fff66ff485df41545814433",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 199397,
+      "local_file": "73f2f6cd641cc8a4.source",
+      "notices": [
+        {
+          "path": "PyAV-e3f2efd85e8c36c1f7b1a14660e05b5c7909a6e6/AUTHORS.py",
+          "sha256": "b1a9d3ec0d96a0f4de56e175658f7da2e086dde8fcfc9671289ae4c166ecbe95"
+        },
+        {
+          "path": "PyAV-e3f2efd85e8c36c1f7b1a14660e05b5c7909a6e6/AUTHORS.rst",
+          "sha256": "779de255faa63bb828d78d32d221e921318d7cec466af86d07ff1e70fd8f12e0"
+        },
+        {
+          "path": "PyAV-e3f2efd85e8c36c1f7b1a14660e05b5c7909a6e6/LICENSE.txt",
+          "sha256": "76af0461ffb92e19f1c14449e95557d83a2dfaa1baf202d49e5f1d8746c0da19"
+        },
+        {
+          "path": "PyAV-e3f2efd85e8c36c1f7b1a14660e05b5c7909a6e6/docs/development/license.rst",
+          "sha256": "ba3461d6e2fb2f6641e2bf5f111716a2fb1e0e420788f96e3eb4ec005e68e296"
+        }
+      ],
+      "supplemental_notice_ids": []
+    },
+    {
+      "id": "64e79c7e110fa497",
+      "label": "Standalone FFmpeg base source",
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/fc652537fd46691a7f29c9dcd2de4aaca45cec6f",
+      "sha256": "b16bb2c2a0affb8d50051d928d151b2879312e13a81f8fa3943b48fffdfcc56c",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 16986708,
+      "local_file": "64e79c7e110fa497.source",
+      "notices": [
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.LGPLv3",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/doc/authors.texi",
+          "sha256": "fb5fac6dd8f7474033e933814491a8297d8723c52be4dcbcc82eef9c4f008dd2"
+        }
+      ],
+      "supplemental_notice_ids": []
+    },
+    {
+      "id": "b51d18a00216a354",
+      "label": "Standalone FFmpeg build recipes",
+      "url": "https://codeload.github.com/FFmpeg-Builds/FFmpeg-Builds/tar.gz/ffcad35d070bd4931eca7d11357d5bf17a106f5a",
+      "sha256": "2ce0c13f725354eac646664aad24fec389b70054fb354da8a0c93a7ec65cb810",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 128575,
+      "local_file": "b51d18a00216a354.source",
+      "notices": [
+        {
+          "path": "FFmpeg-Builds-ffcad35d070bd4931eca7d11357d5bf17a106f5a/LICENSE",
+          "sha256": "3a8df6889e4d5487b75f58326ef816df31ea49649d8f7146efda860b8167a964"
+        }
+      ],
+      "supplemental_notice_ids": []
+    },
+    {
+      "id": "4e7d395cf4d6624f",
+      "label": "davey required: aead 0.5.2",
+      "url": "https://static.crates.io/crates/aead/aead-0.5.2.crate",
+      "sha256": "d122413f284cf2d62fb1b7db97e02edb8cda96d769b16e443a4f6195e35662b0",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15509,
+      "local_file": "4e7d395cf4d6624f.source",
+      "notices": [
+        {
+          "path": "aead-0.5.2/LICENSE-APACHE",
+          "sha256": "b1cf9a3333ca78152b859012cd4a804156e5243e9ca20ad1df7327ba5ea7405c"
+        },
+        {
+          "path": "aead-0.5.2/LICENSE-MIT",
+          "sha256": "949ab7b3e7140fee216f06fe3a2bd67d68dd511f8ea73c1e01c98cb348e9c8ae"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "aead",
+        "version": "0.5.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/traits"
+      }
+    },
+    {
+      "id": "3c31b37b0b4c3020",
+      "label": "davey required: aes 0.8.4",
+      "url": "https://static.crates.io/crates/aes/aes-0.8.4.crate",
+      "sha256": "b169f7a6d4742236a0a00c541b845991d0ac43e546831af1249753ab4c3aa3a0",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 124812,
+      "local_file": "3c31b37b0b4c3020.source",
+      "notices": [
+        {
+          "path": "aes-0.8.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "aes-0.8.4/LICENSE-MIT",
+          "sha256": "f7e8ab639afef15573680c97f796166835cbeb3865175882fea41c60d106b733"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "aes",
+        "version": "0.8.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/block-ciphers"
+      }
+    },
+    {
+      "id": "f8ec852398cf7cfc",
+      "label": "davey required: aes-gcm 0.10.3",
+      "url": "https://static.crates.io/crates/aes-gcm/aes-gcm-0.10.3.crate",
+      "sha256": "831010a0f742e1209b3bcea8fab6a8e149051ba6099432c8cb2cc117dec3ead1",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 148991,
+      "local_file": "f8ec852398cf7cfc.source",
+      "notices": [
+        {
+          "path": "aes-gcm-0.10.3/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "aes-gcm-0.10.3/LICENSE-MIT",
+          "sha256": "3c0dfa33fd2e6976038555b52095699452653b1fcabe113074f14e0848a6b11e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "aes-gcm",
+        "version": "0.10.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/AEADs"
+      }
+    },
+    {
+      "id": "b5be524e058bbe7e",
+      "label": "davey required: base16ct 0.2.0",
+      "url": "https://static.crates.io/crates/base16ct/base16ct-0.2.0.crate",
+      "sha256": "4c7f02d4ea65f2c1853089ffd8d2787bdbc63de2f0d29dedbcf8ccdfa0ccd4cf",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 10240,
+      "local_file": "b5be524e058bbe7e.source",
+      "notices": [
+        {
+          "path": "base16ct-0.2.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "base16ct-0.2.0/LICENSE-MIT",
+          "sha256": "0aa8963e105e8b6e02f634484145d4e5b0f42d0a6dd05c16f8148f033383adef"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "base16ct",
+        "version": "0.2.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/base16ct"
+      }
+    },
+    {
+      "id": "4eaf4a3b14ecb630",
+      "label": "davey required: base64ct 1.8.3",
+      "url": "https://static.crates.io/crates/base64ct/base64ct-1.8.3.crate",
+      "sha256": "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 32227,
+      "local_file": "4eaf4a3b14ecb630.source",
+      "notices": [
+        {
+          "path": "base64ct-1.8.3/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "base64ct-1.8.3/LICENSE-MIT",
+          "sha256": "2d1c57bff28344b9e698f51063bc8509799cc4c99a4e0cf2aa3f7e7c3e1f9a9d"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "base64ct",
+        "version": "1.8.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats"
+      }
+    },
+    {
+      "id": "db4d06b73aa1f59c",
+      "label": "davey required: bitflags 2.11.0",
+      "url": "https://static.crates.io/crates/bitflags/bitflags-2.11.0.crate",
+      "sha256": "843867be96c8daad0d758b57df9392b6d8d271134fce549de6ce169ff98a92af",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 48906,
+      "local_file": "db4d06b73aa1f59c.source",
+      "notices": [
+        {
+          "path": "bitflags-2.11.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "bitflags-2.11.0/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "bitflags",
+        "version": "2.11.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/bitflags/bitflags"
+      }
+    },
+    {
+      "id": "b9ec54463e46f52c",
+      "label": "davey required: block-buffer 0.10.4",
+      "url": "https://static.crates.io/crates/block-buffer/block-buffer-0.10.4.crate",
+      "sha256": "3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 10538,
+      "local_file": "b9ec54463e46f52c.source",
+      "notices": [
+        {
+          "path": "block-buffer-0.10.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "block-buffer-0.10.4/LICENSE-MIT",
+          "sha256": "d5c22aa3118d240e877ad41c5d9fa232f9c77d757d4aac0c2f943afc0a95e0ef"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "block-buffer",
+        "version": "0.10.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/utils"
+      }
+    },
+    {
+      "id": "9d0c4891fde11e12",
+      "label": "davey required: cfg-if 1.0.4",
+      "url": "https://static.crates.io/crates/cfg-if/cfg-if-1.0.4.crate",
+      "sha256": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9360,
+      "local_file": "9d0c4891fde11e12.source",
+      "notices": [
+        {
+          "path": "cfg-if-1.0.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "cfg-if-1.0.4/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "cfg-if",
+        "version": "1.0.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/cfg-if"
+      }
+    },
+    {
+      "id": "f1611c26e2cde03d",
+      "label": "davey required: chacha20 0.9.1",
+      "url": "https://static.crates.io/crates/chacha20/chacha20-0.9.1.crate",
+      "sha256": "c3613f74bd2eac03dad61bd53dbe620703d4371614fe0bc3b9f04dd36fe4e818",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 23424,
+      "local_file": "f1611c26e2cde03d.source",
+      "notices": [
+        {
+          "path": "chacha20-0.9.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "chacha20-0.9.1/LICENSE-MIT",
+          "sha256": "b6f6f01b03ee7e93c0ae96d62ed39527e98a120fb951afc9de456a741ef3f204"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "chacha20",
+        "version": "0.9.1",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/stream-ciphers"
+      }
+    },
+    {
+      "id": "b257475308d3cdb6",
+      "label": "davey required: chacha20poly1305 0.10.1",
+      "url": "https://static.crates.io/crates/chacha20poly1305/chacha20poly1305-0.10.1.crate",
+      "sha256": "10cd79432192d1c0f4e1a0fef9527696cc039165d729fb41b3f4f4f354c2dc35",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 68485,
+      "local_file": "b257475308d3cdb6.source",
+      "notices": [
+        {
+          "path": "chacha20poly1305-0.10.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "chacha20poly1305-0.10.1/LICENSE-MIT",
+          "sha256": "3c0dfa33fd2e6976038555b52095699452653b1fcabe113074f14e0848a6b11e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "chacha20poly1305",
+        "version": "0.10.1",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/AEADs/tree/master/chacha20poly1305"
+      }
+    },
+    {
+      "id": "885c8cdf9d7ae961",
+      "label": "davey required: cipher 0.4.4",
+      "url": "https://static.crates.io/crates/cipher/cipher-0.4.4.crate",
+      "sha256": "773f3b9af64447d2ce9850330c473515014aa235e6a783b02db81ff39e4a3dad",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 19073,
+      "local_file": "885c8cdf9d7ae961.source",
+      "notices": [
+        {
+          "path": "cipher-0.4.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "cipher-0.4.4/LICENSE-MIT",
+          "sha256": "5c7bd92d1f096f12203dc1b601e3cb17484fa1b023e30b6b8edcc80e416237ec"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "cipher",
+        "version": "0.4.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/traits"
+      }
+    },
+    {
+      "id": "a49d462761677fe7",
+      "label": "davey required: const-oid 0.9.6",
+      "url": "https://static.crates.io/crates/const-oid/const-oid-0.9.6.crate",
+      "sha256": "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 45382,
+      "local_file": "a49d462761677fe7.source",
+      "notices": [
+        {
+          "path": "const-oid-0.9.6/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "const-oid-0.9.6/LICENSE-MIT",
+          "sha256": "bada9e7ed8dc00d63502053c455d7c8d7575dfb7e8277a2a832531844d900682"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "const-oid",
+        "version": "0.9.6",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/const-oid"
+      }
+    },
+    {
+      "id": "ed74436cc282b442",
+      "label": "davey required: convert_case 0.11.0",
+      "url": "https://static.crates.io/crates/convert_case/convert_case-0.11.0.crate",
+      "sha256": "affbf0190ed2caf063e3def54ff444b449371d55c58e513a95ab98eca50adb49",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 31545,
+      "local_file": "ed74436cc282b442.source",
+      "notices": [
+        {
+          "path": "convert_case-0.11.0/LICENSE",
+          "sha256": "aed7b1758e35afa0cd0fde059d61950747ca11cd0e5e169cb21c11608daed772"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "convert_case",
+        "version": "0.11.0",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/rutrum/convert-case"
+      }
+    },
+    {
+      "id": "9a5a9da22000236a",
+      "label": "davey required: cpufeatures 0.2.17",
+      "url": "https://static.crates.io/crates/cpufeatures/cpufeatures-0.2.17.crate",
+      "sha256": "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 13466,
+      "local_file": "9a5a9da22000236a.source",
+      "notices": [
+        {
+          "path": "cpufeatures-0.2.17/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "cpufeatures-0.2.17/LICENSE-MIT",
+          "sha256": "ae9baa7beea910273c2f384c2a6b721fb7bd02bda3436074a1072e4ee689f985"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "cpufeatures",
+        "version": "0.2.17",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/utils"
+      }
+    },
+    {
+      "id": "e6f5fb569642bb9f",
+      "label": "davey required: crossbeam-deque 0.8.6",
+      "url": "https://static.crates.io/crates/crossbeam-deque/crossbeam-deque-0.8.6.crate",
+      "sha256": "9dd111b7b7f7d55b72c0a6ae361660ee5853c9af73f70c3c2ef6858b950e2e51",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 22471,
+      "local_file": "e6f5fb569642bb9f.source",
+      "notices": [
+        {
+          "path": "crossbeam-deque-0.8.6/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "crossbeam-deque-0.8.6/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "crossbeam-deque",
+        "version": "0.8.6",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/crossbeam-rs/crossbeam"
+      }
+    },
+    {
+      "id": "76ea80cf6c541edf",
+      "label": "davey required: crossbeam-epoch 0.9.18",
+      "url": "https://static.crates.io/crates/crossbeam-epoch/crossbeam-epoch-0.9.18.crate",
+      "sha256": "5b82ac4a3c2ca9c3460964f020e1402edd5753411d7737aa39c3714ad1b5420e",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 46875,
+      "local_file": "76ea80cf6c541edf.source",
+      "notices": [
+        {
+          "path": "crossbeam-epoch-0.9.18/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "crossbeam-epoch-0.9.18/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "crossbeam-epoch",
+        "version": "0.9.18",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/crossbeam-rs/crossbeam"
+      }
+    },
+    {
+      "id": "7b7b5299d872e880",
+      "label": "davey required: crossbeam-utils 0.8.21",
+      "url": "https://static.crates.io/crates/crossbeam-utils/crossbeam-utils-0.8.21.crate",
+      "sha256": "d0a5c400df2834b80a4c3327b3aad3a4c4cd4de0629063962b03235697506a28",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 42691,
+      "local_file": "7b7b5299d872e880.source",
+      "notices": [
+        {
+          "path": "crossbeam-utils-0.8.21/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "crossbeam-utils-0.8.21/LICENSE-MIT",
+          "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "crossbeam-utils",
+        "version": "0.8.21",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/crossbeam-rs/crossbeam"
+      }
+    },
+    {
+      "id": "bf63f4d205f63e27",
+      "label": "davey required: crypto-bigint 0.5.5",
+      "url": "https://static.crates.io/crates/crypto-bigint/crypto-bigint-0.5.5.crate",
+      "sha256": "0dc92fb57ca44df6db8059111ab3af99a63d5d0f8375d9972e319a379c6bab76",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 83384,
+      "local_file": "bf63f4d205f63e27.source",
+      "notices": [
+        {
+          "path": "crypto-bigint-0.5.5/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "crypto-bigint-0.5.5/LICENSE-MIT",
+          "sha256": "90c503b61dee04e1449c323ec34c229dfb68d7adcb96c7e140ee55f70fce2d8e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "crypto-bigint",
+        "version": "0.5.5",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/crypto-bigint"
+      }
+    },
+    {
+      "id": "76eb28d7e86c802f",
+      "label": "davey required: crypto-common 0.1.7",
+      "url": "https://static.crates.io/crates/crypto-common/crypto-common-0.1.7.crate",
+      "sha256": "78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9619,
+      "local_file": "76eb28d7e86c802f.source",
+      "notices": [
+        {
+          "path": "crypto-common-0.1.7/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "crypto-common-0.1.7/LICENSE-MIT",
+          "sha256": "3521672491a3479422d5fe1aca6645dd2984090f85da6e5205abfb18fb7a6897"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "crypto-common",
+        "version": "0.1.7",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/traits"
+      }
+    },
+    {
+      "id": "7dac4b2f8fd0e7c2",
+      "label": "davey required: ctor 0.8.0",
+      "url": "https://static.crates.io/crates/ctor/ctor-0.8.0.crate",
+      "sha256": "352d39c2f7bef1d6ad73db6f5160efcaed66d94ef8c6c573a8410c00bf909a98",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15646,
+      "local_file": "7dac4b2f8fd0e7c2.source",
+      "notices": [
+        {
+          "path": "ctor-0.8.0/LICENSE-APACHE",
+          "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae"
+        },
+        {
+          "path": "ctor-0.8.0/LICENSE-MIT",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ctor",
+        "version": "0.8.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/mmastrac/rust-ctor"
+      }
+    },
+    {
+      "id": "24c44430b5b1ecd6",
+      "label": "davey required: ctor-proc-macro 0.0.7",
+      "url": "https://static.crates.io/crates/ctor-proc-macro/ctor-proc-macro-0.0.7.crate",
+      "sha256": "52560adf09603e58c9a7ee1fe1dcb95a16927b17c127f0ac02d6e768a0e25bc1",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6462,
+      "local_file": "24c44430b5b1ecd6.source",
+      "notices": [
+        {
+          "path": "ctor-proc-macro-0.0.7/LICENSE-APACHE",
+          "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae"
+        },
+        {
+          "path": "ctor-proc-macro-0.0.7/LICENSE-MIT",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ctor-proc-macro",
+        "version": "0.0.7",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/mmastrac/rust-ctor"
+      }
+    },
+    {
+      "id": "280dc0270e14b585",
+      "label": "davey required: ctr 0.9.2",
+      "url": "https://static.crates.io/crates/ctr/ctr-0.9.2.crate",
+      "sha256": "0369ee1ad671834580515889b80f2ea915f23b8be8d0daa4bbaf2ac5c7590835",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18344,
+      "local_file": "280dc0270e14b585.source",
+      "notices": [
+        {
+          "path": "ctr-0.9.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "ctr-0.9.2/LICENSE-MIT",
+          "sha256": "63af4bea227c94d021e99427f6ca3a4b8efddadcca93ab6130f708cf6138cf68"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ctr",
+        "version": "0.9.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/block-modes"
+      }
+    },
+    {
+      "id": "6c3f01bb3495bcf6",
+      "label": "davey required: curve25519-dalek 4.1.3",
+      "url": "https://static.crates.io/crates/curve25519-dalek/curve25519-dalek-4.1.3.crate",
+      "sha256": "97fb8b7c4503de7d6ae7b42ab72a5a59857b4c937ec27a3d4539dba95b5ab2be",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 306017,
+      "local_file": "6c3f01bb3495bcf6.source",
+      "notices": [
+        {
+          "path": "curve25519-dalek-4.1.3/LICENSE",
+          "sha256": "cca0bd3c4fcdba74145ef9d49c62337e2c9fbf9368288f11d0547f1b0273219f"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "curve25519-dalek",
+        "version": "4.1.3",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek"
+      }
+    },
+    {
+      "id": "864df0f3c00607cc",
+      "label": "davey required: curve25519-dalek-derive 0.1.1",
+      "url": "https://static.crates.io/crates/curve25519-dalek-derive/curve25519-dalek-derive-0.1.1.crate",
+      "sha256": "f46882e17999c6cc590af592290432be3bce0428cb0d5f8b6715e4dc7b383eb3",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11723,
+      "local_file": "864df0f3c00607cc.source",
+      "notices": [
+        {
+          "path": "curve25519-dalek-derive-0.1.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "curve25519-dalek-derive-0.1.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "curve25519-dalek-derive",
+        "version": "0.1.1",
+        "declared_spdx": "MIT/Apache-2.0",
+        "repository": "https://github.com/dalek-cryptography/curve25519-dalek"
+      }
+    },
+    {
+      "id": "23322ff32f747490",
+      "label": "davey required: der 0.7.10",
+      "url": "https://static.crates.io/crates/der/der-0.7.10.crate",
+      "sha256": "e7c1832837b905bbfb5101e07cc24c8deddf52f93225eee6ead5f4d63d53ddcb",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 90111,
+      "local_file": "23322ff32f747490.source",
+      "notices": [
+        {
+          "path": "der-0.7.10/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "der-0.7.10/LICENSE-MIT",
+          "sha256": "ad64fcb9589f162720f3cc5010ad76ca6ad3764e11861f9192c489df176bb71d"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "der",
+        "version": "0.7.10",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/der"
+      }
+    },
+    {
+      "id": "95b0c311e93cfe48",
+      "label": "davey required: digest 0.10.7",
+      "url": "https://static.crates.io/crates/digest/digest-0.10.7.crate",
+      "sha256": "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 19557,
+      "local_file": "95b0c311e93cfe48.source",
+      "notices": [
+        {
+          "path": "digest-0.10.7/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "digest-0.10.7/LICENSE-MIT",
+          "sha256": "9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "digest",
+        "version": "0.10.7",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/traits"
+      }
+    },
+    {
+      "id": "ab5ccae1ee7a3894",
+      "label": "davey required: dtor 0.3.0",
+      "url": "https://static.crates.io/crates/dtor/dtor-0.3.0.crate",
+      "sha256": "f1057d6c64987086ff8ed0fd3fbf377a6b7d205cc7715868cd401705f715cbe4",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 12595,
+      "local_file": "ab5ccae1ee7a3894.source",
+      "notices": [
+        {
+          "path": "dtor-0.3.0/LICENSE-APACHE",
+          "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae"
+        },
+        {
+          "path": "dtor-0.3.0/LICENSE-MIT",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "dtor",
+        "version": "0.3.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/mmastrac/rust-ctor"
+      }
+    },
+    {
+      "id": "eecff193c6794af7",
+      "label": "davey required: dtor-proc-macro 0.0.6",
+      "url": "https://static.crates.io/crates/dtor-proc-macro/dtor-proc-macro-0.0.6.crate",
+      "sha256": "f678cf4a922c215c63e0de95eb1ff08a958a81d47e485cf9da1e27bf6305cfa5",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6448,
+      "local_file": "eecff193c6794af7.source",
+      "notices": [
+        {
+          "path": "dtor-proc-macro-0.0.6/LICENSE-APACHE",
+          "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae"
+        },
+        {
+          "path": "dtor-proc-macro-0.0.6/LICENSE-MIT",
+          "sha256": "bccaa8b6c09f94e81f06696e179dbe058464bbdfbc823b6d49cada1d71e84ac3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "dtor-proc-macro",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/mmastrac/rust-ctor"
+      }
+    },
+    {
+      "id": "07399fe367a86a6f",
+      "label": "davey required: ecdsa 0.16.9",
+      "url": "https://static.crates.io/crates/ecdsa/ecdsa-0.16.9.crate",
+      "sha256": "ee27f32b5c5292967d2d4a9d7f1e0b0aed2c15daded5a60300e4abb9d8020bca",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 31406,
+      "local_file": "07399fe367a86a6f.source",
+      "notices": [
+        {
+          "path": "ecdsa-0.16.9/LICENSE-APACHE",
+          "sha256": "78779d420019e6b4630376af8e86b6b335ee8a2f89ede6e0411e0469a326aaa4"
+        },
+        {
+          "path": "ecdsa-0.16.9/LICENSE-MIT",
+          "sha256": "bdebaf9156a298f8fdab56dd26cb5144673de522d80f4c0d88e0039145f147f9"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ecdsa",
+        "version": "0.16.9",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/signatures/tree/master/ecdsa"
+      }
+    },
+    {
+      "id": "978c754a67a518fb",
+      "label": "davey required: ed25519 2.2.3",
+      "url": "https://static.crates.io/crates/ed25519/ed25519-2.2.3.crate",
+      "sha256": "115531babc129696a58c64a4fef0a8bf9e9698629fb97e9e40767d235cfbcd53",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 17802,
+      "local_file": "978c754a67a518fb.source",
+      "notices": [
+        {
+          "path": "ed25519-2.2.3/LICENSE-APACHE",
+          "sha256": "78779d420019e6b4630376af8e86b6b335ee8a2f89ede6e0411e0469a326aaa4"
+        },
+        {
+          "path": "ed25519-2.2.3/LICENSE-MIT",
+          "sha256": "b3470648aff02beb36d7a53240fc9260ed80ed93bd43bace6b67d7ef7336ee33"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ed25519",
+        "version": "2.2.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/signatures/tree/master/ed25519"
+      }
+    },
+    {
+      "id": "4d7f37f3e1e59d23",
+      "label": "davey required: ed25519-dalek 2.2.0",
+      "url": "https://static.crates.io/crates/ed25519-dalek/ed25519-dalek-2.2.0.crate",
+      "sha256": "70e796c081cee67dc755e1a36a0a172b897fab85fc3f6bc48307991f64e4eca9",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 98034,
+      "local_file": "4d7f37f3e1e59d23.source",
+      "notices": [
+        {
+          "path": "ed25519-dalek-2.2.0/LICENSE",
+          "sha256": "7a313964a6e050794d2ad57f4863c11f6bbe055c0ae6ce2cf3b9fc45150bada3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ed25519-dalek",
+        "version": "2.2.0",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek"
+      }
+    },
+    {
+      "id": "500dfa4b03836e88",
+      "label": "davey required: either 1.15.0",
+      "url": "https://static.crates.io/crates/either/either-1.15.0.crate",
+      "sha256": "48c757948c5ede0e46177b7add2e67155f70e33c07fea8284df6576da70b3719",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 20114,
+      "local_file": "500dfa4b03836e88.source",
+      "notices": [
+        {
+          "path": "either-1.15.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "either-1.15.0/LICENSE-MIT",
+          "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "either",
+        "version": "1.15.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rayon-rs/either"
+      }
+    },
+    {
+      "id": "09015f3129a5cca9",
+      "label": "davey required: elliptic-curve 0.13.8",
+      "url": "https://static.crates.io/crates/elliptic-curve/elliptic-curve-0.13.8.crate",
+      "sha256": "b5e6043086bf7973472e0c7dff2142ea0b680d30e18d9cc40f267efbf222bd47",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 63198,
+      "local_file": "09015f3129a5cca9.source",
+      "notices": [
+        {
+          "path": "elliptic-curve-0.13.8/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "elliptic-curve-0.13.8/LICENSE-MIT",
+          "sha256": "d27687b51f2874822c1530976b7e837eac4f308d94bf3dd42047011b7d437b47"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "elliptic-curve",
+        "version": "0.13.8",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/traits/tree/master/elliptic-curve"
+      }
+    },
+    {
+      "id": "765e363f211d2faa",
+      "label": "davey required: ff 0.13.1",
+      "url": "https://static.crates.io/crates/ff/ff-0.13.1.crate",
+      "sha256": "c0b50bfb653653f9ca9095b427bed08ab8d75a137839d9ad64eb11810d5b6393",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18607,
+      "local_file": "765e363f211d2faa.source",
+      "notices": [
+        {
+          "path": "ff-0.13.1/LICENSE-APACHE",
+          "sha256": "3708458dee7f359ac6c9c5558023ed481be87e5372c43ebd7f2ca7ad23c12026"
+        },
+        {
+          "path": "ff-0.13.1/LICENSE-MIT",
+          "sha256": "8d0c1d1d4b2bebf5b9211f0e883d5a482b7808f3ed31320da14ddee95811f4ef"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ff",
+        "version": "0.13.1",
+        "declared_spdx": "MIT/Apache-2.0",
+        "repository": "https://github.com/zkcrypto/ff"
+      }
+    },
+    {
+      "id": "6b338de34aea4079",
+      "label": "davey required: fluvio-wasm-timer 0.2.5",
+      "url": "https://static.crates.io/crates/fluvio-wasm-timer/fluvio-wasm-timer-0.2.5.crate",
+      "sha256": "b768c170dc045fa587a8f948c91f9bcfb87f774930477c6215addf54317f137f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 21709,
+      "local_file": "6b338de34aea4079.source",
+      "notices": [
+        {
+          "path": "fluvio-wasm-timer-0.2.5/LICENSE",
+          "sha256": "a6378a3bca9bc82f71accc7f6c45b765740c504f335a3c2cc8d8f442528995ec"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "fluvio-wasm-timer",
+        "version": "0.2.5",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/tomaka/wasm-timer"
+      }
+    },
+    {
+      "id": "4bfd99a41b985bb1",
+      "label": "davey required: futures 0.3.32",
+      "url": "https://static.crates.io/crates/futures/futures-0.3.32.crate",
+      "sha256": "8b147ee9d1f6d097cef9ce628cd2ee62288d963e16fb287bd9286455b241382d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 61234,
+      "local_file": "4bfd99a41b985bb1.source",
+      "notices": [
+        {
+          "path": "futures-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "08852c33c21f0591",
+      "label": "davey required: futures-channel 0.3.32",
+      "url": "https://static.crates.io/crates/futures-channel/futures-channel-0.3.32.crate",
+      "sha256": "07bbe89c50d7a535e539b8c17bc0b49bdb77747034daa8087407d655f3f7cc1d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 33213,
+      "local_file": "08852c33c21f0591.source",
+      "notices": [
+        {
+          "path": "futures-channel-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-channel-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-channel",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "47d6d34b7874608b",
+      "label": "davey required: futures-core 0.3.32",
+      "url": "https://static.crates.io/crates/futures-core/futures-core-0.3.32.crate",
+      "sha256": "7e3450815272ef58cec6d564423f6e755e25379b217b0bc688e295ba24df6b1d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 14684,
+      "local_file": "47d6d34b7874608b.source",
+      "notices": [
+        {
+          "path": "futures-core-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-core-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-core",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "c908142541eff181",
+      "label": "davey required: futures-executor 0.3.32",
+      "url": "https://static.crates.io/crates/futures-executor/futures-executor-0.3.32.crate",
+      "sha256": "baf29c38818342a3b26b5b923639e7b1f4a61fc5e76102d4b1981c6dc7a7579d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18581,
+      "local_file": "c908142541eff181.source",
+      "notices": [
+        {
+          "path": "futures-executor-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-executor-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-executor",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "701d58d975d8aa68",
+      "label": "davey required: futures-io 0.3.32",
+      "url": "https://static.crates.io/crates/futures-io/futures-io-0.3.32.crate",
+      "sha256": "cecba35d7ad927e23624b22ad55235f2239cfa44fd10428eecbeba6d6a717718",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9191,
+      "local_file": "701d58d975d8aa68.source",
+      "notices": [
+        {
+          "path": "futures-io-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-io-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-io",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "683c338da1034920",
+      "label": "davey required: futures-macro 0.3.32",
+      "url": "https://static.crates.io/crates/futures-macro/futures-macro-0.3.32.crate",
+      "sha256": "e835b70203e41293343137df5c0664546da5745f82ec9b84d40be8336958447b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11929,
+      "local_file": "683c338da1034920.source",
+      "notices": [
+        {
+          "path": "futures-macro-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-macro-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-macro",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "f38de940f6ff5e65",
+      "label": "davey required: futures-sink 0.3.32",
+      "url": "https://static.crates.io/crates/futures-sink/futures-sink-0.3.32.crate",
+      "sha256": "c39754e157331b013978ec91992bde1ac089843443c49cbc7f46150b0fad0893",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 8106,
+      "local_file": "f38de940f6ff5e65.source",
+      "notices": [
+        {
+          "path": "futures-sink-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-sink-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-sink",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "6ab7a01480bb8e7a",
+      "label": "davey required: futures-task 0.3.32",
+      "url": "https://static.crates.io/crates/futures-task/futures-task-0.3.32.crate",
+      "sha256": "037711b3d59c33004d3856fbdc83b99d4ff37a24768fa1be9ce3538a1cde4393",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11377,
+      "local_file": "6ab7a01480bb8e7a.source",
+      "notices": [
+        {
+          "path": "futures-task-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-task-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-task",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "1814c50968e17c8f",
+      "label": "davey required: futures-util 0.3.32",
+      "url": "https://static.crates.io/crates/futures-util/futures-util-0.3.32.crate",
+      "sha256": "389ca41296e6190b48053de0321d02a77f32f8a5d2461dd38762c0593805c6d6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 168797,
+      "local_file": "1814c50968e17c8f.source",
+      "notices": [
+        {
+          "path": "futures-util-0.3.32/LICENSE-APACHE",
+          "sha256": "275c491d6d1160553c32fd6127061d7f9606c3ea25abfad6ca3f6ed088785427"
+        },
+        {
+          "path": "futures-util-0.3.32/LICENSE-MIT",
+          "sha256": "6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "futures-util",
+        "version": "0.3.32",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/futures-rs"
+      }
+    },
+    {
+      "id": "c47ce3b400a5a370",
+      "label": "davey required: generic-array 0.14.7",
+      "url": "https://static.crates.io/crates/generic-array/generic-array-0.14.7.crate",
+      "sha256": "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15950,
+      "local_file": "c47ce3b400a5a370.source",
+      "notices": [
+        {
+          "path": "generic-array-0.14.7/LICENSE",
+          "sha256": "c09aae9d3c77b531f56351a9947bc7446511d6b025b3255312d3e3442a9a7583"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "generic-array",
+        "version": "0.14.7",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/fizyk20/generic-array.git"
+      }
+    },
+    {
+      "id": "cc41ae25c22a39f7",
+      "label": "davey required: getrandom 0.2.17",
+      "url": "https://static.crates.io/crates/getrandom/getrandom-0.2.17.crate",
+      "sha256": "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 40780,
+      "local_file": "cc41ae25c22a39f7.source",
+      "notices": [
+        {
+          "path": "getrandom-0.2.17/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        },
+        {
+          "path": "getrandom-0.2.17/LICENSE-MIT",
+          "sha256": "42fa16951ce7f24b5a467a40e5b449a1d41e662f97ca779864f053f39e097737"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "getrandom",
+        "version": "0.2.17",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/getrandom"
+      }
+    },
+    {
+      "id": "a7c4c31ecfad5b7a",
+      "label": "davey required: getrandom 0.3.4",
+      "url": "https://static.crates.io/crates/getrandom/getrandom-0.3.4.crate",
+      "sha256": "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 50932,
+      "local_file": "a7c4c31ecfad5b7a.source",
+      "notices": [
+        {
+          "path": "getrandom-0.3.4/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        },
+        {
+          "path": "getrandom-0.3.4/LICENSE-MIT",
+          "sha256": "29e9fe5074bd27e0e5d5d110394fbbcd841baee2651a3c4b4560a632702cede4"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "getrandom",
+        "version": "0.3.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/getrandom"
+      }
+    },
+    {
+      "id": "fbaf9a9cf71b37dd",
+      "label": "davey required: getrandom 0.4.2",
+      "url": "https://static.crates.io/crates/getrandom/getrandom-0.4.2.crate",
+      "sha256": "0de51e6874e94e7bf76d726fc5d13ba782deca734ff60d5bb2fb2607c7406555",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 53905,
+      "local_file": "fbaf9a9cf71b37dd.source",
+      "notices": [
+        {
+          "path": "getrandom-0.4.2/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        },
+        {
+          "path": "getrandom-0.4.2/LICENSE-MIT",
+          "sha256": "523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "getrandom",
+        "version": "0.4.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/getrandom"
+      }
+    },
+    {
+      "id": "59bb98aca60d4af8",
+      "label": "davey required: ghash 0.5.1",
+      "url": "https://static.crates.io/crates/ghash/ghash-0.5.1.crate",
+      "sha256": "f0d8a4362ccb29cb0b265253fb0a2728f592895ee6854fd9bc13f2ffda266ff1",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9482,
+      "local_file": "59bb98aca60d4af8.source",
+      "notices": [
+        {
+          "path": "ghash-0.5.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "ghash-0.5.1/LICENSE-MIT",
+          "sha256": "c0fabcc308b450cb6fe62c9f56fae6abbeb9768eb80d992484c857d744846c2e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ghash",
+        "version": "0.5.1",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/universal-hashes"
+      }
+    },
+    {
+      "id": "295504d13555a1a0",
+      "label": "davey required: group 0.13.0",
+      "url": "https://static.crates.io/crates/group/group-0.13.0.crate",
+      "sha256": "f0f9ef7462f7c099f518d754361858f86d8a07af53ba9af0fe635bbccb151a63",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16526,
+      "local_file": "295504d13555a1a0.source",
+      "notices": [
+        {
+          "path": "group-0.13.0/COPYRIGHT",
+          "sha256": "7429802d3e67e3308471b91fbea341e484c4e0a23d0fb230a8636c38184cec79"
+        },
+        {
+          "path": "group-0.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "group-0.13.0/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "group",
+        "version": "0.13.0",
+        "declared_spdx": "MIT/Apache-2.0",
+        "repository": "https://github.com/zkcrypto/group"
+      }
+    },
+    {
+      "id": "4b6f3a4b2641da5d",
+      "label": "davey required: hax-lib 0.3.6",
+      "url": "https://static.crates.io/crates/hax-lib/hax-lib-0.3.6.crate",
+      "sha256": "543f93241d32b3f00569201bfce9d7a93c92c6421b23c77864ac929dc947b9fc",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 200826,
+      "local_file": "4b6f3a4b2641da5d.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c0b6b2f4d9d64bfa"
+      ],
+      "component": {
+        "name": "hax-lib",
+        "version": "0.3.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/hacspec/hax"
+      }
+    },
+    {
+      "id": "8b641a00399857d2",
+      "label": "davey required: hax-lib-macros 0.3.6",
+      "url": "https://static.crates.io/crates/hax-lib-macros/hax-lib-macros-0.3.6.crate",
+      "sha256": "f8755751e760b11021765bb04cb4a6c4e24742688d9f3aa14c2079638f537b0f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 23550,
+      "local_file": "8b641a00399857d2.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c0b6b2f4d9d64bfa"
+      ],
+      "component": {
+        "name": "hax-lib-macros",
+        "version": "0.3.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/hacspec/hax"
+      }
+    },
+    {
+      "id": "4ba1edf3a2016e37",
+      "label": "davey required: heck 0.5.0",
+      "url": "https://static.crates.io/crates/heck/heck-0.5.0.crate",
+      "sha256": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11517,
+      "local_file": "4ba1edf3a2016e37.source",
+      "notices": [
+        {
+          "path": "heck-0.5.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "heck-0.5.0/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "heck",
+        "version": "0.5.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/withoutboats/heck"
+      }
+    },
+    {
+      "id": "46d7df086e89973e",
+      "label": "davey required: hkdf 0.12.4",
+      "url": "https://static.crates.io/crates/hkdf/hkdf-0.12.4.crate",
+      "sha256": "7b5f8eb2ad728638ea2c7d47a21db23b7b58a72ed6a38256b8a1849f15fbbdf7",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 171163,
+      "local_file": "46d7df086e89973e.source",
+      "notices": [
+        {
+          "path": "hkdf-0.12.4/LICENSE-APACHE",
+          "sha256": "59013a5c8d3a19c26a457579105915a5d51bb0c09d579f8cdedf12e4203c3018"
+        },
+        {
+          "path": "hkdf-0.12.4/LICENSE-MIT",
+          "sha256": "d288f9c9b4590446ec18c22ead8f8b5a12a3d4025b68f62dc9015063eb9cca69"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hkdf",
+        "version": "0.12.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/KDFs/"
+      }
+    },
+    {
+      "id": "aeb0592e907bcd38",
+      "label": "davey required: hmac 0.12.1",
+      "url": "https://static.crates.io/crates/hmac/hmac-0.12.1.crate",
+      "sha256": "6c49c37c09c17a53d937dfbb742eb3a961d65a994e6bcdcf37e7399d0cc8ab5e",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 42657,
+      "local_file": "aeb0592e907bcd38.source",
+      "notices": [
+        {
+          "path": "hmac-0.12.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "hmac-0.12.1/LICENSE-MIT",
+          "sha256": "9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hmac",
+        "version": "0.12.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/MACs"
+      }
+    },
+    {
+      "id": "512d92b5674051db",
+      "label": "davey required: hpke-rs 0.6.1",
+      "url": "https://static.crates.io/crates/hpke-rs/hpke-rs-0.6.1.crate",
+      "sha256": "b6ad6a58eb3e0ee30be8bfc7a9770ae98adcfa1d9bc820a5847732ce84f70837",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 33676,
+      "local_file": "512d92b5674051db.source",
+      "notices": [],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hpke-rs",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/cryspen/hpke-rs"
+      },
+      "component_notice": {
+        "source_id": "512d92b5674051db",
+        "name": "hpke-rs",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "published_authors": [
+          "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+        ],
+        "repository": "https://github.com/cryspen/hpke-rs",
+        "license_terms_source_id": "08461ba7130b2b95",
+        "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+      }
+    },
+    {
+      "id": "11909a21fcfbada9",
+      "label": "davey required: hpke-rs-crypto 0.6.1",
+      "url": "https://static.crates.io/crates/hpke-rs-crypto/hpke-rs-crypto-0.6.1.crate",
+      "sha256": "0a73a99d9008010d73289f41335a3f6e14fb8c04eaf60e9111b450463b1bbc7f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6231,
+      "local_file": "11909a21fcfbada9.source",
+      "notices": [],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hpke-rs-crypto",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/cryspen/hpke-rs"
+      },
+      "component_notice": {
+        "source_id": "11909a21fcfbada9",
+        "name": "hpke-rs-crypto",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "published_authors": [
+          "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+        ],
+        "repository": "https://github.com/cryspen/hpke-rs",
+        "license_terms_source_id": "08461ba7130b2b95",
+        "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+      }
+    },
+    {
+      "id": "47515617bcf1102e",
+      "label": "davey required: hpke-rs-libcrux 0.6.1",
+      "url": "https://static.crates.io/crates/hpke-rs-libcrux/hpke-rs-libcrux-0.6.1.crate",
+      "sha256": "c0ce6b7e54aebe540faee869c67ee253bede44ea6cb67c6e72c7847d6c59f1df",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 14378,
+      "local_file": "47515617bcf1102e.source",
+      "notices": [],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hpke-rs-libcrux",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/cryspen/hpke-rs"
+      },
+      "component_notice": {
+        "source_id": "47515617bcf1102e",
+        "name": "hpke-rs-libcrux",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "published_authors": [
+          "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+        ],
+        "repository": "https://github.com/cryspen/hpke-rs",
+        "license_terms_source_id": "08461ba7130b2b95",
+        "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+      }
+    },
+    {
+      "id": "66cd2e2d84b01b9d",
+      "label": "davey required: hpke-rs-rust-crypto 0.6.1",
+      "url": "https://static.crates.io/crates/hpke-rs-rust-crypto/hpke-rs-rust-crypto-0.6.1.crate",
+      "sha256": "14b28be6cba9081c7feda2651d51c2a900029798e78b4c1e093e792f4571a870",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16816,
+      "local_file": "66cd2e2d84b01b9d.source",
+      "notices": [],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "hpke-rs-rust-crypto",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "repository": "https://github.com/cryspen/hpke-rs"
+      },
+      "component_notice": {
+        "source_id": "66cd2e2d84b01b9d",
+        "name": "hpke-rs-rust-crypto",
+        "version": "0.6.1",
+        "declared_spdx": "MPL-2.0",
+        "published_authors": [
+          "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+        ],
+        "repository": "https://github.com/cryspen/hpke-rs",
+        "license_terms_source_id": "08461ba7130b2b95",
+        "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+      }
+    },
+    {
+      "id": "2f25cb747cab9ac6",
+      "label": "davey required: inout 0.1.4",
+      "url": "https://static.crates.io/crates/inout/inout-0.1.4.crate",
+      "sha256": "879f10e63c20629ecabbb64a8010319738c66a5cd0c29b02d63d272b03751d01",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11280,
+      "local_file": "2f25cb747cab9ac6.source",
+      "notices": [
+        {
+          "path": "inout-0.1.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "inout-0.1.4/LICENSE-MIT",
+          "sha256": "304b898acad7f02e03d6d8832d682a3b43ee729ab5d3a069af5a36979083b6b4"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "inout",
+        "version": "0.1.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/utils"
+      }
+    },
+    {
+      "id": "d6a977316597b218",
+      "label": "davey required: instant 0.1.13",
+      "url": "https://static.crates.io/crates/instant/instant-0.1.13.crate",
+      "sha256": "e0242819d153cba4b4b05a5a8f2a7e9bbf97b6055b2a002b395c96b5ff3c0222",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6305,
+      "local_file": "d6a977316597b218.source",
+      "notices": [
+        {
+          "path": "instant-0.1.13/AUTHORS",
+          "sha256": "451a1be16acafff0cb0eaedc49b46063cc6ce087d0c36f6d64d67aa93d20e485"
+        },
+        {
+          "path": "instant-0.1.13/LICENSE",
+          "sha256": "2510d4cde8c4e13d8c54b9fe2a9d144daf567ec8d02832f1454e7ca2d58cdda6"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "instant",
+        "version": "0.1.13",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/sebcrozet/instant"
+      }
+    },
+    {
+      "id": "4a7ae99e24587ffc",
+      "label": "davey required: itoa 1.0.18",
+      "url": "https://static.crates.io/crates/itoa/itoa-1.0.18.crate",
+      "sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15935,
+      "local_file": "4a7ae99e24587ffc.source",
+      "notices": [
+        {
+          "path": "itoa-1.0.18/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "itoa-1.0.18/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "itoa",
+        "version": "1.0.18",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/itoa"
+      }
+    },
+    {
+      "id": "b5e3bdc03895b3a3",
+      "label": "davey required: k256 0.13.4",
+      "url": "https://static.crates.io/crates/k256/k256-0.13.4.crate",
+      "sha256": "f6e3919bbaa2945715f0bb6d3934a173d1e9a59ac23767fbaaef277265a7411b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 93562,
+      "local_file": "b5e3bdc03895b3a3.source",
+      "notices": [
+        {
+          "path": "k256-0.13.4/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "k256-0.13.4/LICENSE-MIT",
+          "sha256": "3b4f73047906835fba5005acdf68f25a460b9ee298dae710f22b435d335a6f7b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "k256",
+        "version": "0.13.4",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/elliptic-curves/tree/master/k256"
+      }
+    },
+    {
+      "id": "ca1b412a5db71db4",
+      "label": "davey required: libc 0.2.183",
+      "url": "https://static.crates.io/crates/libc/libc-0.2.183.crate",
+      "sha256": "b5b646652bf6661599e1da8901b3b9522896f01e736bad5f723fe7a3a27f899d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 816918,
+      "local_file": "ca1b412a5db71db4.source",
+      "notices": [
+        {
+          "path": "libc-0.2.183/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "libc-0.2.183/LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "libc",
+        "version": "0.2.183",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/libc"
+      }
+    },
+    {
+      "id": "b4c5ceeb76b9332a",
+      "label": "davey required: libcrux-aead 0.0.7",
+      "url": "https://static.crates.io/crates/libcrux-aead/libcrux-aead-0.0.7.crate",
+      "sha256": "13297ce29869a5c0edab0378837b0fc5f88bf99a843712d9201c3b1150b3b476",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 8491,
+      "local_file": "b4c5ceeb76b9332a.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-aead",
+        "version": "0.0.7",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "ae78721d71526204",
+      "label": "davey required: libcrux-aesgcm 0.0.7",
+      "url": "https://static.crates.io/crates/libcrux-aesgcm/libcrux-aesgcm-0.0.7.crate",
+      "sha256": "99f2a019dab4097585a7d4f5b9deebe46cd1e628b16a5bc4cb0ce35e1da334e6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 36846,
+      "local_file": "ae78721d71526204.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-aesgcm",
+        "version": "0.0.7",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "d76b96832af89235",
+      "label": "davey required: libcrux-chacha20poly1305 0.0.7",
+      "url": "https://static.crates.io/crates/libcrux-chacha20poly1305/libcrux-chacha20poly1305-0.0.7.crate",
+      "sha256": "cc08d044676af21343b32b988411fa98dbb5cf65a03c9df478ced221bbdfdb1b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16623,
+      "local_file": "d76b96832af89235.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-chacha20poly1305",
+        "version": "0.0.7",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "9a4201ca5cc3a19b",
+      "label": "davey required: libcrux-curve25519 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-curve25519/libcrux-curve25519-0.0.6.crate",
+      "sha256": "bb1e5fd8476a6ed609d24ef42aee5ab6f99f7c65d054f92412da9f499e423299",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 7258,
+      "local_file": "9a4201ca5cc3a19b.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-curve25519",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "92ffea489a89da9f",
+      "label": "davey required: libcrux-ecdh 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-ecdh/libcrux-ecdh-0.0.6.crate",
+      "sha256": "b65f73ce79337c762eb38bbac91e4c9b9e60cf318e8501b812750c640814d45e",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 76084,
+      "local_file": "92ffea489a89da9f.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-ecdh",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "7d75d20c3ca6d3e2",
+      "label": "davey required: libcrux-hacl-rs 0.0.4",
+      "url": "https://static.crates.io/crates/libcrux-hacl-rs/libcrux-hacl-rs-0.0.4.crate",
+      "sha256": "2637dc87d158e1f1b550fd9b226443e84153fded4de69028d897b534d16d22e6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 46900,
+      "local_file": "7d75d20c3ca6d3e2.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "5f1773f2f60f50c1",
+        "97d3c7723bb1ed2a"
+      ],
+      "component": {
+        "name": "libcrux-hacl-rs",
+        "version": "0.0.4",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "7595a181c5baf9d7",
+      "label": "davey required: libcrux-hkdf 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-hkdf/libcrux-hkdf-0.0.6.crate",
+      "sha256": "8c1a89ca0c89be3a268a921e47105fb7873badf7267f5e3ebf4ea46baedd73ef",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 10523,
+      "local_file": "7595a181c5baf9d7.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-hkdf",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "505e1cfc78b791d1",
+      "label": "davey required: libcrux-hmac 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-hmac/libcrux-hmac-0.0.6.crate",
+      "sha256": "8a7a242707d65960770bd7e14e4f18a92bdf0b967777dd404887db8d087a643b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11607,
+      "local_file": "505e1cfc78b791d1.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-hmac",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "61de1e11326e80ce",
+      "label": "davey required: libcrux-intrinsics 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-intrinsics/libcrux-intrinsics-0.0.6.crate",
+      "sha256": "b1b5db005ff8001e026b73a6842ee81bbef8ec5ff0e1915a67ae65fd2a9fafa5",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15194,
+      "local_file": "61de1e11326e80ce.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-intrinsics",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "058e2c2c8e28e7a1",
+      "label": "davey required: libcrux-kem 0.0.7",
+      "url": "https://static.crates.io/crates/libcrux-kem/libcrux-kem-0.0.7.crate",
+      "sha256": "12631592f491d22fd1a176d32b2c6edfb673998fd3987e9d95f8fa79ad2a737b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 12510,
+      "local_file": "058e2c2c8e28e7a1.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-kem",
+        "version": "0.0.7",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "cc97f51f19294a24",
+      "label": "davey required: libcrux-macros 0.0.3",
+      "url": "https://static.crates.io/crates/libcrux-macros/libcrux-macros-0.0.3.crate",
+      "sha256": "ffd6aa2dcd5be681662001b81d493f1569c6d49a32361f470b0c955465cd0338",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 5623,
+      "local_file": "cc97f51f19294a24.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "24f7a7ffe49648d6",
+        "535b9acc0eb974f8"
+      ],
+      "component": {
+        "name": "libcrux-macros",
+        "version": "0.0.3",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "67082ca6bfaebe28",
+      "label": "davey required: libcrux-ml-kem 0.0.8",
+      "url": "https://static.crates.io/crates/libcrux-ml-kem/libcrux-ml-kem-0.0.8.crate",
+      "sha256": "a14ab3e477de9df6ee1273a114018ff62c4996ca9220070c4e5cb1743f94a67d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 119020,
+      "local_file": "67082ca6bfaebe28.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-ml-kem",
+        "version": "0.0.8",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "d9c815b24c3db3e5",
+      "label": "davey required: libcrux-p256 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-p256/libcrux-p256-0.0.6.crate",
+      "sha256": "f4778ba25cb08bb8a96bd100e19ed9aecf78337198fd176036e21042b2dd99bc",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 30211,
+      "local_file": "d9c815b24c3db3e5.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-p256",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "d2807333138e2f65",
+      "label": "davey required: libcrux-platform 0.0.3",
+      "url": "https://static.crates.io/crates/libcrux-platform/libcrux-platform-0.0.3.crate",
+      "sha256": "1d9e21d7ed31a92ac539bd69a8c970b183ee883872d2d19ce27036e24cb8ecc4",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6714,
+      "local_file": "d2807333138e2f65.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "80cbbc386c8b23c4",
+        "0e262aac53478fd7"
+      ],
+      "component": {
+        "name": "libcrux-platform",
+        "version": "0.0.3",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "2e346b7936da031a",
+      "label": "davey required: libcrux-poly1305 0.0.5",
+      "url": "https://static.crates.io/crates/libcrux-poly1305/libcrux-poly1305-0.0.5.crate",
+      "sha256": "02491808ee5b9db8cb65fad64ae0be812db64beef179d945c00c7787dc7dfcf9",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 7983,
+      "local_file": "2e346b7936da031a.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-poly1305",
+        "version": "0.0.5",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "38ef6ffc05a33f22",
+      "label": "davey required: libcrux-secrets 0.0.5",
+      "url": "https://static.crates.io/crates/libcrux-secrets/libcrux-secrets-0.0.5.crate",
+      "sha256": "1ce650f3041b44ba40d4263852347d007cd2cd9d1cc856a6f6c8b2e10c3fd40b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16471,
+      "local_file": "38ef6ffc05a33f22.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "d1d0f98c7cdf035a",
+        "46fb6f5307e4ef58"
+      ],
+      "component": {
+        "name": "libcrux-secrets",
+        "version": "0.0.5",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "45a044cf6c25401a",
+      "label": "davey required: libcrux-sha2 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-sha2/libcrux-sha2-0.0.6.crate",
+      "sha256": "e9d253473f259fc74a280c43f29c464f7e374abdf28b4942234dc707f529d4b7",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15372,
+      "local_file": "45a044cf6c25401a.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-sha2",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "2972bd88c8e624f9",
+      "label": "davey required: libcrux-sha3 0.0.8",
+      "url": "https://static.crates.io/crates/libcrux-sha3/libcrux-sha3-0.0.8.crate",
+      "sha256": "b1ae0b7d0e1cc4793a609fd0ff2ca3b3a3fabae523770c619a3d4bc86417b0d7",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 45397,
+      "local_file": "2972bd88c8e624f9.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "a7878ed68d7dc1b0",
+        "ac0fc507e4f45aa0"
+      ],
+      "component": {
+        "name": "libcrux-sha3",
+        "version": "0.0.8",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "d18ec19b73d75f5d",
+      "label": "davey required: libcrux-traits 0.0.6",
+      "url": "https://static.crates.io/crates/libcrux-traits/libcrux-traits-0.0.6.crate",
+      "sha256": "812e4fa89f3f5e34b47f928b22b1b78395a0d4ec23b1f583db635f128159d65f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18541,
+      "local_file": "d18ec19b73d75f5d.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "c1c3215f42bb3ff4",
+        "f5f88e8b5f56a46e"
+      ],
+      "component": {
+        "name": "libcrux-traits",
+        "version": "0.0.6",
+        "declared_spdx": "Apache-2.0",
+        "repository": "https://github.com/cryspen/libcrux"
+      }
+    },
+    {
+      "id": "ea85980b7c0fe2d3",
+      "label": "davey required: libloading 0.9.0",
+      "url": "https://static.crates.io/crates/libloading/libloading-0.9.0.crate",
+      "sha256": "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 33816,
+      "local_file": "ea85980b7c0fe2d3.source",
+      "notices": [
+        {
+          "path": "libloading-0.9.0/LICENSE",
+          "sha256": "b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "libloading",
+        "version": "0.9.0",
+        "declared_spdx": "ISC",
+        "repository": "https://github.com/nagisa/rust_libloading/"
+      }
+    },
+    {
+      "id": "66ac1695aa684b38",
+      "label": "davey required: lock_api 0.4.14",
+      "url": "https://static.crates.io/crates/lock_api/lock_api-0.4.14.crate",
+      "sha256": "224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 29249,
+      "local_file": "66ac1695aa684b38.source",
+      "notices": [
+        {
+          "path": "lock_api-0.4.14/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "lock_api-0.4.14/LICENSE-MIT",
+          "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "lock_api",
+        "version": "0.4.14",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/Amanieu/parking_lot"
+      }
+    },
+    {
+      "id": "c7e610f59b583011",
+      "label": "davey required: log 0.4.29",
+      "url": "https://static.crates.io/crates/log/log-0.4.29.crate",
+      "sha256": "5e5032e24019045c762d3c0f28f5b6b8bbf38563a65908389bf7978758920897",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 51515,
+      "local_file": "c7e610f59b583011.source",
+      "notices": [
+        {
+          "path": "log-0.4.29/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "log-0.4.29/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "log",
+        "version": "0.4.29",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang/log"
+      }
+    },
+    {
+      "id": "e916c1d95084dd3c",
+      "label": "davey required: memchr 2.8.0",
+      "url": "https://static.crates.io/crates/memchr/memchr-2.8.0.crate",
+      "sha256": "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 97780,
+      "local_file": "e916c1d95084dd3c.source",
+      "notices": [
+        {
+          "path": "memchr-2.8.0/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "memchr-2.8.0/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "memchr",
+        "version": "2.8.0",
+        "declared_spdx": "Unlicense OR MIT",
+        "repository": "https://github.com/BurntSushi/memchr"
+      }
+    },
+    {
+      "id": "9f6875f21fcb2dac",
+      "label": "davey required: napi 3.8.4",
+      "url": "https://static.crates.io/crates/napi/napi-3.8.4.crate",
+      "sha256": "fb7848c221fb7bb789e02f01875287ebb1e078b92a6566a34de01ef8806e7c2b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 127946,
+      "local_file": "9f6875f21fcb2dac.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "0a1b6eca17b62fa8"
+      ],
+      "component": {
+        "name": "napi",
+        "version": "3.8.4",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/napi-rs/napi-rs"
+      }
+    },
+    {
+      "id": "729ff1abb8918796",
+      "label": "davey required: napi-derive 3.5.3",
+      "url": "https://static.crates.io/crates/napi-derive/napi-derive-3.5.3.crate",
+      "sha256": "60867ff9a6f76e82350e0c3420cb0736f5866091b61d7d8a024baa54b0ec17dd",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 22682,
+      "local_file": "729ff1abb8918796.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "0a1b6eca17b62fa8"
+      ],
+      "component": {
+        "name": "napi-derive",
+        "version": "3.5.3",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/napi-rs/napi-rs"
+      }
+    },
+    {
+      "id": "3f4f6d30de3fd661",
+      "label": "davey required: napi-derive-backend 5.0.2",
+      "url": "https://static.crates.io/crates/napi-derive-backend/napi-derive-backend-5.0.2.crate",
+      "sha256": "f0864cf6a82e2cfb69067374b64c9253d7e910e5b34db833ed7495dda56ccb18",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 34807,
+      "local_file": "3f4f6d30de3fd661.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "8fccf755fc4df808"
+      ],
+      "component": {
+        "name": "napi-derive-backend",
+        "version": "5.0.2",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/napi-rs/napi-rs"
+      }
+    },
+    {
+      "id": "1c00851880160b30",
+      "label": "davey required: napi-sys 3.2.1",
+      "url": "https://static.crates.io/crates/napi-sys/napi-sys-3.2.1.crate",
+      "sha256": "8eb602b84d7c1edae45e50bbf1374696548f36ae179dfa667f577e384bb90c2b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 7465,
+      "local_file": "1c00851880160b30.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "7b2055ce1496ef58"
+      ],
+      "component": {
+        "name": "napi-sys",
+        "version": "3.2.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/napi-rs/napi-rs"
+      }
+    },
+    {
+      "id": "7b73cb66abb18a2a",
+      "label": "davey required: nohash-hasher 0.2.0",
+      "url": "https://static.crates.io/crates/nohash-hasher/nohash-hasher-0.2.0.crate",
+      "sha256": "2bf50223579dc7cdcfb3bfcacf7069ff68243f8c363f62ffa99cf000a6b9c451",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 8051,
+      "local_file": "7b73cb66abb18a2a.source",
+      "notices": [
+        {
+          "path": "nohash-hasher-0.2.0/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "nohash-hasher-0.2.0/LICENSE-MIT",
+          "sha256": "ec353d4fecf7963b4c054384557e5dbc3c7a717997eb4a3815b315721a6aa75a"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "nohash-hasher",
+        "version": "0.2.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/paritytech/nohash-hasher"
+      }
+    },
+    {
+      "id": "d6221553df83adba",
+      "label": "davey required: num-derive 0.4.2",
+      "url": "https://static.crates.io/crates/num-derive/num-derive-0.4.2.crate",
+      "sha256": "ed3955f1a9c7c0c15e092f9c887db08b1fc683305fdf6eb6684f22555355e202",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 14709,
+      "local_file": "d6221553df83adba.source",
+      "notices": [
+        {
+          "path": "num-derive-0.4.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "num-derive-0.4.2/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "num-derive",
+        "version": "0.4.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-num/num-derive"
+      }
+    },
+    {
+      "id": "fe8c746483fc2fe1",
+      "label": "davey required: num-traits 0.2.19",
+      "url": "https://static.crates.io/crates/num-traits/num-traits-0.2.19.crate",
+      "sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 51631,
+      "local_file": "fe8c746483fc2fe1.source",
+      "notices": [
+        {
+          "path": "num-traits-0.2.19/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "num-traits-0.2.19/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "num-traits",
+        "version": "0.2.19",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-num/num-traits"
+      }
+    },
+    {
+      "id": "a0cc441b9dc9e1e4",
+      "label": "davey required: once_cell 1.21.4",
+      "url": "https://static.crates.io/crates/once_cell/once_cell-1.21.4.crate",
+      "sha256": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 35010,
+      "local_file": "a0cc441b9dc9e1e4.source",
+      "notices": [
+        {
+          "path": "once_cell-1.21.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "once_cell-1.21.4/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "once_cell",
+        "version": "1.21.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/matklad/once_cell"
+      }
+    },
+    {
+      "id": "9f8c8184dcbaa335",
+      "label": "davey required: opaque-debug 0.3.1",
+      "url": "https://static.crates.io/crates/opaque-debug/opaque-debug-0.3.1.crate",
+      "sha256": "c08d65885ee38876c4f86fa503fb49d7b507c2b62552df7c70b2fce627e06381",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 7066,
+      "local_file": "9f8c8184dcbaa335.source",
+      "notices": [
+        {
+          "path": "opaque-debug-0.3.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "opaque-debug-0.3.1/LICENSE-MIT",
+          "sha256": "f59f5a78193597e04fd932ee9af86254d14d08be5c9d0e003ab888feccce2161"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "opaque-debug",
+        "version": "0.3.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/utils"
+      }
+    },
+    {
+      "id": "03fc2d0bd8f3679b",
+      "label": "davey required: openmls 0.8.1",
+      "url": "https://static.crates.io/crates/openmls/openmls-0.8.1.crate",
+      "sha256": "dcb512bfe6a55777518853ea535c6241f069cb0e8984678c117151d2a1e7e903",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 496842,
+      "local_file": "03fc2d0bd8f3679b.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "0293d9ebdf245a10"
+      ],
+      "component": {
+        "name": "openmls",
+        "version": "0.8.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/openmls/openmls/"
+      }
+    },
+    {
+      "id": "1c9d76a0795dfb2c",
+      "label": "davey required: openmls_basic_credential 0.5.0",
+      "url": "https://static.crates.io/crates/openmls_basic_credential/openmls_basic_credential-0.5.0.crate",
+      "sha256": "983e8be1457dd6f316f409292cec334af3b57b49a19deadc925c83c3c35e15b6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6856,
+      "local_file": "1c9d76a0795dfb2c.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "cb217a70e073dbb2"
+      ],
+      "component": {
+        "name": "openmls_basic_credential",
+        "version": "0.5.0",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/openmls/openmls/tree/main/basic_credential"
+      }
+    },
+    {
+      "id": "957ad41d6d3819da",
+      "label": "davey required: openmls_memory_storage 0.5.0",
+      "url": "https://static.crates.io/crates/openmls_memory_storage/openmls_memory_storage-0.5.0.crate",
+      "sha256": "1a52c927ddb9940acb96d51aebd54b8b9c601c7119e6609622fb3f2cbe16abe3",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 10157,
+      "local_file": "957ad41d6d3819da.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "cb217a70e073dbb2"
+      ],
+      "component": {
+        "name": "openmls_memory_storage",
+        "version": "0.5.0",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/openmls/openmls/tree/main/memory_storage"
+      }
+    },
+    {
+      "id": "517cb324b67427f3",
+      "label": "davey required: openmls_rust_crypto 0.5.1",
+      "url": "https://static.crates.io/crates/openmls_rust_crypto/openmls_rust_crypto-0.5.1.crate",
+      "sha256": "fafcc8a3552b10fbb3ab757cccaf1a34081e826ca819f49aa7e6645b1d95c00f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16694,
+      "local_file": "517cb324b67427f3.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "0293d9ebdf245a10"
+      ],
+      "component": {
+        "name": "openmls_rust_crypto",
+        "version": "0.5.1",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/openmls/openmls/tree/main/openmls_rust_crypto"
+      }
+    },
+    {
+      "id": "a8e9ca3d1615c0ac",
+      "label": "davey required: openmls_traits 0.5.0",
+      "url": "https://static.crates.io/crates/openmls_traits/openmls_traits-0.5.0.crate",
+      "sha256": "4f88ccdd53448dfdbfa5b8da8ba4e527c418fdb966418172bace2e3b41eedd56",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 12604,
+      "local_file": "a8e9ca3d1615c0ac.source",
+      "notices": [],
+      "supplemental_notice_ids": [
+        "cb217a70e073dbb2"
+      ],
+      "component": {
+        "name": "openmls_traits",
+        "version": "0.5.0",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/openmls/openmls/tree/main/traits"
+      }
+    },
+    {
+      "id": "c143f22c15c3fe76",
+      "label": "davey required: p256 0.13.2",
+      "url": "https://static.crates.io/crates/p256/p256-0.13.2.crate",
+      "sha256": "c9863ad85fa8f4460f9c48cb909d38a0d689dba1f6f6988a5e3e0d31071bcd4b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 63434,
+      "local_file": "c143f22c15c3fe76.source",
+      "notices": [
+        {
+          "path": "p256-0.13.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "p256-0.13.2/LICENSE-MIT",
+          "sha256": "233b95ccbf90dc67e32f3e8995c489f6312d9191ebd141a931c3b684f1e3be6d"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "p256",
+        "version": "0.13.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/elliptic-curves/tree/master/p256"
+      }
+    },
+    {
+      "id": "994979b30d288daa",
+      "label": "davey required: p384 0.13.1",
+      "url": "https://static.crates.io/crates/p384/p384-0.13.1.crate",
+      "sha256": "fe42f1670a52a47d448f14b6a5c61dd78fce51856e68edaa38f7ae3a46b8d6b6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 193022,
+      "local_file": "994979b30d288daa.source",
+      "notices": [
+        {
+          "path": "p384-0.13.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "p384-0.13.1/LICENSE-MIT",
+          "sha256": "02168781a5b59970e3da1784d2eb69f432598a3757f283dbffdafd9d483a9113"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "p384",
+        "version": "0.13.1",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/elliptic-curves/tree/master/p384"
+      }
+    },
+    {
+      "id": "a2ddfbd6e04cfeb9",
+      "label": "davey required: parking_lot 0.11.2",
+      "url": "https://static.crates.io/crates/parking_lot/parking_lot-0.11.2.crate",
+      "sha256": "7d17b78036a60663b797adeaee46f5c9dfebb86948d1255007a1d6be0271ff99",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 39869,
+      "local_file": "a2ddfbd6e04cfeb9.source",
+      "notices": [
+        {
+          "path": "parking_lot-0.11.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "parking_lot-0.11.2/LICENSE-MIT",
+          "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "parking_lot",
+        "version": "0.11.2",
+        "declared_spdx": "Apache-2.0/MIT",
+        "repository": "https://github.com/Amanieu/parking_lot"
+      }
+    },
+    {
+      "id": "3b423576e2eaf093",
+      "label": "davey required: parking_lot_core 0.8.6",
+      "url": "https://static.crates.io/crates/parking_lot_core/parking_lot_core-0.8.6.crate",
+      "sha256": "60a2cfe6f0ad2bfc16aefa463b497d5c7a5ecd44a23efa72aa342d90177356dc",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 32567,
+      "local_file": "3b423576e2eaf093.source",
+      "notices": [
+        {
+          "path": "parking_lot_core-0.8.6/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "parking_lot_core-0.8.6/LICENSE-MIT",
+          "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "parking_lot_core",
+        "version": "0.8.6",
+        "declared_spdx": "Apache-2.0/MIT",
+        "repository": "https://github.com/Amanieu/parking_lot"
+      }
+    },
+    {
+      "id": "5d66a3ceed03b97c",
+      "label": "davey required: pbkdf2 0.12.2",
+      "url": "https://static.crates.io/crates/pbkdf2/pbkdf2-0.12.2.crate",
+      "sha256": "f8ed6a7761f76e3b9f92dfb0a60a6a6477c61024b775147ff0973a02653abaf2",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 13906,
+      "local_file": "5d66a3ceed03b97c.source",
+      "notices": [
+        {
+          "path": "pbkdf2-0.12.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "pbkdf2-0.12.2/LICENSE-MIT",
+          "sha256": "8ea5cea8ddecc46a64a004406414d25529fca7eb71cfd8c0cfe49c343bff79c5"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pbkdf2",
+        "version": "0.12.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/password-hashes/tree/master/pbkdf2"
+      }
+    },
+    {
+      "id": "23241c27bb1a1490",
+      "label": "davey required: pem-rfc7468 0.7.0",
+      "url": "https://static.crates.io/crates/pem-rfc7468/pem-rfc7468-0.7.0.crate",
+      "sha256": "88b39c9bfcfc231068454382784bb460aae594343fb030d46e9f50a645418412",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 24159,
+      "local_file": "23241c27bb1a1490.source",
+      "notices": [
+        {
+          "path": "pem-rfc7468-0.7.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "pem-rfc7468-0.7.0/LICENSE-MIT",
+          "sha256": "90c503b61dee04e1449c323ec34c229dfb68d7adcb96c7e140ee55f70fce2d8e"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pem-rfc7468",
+        "version": "0.7.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/pem-rfc7468"
+      }
+    },
+    {
+      "id": "986f2bd5ce225308",
+      "label": "davey required: pin-project-lite 0.2.17",
+      "url": "https://static.crates.io/crates/pin-project-lite/pin-project-lite-0.2.17.crate",
+      "sha256": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 31034,
+      "local_file": "986f2bd5ce225308.source",
+      "notices": [
+        {
+          "path": "pin-project-lite-0.2.17/LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "pin-project-lite-0.2.17/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pin-project-lite",
+        "version": "0.2.17",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/taiki-e/pin-project-lite"
+      }
+    },
+    {
+      "id": "847357fffbbad987",
+      "label": "davey required: pin-utils 0.1.0",
+      "url": "https://static.crates.io/crates/pin-utils/pin-utils-0.1.0.crate",
+      "sha256": "8b870d8c151b6f2fb93e84a13146138f05d02ed11c7e7c54f8826aaaf7c9f184",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 7580,
+      "local_file": "847357fffbbad987.source",
+      "notices": [
+        {
+          "path": "pin-utils-0.1.0/LICENSE-APACHE",
+          "sha256": "a4db788775cb25f2da419a7ccd3f1f89c3d2cfa8748fb25257596b88183b4c77"
+        },
+        {
+          "path": "pin-utils-0.1.0/LICENSE-MIT",
+          "sha256": "28802412d2bfbafe432b305634413b41a984d30fba0df41d30aa2c8a2077c5b1"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pin-utils",
+        "version": "0.1.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-lang-nursery/pin-utils"
+      }
+    },
+    {
+      "id": "dddf9c40707f745d",
+      "label": "davey required: pkcs8 0.10.2",
+      "url": "https://static.crates.io/crates/pkcs8/pkcs8-0.10.2.crate",
+      "sha256": "f950b2377845cebe5cf8b5165cb3cc1a5e0fa5cfa3e1f7f55707d8fd82e0a7b7",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 26360,
+      "local_file": "dddf9c40707f745d.source",
+      "notices": [
+        {
+          "path": "pkcs8-0.10.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "pkcs8-0.10.2/LICENSE-MIT",
+          "sha256": "ad64fcb9589f162720f3cc5010ad76ca6ad3764e11861f9192c489df176bb71d"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pkcs8",
+        "version": "0.10.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/pkcs8"
+      }
+    },
+    {
+      "id": "425aac44263a37f6",
+      "label": "davey required: poly1305 0.8.0",
+      "url": "https://static.crates.io/crates/poly1305/poly1305-0.8.0.crate",
+      "sha256": "8159bd90725d2df49889a078b54f4f79e87f1f8a8444194cdca81d38f5393abf",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 32633,
+      "local_file": "425aac44263a37f6.source",
+      "notices": [
+        {
+          "path": "poly1305-0.8.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "poly1305-0.8.0/LICENSE-MIT",
+          "sha256": "6d99fffea918d1f7dfe567029c7bd21d6fcaf310ad28c44e6511a0e1f68c79ea"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "poly1305",
+        "version": "0.8.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/universal-hashes"
+      }
+    },
+    {
+      "id": "86d6e7264953d4da",
+      "label": "davey required: polyval 0.6.2",
+      "url": "https://static.crates.io/crates/polyval/polyval-0.6.2.crate",
+      "sha256": "9d1fe60d06143b2430aa532c94cfe9e29783047f06c0d7fd359a9a51b729fa25",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18425,
+      "local_file": "86d6e7264953d4da.source",
+      "notices": [
+        {
+          "path": "polyval-0.6.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "polyval-0.6.2/LICENSE-MIT",
+          "sha256": "a291b6910744d262a9e953c3b5868d74510e20161359f649a11e1791fde84fcd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "polyval",
+        "version": "0.6.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/universal-hashes"
+      }
+    },
+    {
+      "id": "4eb65c8df07a28c5",
+      "label": "davey required: ppv-lite86 0.2.21",
+      "url": "https://static.crates.io/crates/ppv-lite86/ppv-lite86-0.2.21.crate",
+      "sha256": "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 22522,
+      "local_file": "4eb65c8df07a28c5.source",
+      "notices": [
+        {
+          "path": "ppv-lite86-0.2.21/LICENSE-APACHE",
+          "sha256": "0218327e7a480793ffdd4eb792379a9709e5c135c7ba267f709d6f6d4d70af0a"
+        },
+        {
+          "path": "ppv-lite86-0.2.21/LICENSE-MIT",
+          "sha256": "4cada0bd02ea3692eee6f16400d86c6508bbd3bafb2b65fed0419f36d4f83e8f"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "ppv-lite86",
+        "version": "0.2.21",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/cryptocorrosion/cryptocorrosion"
+      }
+    },
+    {
+      "id": "84ec91bcb72aa7f7",
+      "label": "davey required: primeorder 0.13.6",
+      "url": "https://static.crates.io/crates/primeorder/primeorder-0.13.6.crate",
+      "sha256": "353e1ca18966c16d9deb1c69278edbc5f194139612772bd9537af60ac231e1e6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 21296,
+      "local_file": "84ec91bcb72aa7f7.source",
+      "notices": [
+        {
+          "path": "primeorder-0.13.6/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "primeorder-0.13.6/LICENSE-MIT",
+          "sha256": "233b95ccbf90dc67e32f3e8995c489f6312d9191ebd141a931c3b684f1e3be6d"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "primeorder",
+        "version": "0.13.6",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/elliptic-curves/tree/master/primeorder"
+      }
+    },
+    {
+      "id": "54fed137f74c595f",
+      "label": "davey required: proc-macro2 1.0.106",
+      "url": "https://static.crates.io/crates/proc-macro2/proc-macro2-1.0.106.crate",
+      "sha256": "8fd00f0bb2e90d81d1044c2b32617f68fcb9fa3bb7640c23e9c748e53fb30934",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 59765,
+      "local_file": "54fed137f74c595f.source",
+      "notices": [
+        {
+          "path": "proc-macro2-1.0.106/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "proc-macro2-1.0.106/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "proc-macro2",
+        "version": "1.0.106",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/proc-macro2"
+      }
+    },
+    {
+      "id": "72bb5c7bcd54af64",
+      "label": "davey required: pyo3 0.29.3",
+      "url": "https://static.crates.io/crates/pyo3/pyo3-0.29.3.crate",
+      "sha256": "700d18fa267b73b9b521fd7e13580e2f446916f176cacee1ab63fcc8191f1655",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 1261077,
+      "local_file": "72bb5c7bcd54af64.source",
+      "notices": [
+        {
+          "path": "pyo3-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "path": "pyo3-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        },
+        {
+          "path": "pyo3-0.29.3/pyo3-runtime/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "path": "pyo3-0.29.3/pyo3-runtime/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pyo3",
+        "version": "0.29.3",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/pyo3/pyo3"
+      }
+    },
+    {
+      "id": "da9d65c47a2297d0",
+      "label": "davey required: pyo3-ffi 0.29.3",
+      "url": "https://static.crates.io/crates/pyo3-ffi/pyo3-ffi-0.29.3.crate",
+      "sha256": "dfc0b8e19df29aad7086cf977bb0c2a2f143e30567eb113e9cf72b62ca698330",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 91291,
+      "local_file": "da9d65c47a2297d0.source",
+      "notices": [
+        {
+          "path": "pyo3-ffi-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "path": "pyo3-ffi-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pyo3-ffi",
+        "version": "0.29.3",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/pyo3/pyo3"
+      }
+    },
+    {
+      "id": "a6cfb070640aab81",
+      "label": "davey required: pyo3-macros 0.29.3",
+      "url": "https://static.crates.io/crates/pyo3-macros/pyo3-macros-0.29.3.crate",
+      "sha256": "6100e8a4b5eba53afaa5ed078364851a0b2499c553a44c31026b929049b49dc6",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9050,
+      "local_file": "a6cfb070640aab81.source",
+      "notices": [
+        {
+          "path": "pyo3-macros-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "path": "pyo3-macros-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pyo3-macros",
+        "version": "0.29.3",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/pyo3/pyo3"
+      }
+    },
+    {
+      "id": "5e288749302de3ac",
+      "label": "davey required: pyo3-macros-backend 0.29.3",
+      "url": "https://static.crates.io/crates/pyo3-macros-backend/pyo3-macros-backend-0.29.3.crate",
+      "sha256": "6143877a16e82b5a727b7127ff4cd86858a24a28d745d72f43e6f227c7b1bdb3",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 95162,
+      "local_file": "5e288749302de3ac.source",
+      "notices": [
+        {
+          "path": "pyo3-macros-backend-0.29.3/LICENSE-APACHE",
+          "sha256": "32c76dbe0e73d79100d5ece77c158399f2e2541bc5c78548a4ba45c1cb53c5c9"
+        },
+        {
+          "path": "pyo3-macros-backend-0.29.3/LICENSE-MIT",
+          "sha256": "afcbe3b2e6b37172b5a9ca869ee4c0b8cdc09316e5d4384864154482c33e5af6"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "pyo3-macros-backend",
+        "version": "0.29.3",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/pyo3/pyo3"
+      }
+    },
+    {
+      "id": "debf47cf63a7b4fb",
+      "label": "davey required: quote 1.0.45",
+      "url": "https://static.crates.io/crates/quote/quote-1.0.45.crate",
+      "sha256": "41f2619966050689382d2b44f664f4bc593e129785a36d6ee376ddf37259b924",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 31564,
+      "local_file": "debf47cf63a7b4fb.source",
+      "notices": [
+        {
+          "path": "quote-1.0.45/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "quote-1.0.45/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "quote",
+        "version": "1.0.45",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/quote"
+      }
+    },
+    {
+      "id": "434b4faafd69246e",
+      "label": "davey required: rand 0.10.0",
+      "url": "https://static.crates.io/crates/rand/rand-0.10.0.crate",
+      "sha256": "bc266eb313df6c5c09c1c7b1fbe2510961e5bcd3add930c1e31f7ed9da0feff8",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 105828,
+      "local_file": "434b4faafd69246e.source",
+      "notices": [
+        {
+          "path": "rand-0.10.0/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand-0.10.0/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+        },
+        {
+          "path": "rand-0.10.0/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand",
+        "version": "0.10.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "16eb09967d6bea87",
+      "label": "davey required: rand 0.8.5",
+      "url": "https://static.crates.io/crates/rand/rand-0.8.5.crate",
+      "sha256": "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 87113,
+      "local_file": "16eb09967d6bea87.source",
+      "notices": [
+        {
+          "path": "rand-0.8.5/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand-0.8.5/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+        },
+        {
+          "path": "rand-0.8.5/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand",
+        "version": "0.8.5",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "c23211a6d3a6a6b7",
+      "label": "davey required: rand 0.9.2",
+      "url": "https://static.crates.io/crates/rand/rand-0.9.2.crate",
+      "sha256": "6db2770f06117d490610c7488547d543617b21bfa07796d7a12f6f1bd53850d1",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 99930,
+      "local_file": "c23211a6d3a6a6b7.source",
+      "notices": [
+        {
+          "path": "rand-0.9.2/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand-0.9.2/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+        },
+        {
+          "path": "rand-0.9.2/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand",
+        "version": "0.9.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "26d7212b5038e236",
+      "label": "davey required: rand_chacha 0.10.0",
+      "url": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.10.0.crate",
+      "sha256": "3e6af7f3e25ded52c41df4e0b1af2d047e45896c2f3281792ed68a1c243daedb",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 19763,
+      "local_file": "26d7212b5038e236.source",
+      "notices": [
+        {
+          "path": "rand_chacha-0.10.0/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand_chacha-0.10.0/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+        },
+        {
+          "path": "rand_chacha-0.10.0/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_chacha",
+        "version": "0.10.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "8b6afce524efda64",
+      "label": "davey required: rand_chacha 0.3.1",
+      "url": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.3.1.crate",
+      "sha256": "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15251,
+      "local_file": "8b6afce524efda64.source",
+      "notices": [
+        {
+          "path": "rand_chacha-0.3.1/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand_chacha-0.3.1/LICENSE-APACHE",
+          "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf"
+        },
+        {
+          "path": "rand_chacha-0.3.1/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_chacha",
+        "version": "0.3.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "091868ba7c2e0899",
+      "label": "davey required: rand_chacha 0.9.0",
+      "url": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.9.0.crate",
+      "sha256": "d3022b5f1df60f26e1ffddd6c66e8aa15de382ae63b3a0c1bfc0e4d3e3f325cb",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 18258,
+      "local_file": "091868ba7c2e0899.source",
+      "notices": [
+        {
+          "path": "rand_chacha-0.9.0/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand_chacha-0.9.0/LICENSE-APACHE",
+          "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+        },
+        {
+          "path": "rand_chacha-0.9.0/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_chacha",
+        "version": "0.9.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "86c2ab9619f2ea5a",
+      "label": "davey required: rand_core 0.10.0",
+      "url": "https://static.crates.io/crates/rand_core/rand_core-0.10.0.crate",
+      "sha256": "0c8d0fd677905edcbeedbf2edb6494d676f0e98d54d5cf9bda0b061cb8fb8aba",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 22778,
+      "local_file": "86c2ab9619f2ea5a.source",
+      "notices": [
+        {
+          "path": "rand_core-0.10.0/COPYRIGHT",
+          "sha256": "92b81db30f7ab6d693e0af5661a40d273ca1947e891123ed823924192c10cbc7"
+        },
+        {
+          "path": "rand_core-0.10.0/LICENSE-APACHE",
+          "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+        },
+        {
+          "path": "rand_core-0.10.0/LICENSE-MIT",
+          "sha256": "8b6e9feec03e7c9a5facb26855cecd31662bf989b636bcfe79521bdf8ac863f0"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_core",
+        "version": "0.10.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand_core"
+      }
+    },
+    {
+      "id": "ca12282e02a058e5",
+      "label": "davey required: rand_core 0.6.4",
+      "url": "https://static.crates.io/crates/rand_core/rand_core-0.6.4.crate",
+      "sha256": "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 22666,
+      "local_file": "ca12282e02a058e5.source",
+      "notices": [
+        {
+          "path": "rand_core-0.6.4/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand_core-0.6.4/LICENSE-APACHE",
+          "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+        },
+        {
+          "path": "rand_core-0.6.4/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_core",
+        "version": "0.6.4",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "78ce118ede0fdc01",
+      "label": "davey required: rand_core 0.9.5",
+      "url": "https://static.crates.io/crates/rand_core/rand_core-0.9.5.crate",
+      "sha256": "76afc826de14238e6e8c374ddcc1fa19e374fd8dd986b0d2af0d02377261d83c",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 24129,
+      "local_file": "78ce118ede0fdc01.source",
+      "notices": [
+        {
+          "path": "rand_core-0.9.5/COPYRIGHT",
+          "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+        },
+        {
+          "path": "rand_core-0.9.5/LICENSE-APACHE",
+          "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+        },
+        {
+          "path": "rand_core-0.9.5/LICENSE-MIT",
+          "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rand_core",
+        "version": "0.9.5",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rust-random/rand"
+      }
+    },
+    {
+      "id": "404f1c68d0d2d277",
+      "label": "davey required: rayon 1.11.0",
+      "url": "https://static.crates.io/crates/rayon/rayon-1.11.0.crate",
+      "sha256": "368f01d005bf8fd9b1206fb6fa653e6c4a81ceb1466406b81792d87c5677a58f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 182470,
+      "local_file": "404f1c68d0d2d277.source",
+      "notices": [
+        {
+          "path": "rayon-1.11.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "rayon-1.11.0/LICENSE-MIT",
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rayon",
+        "version": "1.11.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rayon-rs/rayon"
+      }
+    },
+    {
+      "id": "d6eab6b49c287e7f",
+      "label": "davey required: rayon-core 1.13.0",
+      "url": "https://static.crates.io/crates/rayon-core/rayon-core-1.13.0.crate",
+      "sha256": "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 73151,
+      "local_file": "d6eab6b49c287e7f.source",
+      "notices": [
+        {
+          "path": "rayon-core-1.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "rayon-core-1.13.0/LICENSE-MIT",
+          "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rayon-core",
+        "version": "1.13.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/rayon-rs/rayon"
+      }
+    },
+    {
+      "id": "fde31d2dcf7045d7",
+      "label": "davey required: rfc6979 0.4.0",
+      "url": "https://static.crates.io/crates/rfc6979/rfc6979-0.4.0.crate",
+      "sha256": "f8dd2a808d456c4a54e300a23e9f5a67e122c3024119acbfd73e3bf664491cb2",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9140,
+      "local_file": "fde31d2dcf7045d7.source",
+      "notices": [
+        {
+          "path": "rfc6979-0.4.0/LICENSE-APACHE",
+          "sha256": "78779d420019e6b4630376af8e86b6b335ee8a2f89ede6e0411e0469a326aaa4"
+        },
+        {
+          "path": "rfc6979-0.4.0/LICENSE-MIT",
+          "sha256": "bdebaf9156a298f8fdab56dd26cb5144673de522d80f4c0d88e0039145f147f9"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rfc6979",
+        "version": "0.4.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/signatures/tree/master/rfc6979"
+      }
+    },
+    {
+      "id": "45cc21117c108404",
+      "label": "davey required: rustc-hash 2.1.2",
+      "url": "https://static.crates.io/crates/rustc-hash/rustc-hash-2.1.2.crate",
+      "sha256": "94300abf3f1ae2e2b8ffb7b58043de3d399c73fa6f4b73826402a5c457614dbe",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 14754,
+      "local_file": "45cc21117c108404.source",
+      "notices": [
+        {
+          "path": "rustc-hash-2.1.2/LICENSE-APACHE",
+          "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc"
+        },
+        {
+          "path": "rustc-hash-2.1.2/LICENSE-MIT",
+          "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "rustc-hash",
+        "version": "2.1.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/rust-lang/rustc-hash"
+      }
+    },
+    {
+      "id": "cfa405dd35b3aea7",
+      "label": "davey required: salsa20 0.10.2",
+      "url": "https://static.crates.io/crates/salsa20/salsa20-0.10.2.crate",
+      "sha256": "97a22f5af31f73a954c10289c93e8a50cc23d971e80ee446f1f6f7137a088213",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 12780,
+      "local_file": "cfa405dd35b3aea7.source",
+      "notices": [
+        {
+          "path": "salsa20-0.10.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "salsa20-0.10.2/LICENSE-MIT",
+          "sha256": "5f48cbaa21c857be3080d8e7bca0f55633a09c5fb7ba1ab3aa1360345a2bf525"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "salsa20",
+        "version": "0.10.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/stream-ciphers"
+      }
+    },
+    {
+      "id": "83590dc871edfce0",
+      "label": "davey required: scopeguard 1.2.0",
+      "url": "https://static.crates.io/crates/scopeguard/scopeguard-1.2.0.crate",
+      "sha256": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11619,
+      "local_file": "83590dc871edfce0.source",
+      "notices": [
+        {
+          "path": "scopeguard-1.2.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "scopeguard-1.2.0/LICENSE-MIT",
+          "sha256": "fb77f0a9c53e473abe5103c8632ef9f0f2874d4fb3f17cb2d8c661aab9cee9d7"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "scopeguard",
+        "version": "1.2.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/bluss/scopeguard"
+      }
+    },
+    {
+      "id": "b6589a25a2ef841d",
+      "label": "davey required: scrypt 0.11.0",
+      "url": "https://static.crates.io/crates/scrypt/scrypt-0.11.0.crate",
+      "sha256": "0516a385866c09368f0b5bcd1caff3366aace790fcd46e2bb032697bb172fd1f",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 13440,
+      "local_file": "b6589a25a2ef841d.source",
+      "notices": [
+        {
+          "path": "scrypt-0.11.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "scrypt-0.11.0/LICENSE-MIT",
+          "sha256": "c995204cc6bad2ed67dd41f7d89bb9f1a9d48e0edd745732b30640d7912089a4"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "scrypt",
+        "version": "0.11.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/password-hashes/tree/master/scrypt"
+      }
+    },
+    {
+      "id": "b1a5f131f962e244",
+      "label": "davey required: sec1 0.7.3",
+      "url": "https://static.crates.io/crates/sec1/sec1-0.7.3.crate",
+      "sha256": "d3e97a565f76233a6003f9f5c54be1d9c5bdfa3eccfb189469f11ec4901c47dc",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 17979,
+      "local_file": "b1a5f131f962e244.source",
+      "notices": [
+        {
+          "path": "sec1-0.7.3/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "sec1-0.7.3/LICENSE-MIT",
+          "sha256": "4a883ecc3bb1010faed542bf63d53e530fea5e5e12cf676aed588784298ba929"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "sec1",
+        "version": "0.7.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/sec1"
+      }
+    },
+    {
+      "id": "787da389f8b3cfd6",
+      "label": "davey required: semver 1.0.27",
+      "url": "https://static.crates.io/crates/semver/semver-1.0.27.crate",
+      "sha256": "d767eb0aabc880b29956c35734170f26ed551a859dbd361d140cdbeca61ab1e2",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 30081,
+      "local_file": "787da389f8b3cfd6.source",
+      "notices": [
+        {
+          "path": "semver-1.0.27/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "semver-1.0.27/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "semver",
+        "version": "1.0.27",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/semver"
+      }
+    },
+    {
+      "id": "3b3331d1c602bcb4",
+      "label": "davey required: serde 1.0.228",
+      "url": "https://static.crates.io/crates/serde/serde-1.0.228.crate",
+      "sha256": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 83652,
+      "local_file": "3b3331d1c602bcb4.source",
+      "notices": [
+        {
+          "path": "serde-1.0.228/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "serde-1.0.228/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "serde",
+        "version": "1.0.228",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/serde-rs/serde"
+      }
+    },
+    {
+      "id": "28414158c440b8f0",
+      "label": "davey required: serde_bytes 0.11.19",
+      "url": "https://static.crates.io/crates/serde_bytes/serde_bytes-0.11.19.crate",
+      "sha256": "a5d440709e79d88e51ac01c4b72fc6cb7314017bb7da9eeff678aa94c10e3ea8",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 13427,
+      "local_file": "28414158c440b8f0.source",
+      "notices": [
+        {
+          "path": "serde_bytes-0.11.19/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "serde_bytes-0.11.19/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "serde_bytes",
+        "version": "0.11.19",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/serde-rs/bytes"
+      }
+    },
+    {
+      "id": "b1f951a73c2edbe0",
+      "label": "davey required: serde_core 1.0.228",
+      "url": "https://static.crates.io/crates/serde_core/serde_core-1.0.228.crate",
+      "sha256": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 63111,
+      "local_file": "b1f951a73c2edbe0.source",
+      "notices": [
+        {
+          "path": "serde_core-1.0.228/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "serde_core-1.0.228/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "serde_core",
+        "version": "1.0.228",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/serde-rs/serde"
+      }
+    },
+    {
+      "id": "cac0b5ccf4020103",
+      "label": "davey required: serde_derive 1.0.228",
+      "url": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.228.crate",
+      "sha256": "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 59605,
+      "local_file": "cac0b5ccf4020103.source",
+      "notices": [
+        {
+          "path": "serde_derive-1.0.228/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "serde_derive-1.0.228/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "serde_derive",
+        "version": "1.0.228",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/serde-rs/serde"
+      }
+    },
+    {
+      "id": "6200204537aa869b",
+      "label": "davey required: serde_json 1.0.149",
+      "url": "https://static.crates.io/crates/serde_json/serde_json-1.0.149.crate",
+      "sha256": "83fc039473c5595ace860d8c4fafa220ff474b3fc6bfdb4293327f1a37e94d86",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 155994,
+      "local_file": "6200204537aa869b.source",
+      "notices": [
+        {
+          "path": "serde_json-1.0.149/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "serde_json-1.0.149/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "serde_json",
+        "version": "1.0.149",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/serde-rs/json"
+      }
+    },
+    {
+      "id": "353974a1bf2272e5",
+      "label": "davey required: sha2 0.10.9",
+      "url": "https://static.crates.io/crates/sha2/sha2-0.10.9.crate",
+      "sha256": "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 29271,
+      "local_file": "353974a1bf2272e5.source",
+      "notices": [
+        {
+          "path": "sha2-0.10.9/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "sha2-0.10.9/LICENSE-MIT",
+          "sha256": "b4eb00df6e2a4d22518fcaa6a2b4646f249b3a3c9814509b22bd2091f1392ff1"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "sha2",
+        "version": "0.10.9",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/hashes"
+      }
+    },
+    {
+      "id": "3e1832a0d57537c4",
+      "label": "davey required: signature 2.2.0",
+      "url": "https://static.crates.io/crates/signature/signature-2.2.0.crate",
+      "sha256": "77549399552de45a898a580c1b41d445bf730df867cc44e6c0233bbc4b8329de",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 15531,
+      "local_file": "3e1832a0d57537c4.source",
+      "notices": [
+        {
+          "path": "signature-2.2.0/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "signature-2.2.0/LICENSE-MIT",
+          "sha256": "b3470648aff02beb36d7a53240fc9260ed80ed93bd43bace6b67d7ef7336ee33"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "signature",
+        "version": "2.2.0",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/traits/tree/master/signature"
+      }
+    },
+    {
+      "id": "ffaf006bac41c166",
+      "label": "davey required: slab 0.4.12",
+      "url": "https://static.crates.io/crates/slab/slab-0.4.12.crate",
+      "sha256": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 19080,
+      "local_file": "ffaf006bac41c166.source",
+      "notices": [
+        {
+          "path": "slab-0.4.12/LICENSE",
+          "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "slab",
+        "version": "0.4.12",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/tokio-rs/slab"
+      }
+    },
+    {
+      "id": "d4887922fa9f5399",
+      "label": "davey required: smallvec 1.15.1",
+      "url": "https://static.crates.io/crates/smallvec/smallvec-1.15.1.crate",
+      "sha256": "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 38116,
+      "local_file": "d4887922fa9f5399.source",
+      "notices": [
+        {
+          "path": "smallvec-1.15.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "smallvec-1.15.1/LICENSE-MIT",
+          "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "smallvec",
+        "version": "1.15.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/servo/rust-smallvec"
+      }
+    },
+    {
+      "id": "3df1f57258e6cd35",
+      "label": "davey required: spki 0.7.3",
+      "url": "https://static.crates.io/crates/spki/spki-0.7.3.crate",
+      "sha256": "d91ed6c858b01f942cd56b37a94b3e0a1798290327d1236e4d9cf4eaca44d29d",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 16409,
+      "local_file": "3df1f57258e6cd35.source",
+      "notices": [
+        {
+          "path": "spki-0.7.3/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "spki-0.7.3/LICENSE-MIT",
+          "sha256": "c995204cc6bad2ed67dd41f7d89bb9f1a9d48e0edd745732b30640d7912089a4"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "spki",
+        "version": "0.7.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats/tree/master/spki"
+      }
+    },
+    {
+      "id": "c1b2842446fc2a51",
+      "label": "davey required: subtle 2.6.1",
+      "url": "https://static.crates.io/crates/subtle/subtle-2.6.1.crate",
+      "sha256": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 14562,
+      "local_file": "c1b2842446fc2a51.source",
+      "notices": [
+        {
+          "path": "subtle-2.6.1/LICENSE",
+          "sha256": "d1fc1bc0d155df60b2e7705b6b2ae02a05c96f948e1cec6e2fb86360b09f346b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "subtle",
+        "version": "2.6.1",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/dalek-cryptography/subtle"
+      }
+    },
+    {
+      "id": "f4bd4b89b8f96408",
+      "label": "davey required: syn 2.0.117",
+      "url": "https://static.crates.io/crates/syn/syn-2.0.117.crate",
+      "sha256": "e665b8803e7b1d2a727f4023456bbbbe74da67099c585258af0ad9c5013b9b99",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 306011,
+      "local_file": "f4bd4b89b8f96408.source",
+      "notices": [
+        {
+          "path": "syn-2.0.117/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "syn-2.0.117/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "syn",
+        "version": "2.0.117",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/syn"
+      }
+    },
+    {
+      "id": "96bcb72392697279",
+      "label": "davey required: thiserror 2.0.18",
+      "url": "https://static.crates.io/crates/thiserror/thiserror-2.0.18.crate",
+      "sha256": "4288b5bcbc7920c07a1149a35cf9590a2aa808e0bc1eafaade0b80947865fbc4",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 28875,
+      "local_file": "96bcb72392697279.source",
+      "notices": [
+        {
+          "path": "thiserror-2.0.18/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "thiserror-2.0.18/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "thiserror",
+        "version": "2.0.18",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/thiserror"
+      }
+    },
+    {
+      "id": "fad92d602b8ba041",
+      "label": "davey required: thiserror-impl 2.0.18",
+      "url": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.18.crate",
+      "sha256": "ebc4ee7f67670e9b64d05fa4253e753e016c6c95ff35b89b7941d6b856dec1d5",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 21413,
+      "local_file": "fad92d602b8ba041.source",
+      "notices": [
+        {
+          "path": "thiserror-impl-2.0.18/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "thiserror-impl-2.0.18/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "thiserror-impl",
+        "version": "2.0.18",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/dtolnay/thiserror"
+      }
+    },
+    {
+      "id": "8c178855cebc8b1a",
+      "label": "davey required: tls_codec 0.4.2",
+      "url": "https://static.crates.io/crates/tls_codec/tls_codec-0.4.2.crate",
+      "sha256": "0de2e01245e2bb89d6f05801c564fa27624dbd7b1846859876c7dad82e90bf6b",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 27213,
+      "local_file": "8c178855cebc8b1a.source",
+      "notices": [
+        {
+          "path": "tls_codec-0.4.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "tls_codec-0.4.2/LICENSE-MIT",
+          "sha256": "904801faf3f1850328af8e1aa1047b9190cc22ed40df5c87f2d93d17f847ef67"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "tls_codec",
+        "version": "0.4.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats"
+      }
+    },
+    {
+      "id": "efb7b1c123e4d258",
+      "label": "davey required: tls_codec_derive 0.4.2",
+      "url": "https://static.crates.io/crates/tls_codec_derive/tls_codec_derive-0.4.2.crate",
+      "sha256": "2d2e76690929402faae40aebdda620a2c0e25dd6d3b9afe48867dfd95991f4bd",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 25155,
+      "local_file": "efb7b1c123e4d258.source",
+      "notices": [
+        {
+          "path": "tls_codec_derive-0.4.2/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "tls_codec_derive-0.4.2/LICENSE-MIT",
+          "sha256": "904801faf3f1850328af8e1aa1047b9190cc22ed40df5c87f2d93d17f847ef67"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "tls_codec_derive",
+        "version": "0.4.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/formats"
+      }
+    },
+    {
+      "id": "2383111f8294b0f1",
+      "label": "davey required: tracing 0.1.44",
+      "url": "https://static.crates.io/crates/tracing/tracing-0.1.44.crate",
+      "sha256": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 463135,
+      "local_file": "2383111f8294b0f1.source",
+      "notices": [
+        {
+          "path": "tracing-0.1.44/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "tracing",
+        "version": "0.1.44",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/tokio-rs/tracing"
+      }
+    },
+    {
+      "id": "41870d43ed246051",
+      "label": "davey required: tracing-attributes 0.1.31",
+      "url": "https://static.crates.io/crates/tracing-attributes/tracing-attributes-0.1.31.crate",
+      "sha256": "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 39733,
+      "local_file": "41870d43ed246051.source",
+      "notices": [
+        {
+          "path": "tracing-attributes-0.1.31/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "tracing-attributes",
+        "version": "0.1.31",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/tokio-rs/tracing"
+      }
+    },
+    {
+      "id": "498faa3ab401013e",
+      "label": "davey required: tracing-core 0.1.36",
+      "url": "https://static.crates.io/crates/tracing-core/tracing-core-0.1.36.crate",
+      "sha256": "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 63967,
+      "local_file": "498faa3ab401013e.source",
+      "notices": [
+        {
+          "path": "tracing-core-0.1.36/LICENSE",
+          "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+        },
+        {
+          "path": "tracing-core-0.1.36/src/spin/LICENSE",
+          "sha256": "58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "tracing-core",
+        "version": "0.1.36",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/tokio-rs/tracing"
+      }
+    },
+    {
+      "id": "81a30094a35b6e77",
+      "label": "davey required: typenum 1.19.0",
+      "url": "https://static.crates.io/crates/typenum/typenum-1.19.0.crate",
+      "sha256": "562d481066bde0658276a35467c4af00bdc6ee726305698a55b86e61d7ad82bb",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 76414,
+      "local_file": "81a30094a35b6e77.source",
+      "notices": [
+        {
+          "path": "typenum-1.19.0/LICENSE",
+          "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a"
+        },
+        {
+          "path": "typenum-1.19.0/LICENSE-APACHE",
+          "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406"
+        },
+        {
+          "path": "typenum-1.19.0/LICENSE-MIT",
+          "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "typenum",
+        "version": "1.19.0",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/paholg/typenum"
+      }
+    },
+    {
+      "id": "bd25e3b6c9eea147",
+      "label": "davey required: unicode-ident 1.0.24",
+      "url": "https://static.crates.io/crates/unicode-ident/unicode-ident-1.0.24.crate",
+      "sha256": "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 49298,
+      "local_file": "bd25e3b6c9eea147.source",
+      "notices": [
+        {
+          "path": "unicode-ident-1.0.24/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "unicode-ident-1.0.24/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "path": "unicode-ident-1.0.24/LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "unicode-ident",
+        "version": "1.0.24",
+        "declared_spdx": "(MIT OR Apache-2.0) AND Unicode-3.0",
+        "repository": "https://github.com/dtolnay/unicode-ident"
+      }
+    },
+    {
+      "id": "5343c5c6e5c75b37",
+      "label": "davey required: unicode-segmentation 1.13.2",
+      "url": "https://static.crates.io/crates/unicode-segmentation/unicode-segmentation-1.13.2.crate",
+      "sha256": "9629274872b2bfaf8d66f5f15725007f635594914870f65218920345aa11aa8c",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 111829,
+      "local_file": "5343c5c6e5c75b37.source",
+      "notices": [
+        {
+          "path": "unicode-segmentation-1.13.2/COPYRIGHT",
+          "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d"
+        },
+        {
+          "path": "unicode-segmentation-1.13.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "unicode-segmentation-1.13.2/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "unicode-segmentation",
+        "version": "1.13.2",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/unicode-rs/unicode-segmentation"
+      }
+    },
+    {
+      "id": "be48ac53859aa376",
+      "label": "davey required: universal-hash 0.5.1",
+      "url": "https://static.crates.io/crates/universal-hash/universal-hash-0.5.1.crate",
+      "sha256": "fc1de2c688dc15305988b563c3854064043356019f97a4b46276fe734c4f07ea",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 9146,
+      "local_file": "be48ac53859aa376.source",
+      "notices": [
+        {
+          "path": "universal-hash-0.5.1/LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "path": "universal-hash-0.5.1/LICENSE-MIT",
+          "sha256": "6b50510a0400c72172355cc5d2ba0f2c5c2eb33149b8f96539dc345fdc484920"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "universal-hash",
+        "version": "0.5.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/RustCrypto/traits"
+      }
+    },
+    {
+      "id": "aa1bf80919a1f87b",
+      "label": "davey required: winapi 0.3.9",
+      "url": "https://static.crates.io/crates/winapi/winapi-0.3.9.crate",
+      "sha256": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 1200382,
+      "local_file": "aa1bf80919a1f87b.source",
+      "notices": [
+        {
+          "path": "winapi-0.3.9/LICENSE-APACHE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        },
+        {
+          "path": "winapi-0.3.9/LICENSE-MIT",
+          "sha256": "ce7bc3499fee93d5022ef430d5e4201e79a6d9154f3974e42f41349f0569e09b"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "winapi",
+        "version": "0.3.9",
+        "declared_spdx": "MIT/Apache-2.0",
+        "repository": "https://github.com/retep998/winapi-rs"
+      }
+    },
+    {
+      "id": "5cad69c6c9268332",
+      "label": "davey required: windows-link 0.2.1",
+      "url": "https://static.crates.io/crates/windows-link/windows-link-0.2.1.crate",
+      "sha256": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 6133,
+      "local_file": "5cad69c6c9268332.source",
+      "notices": [
+        {
+          "path": "windows-link-0.2.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "windows-link-0.2.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "windows-link",
+        "version": "0.2.1",
+        "declared_spdx": "MIT OR Apache-2.0",
+        "repository": "https://github.com/microsoft/windows-rs"
+      }
+    },
+    {
+      "id": "b00393d5623fb350",
+      "label": "davey required: x25519-dalek 2.0.1",
+      "url": "https://static.crates.io/crates/x25519-dalek/x25519-dalek-2.0.1.crate",
+      "sha256": "c7e468321c81fb07fa7f4c636c3972b9100f0346e5b6a9f2bd0603a52f7ed277",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 87820,
+      "local_file": "b00393d5623fb350.source",
+      "notices": [
+        {
+          "path": "x25519-dalek-2.0.1/LICENSE",
+          "sha256": "bebc725b8cb1ba1ed1798cb505cf31bf9bce4cbe942baf358b642666ba8186bd"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "x25519-dalek",
+        "version": "2.0.1",
+        "declared_spdx": "BSD-3-Clause",
+        "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/x25519-dalek"
+      }
+    },
+    {
+      "id": "d1a7b716aedbc380",
+      "label": "davey required: zerocopy 0.8.47",
+      "url": "https://static.crates.io/crates/zerocopy/zerocopy-0.8.47.crate",
+      "sha256": "efbb2a062be311f2ba113ce66f697a4dc589f85e78a4aea276200804cea0ed87",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 281496,
+      "local_file": "d1a7b716aedbc380.source",
+      "notices": [
+        {
+          "path": "zerocopy-0.8.47/LICENSE-APACHE",
+          "sha256": "9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3"
+        },
+        {
+          "path": "zerocopy-0.8.47/LICENSE-BSD",
+          "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32"
+        },
+        {
+          "path": "zerocopy-0.8.47/LICENSE-MIT",
+          "sha256": "1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "zerocopy",
+        "version": "0.8.47",
+        "declared_spdx": "BSD-2-Clause OR Apache-2.0 OR MIT",
+        "repository": "https://github.com/google/zerocopy"
+      }
+    },
+    {
+      "id": "c05d9f5d1a469214",
+      "label": "davey required: zeroize 1.8.2",
+      "url": "https://static.crates.io/crates/zeroize/zeroize-1.8.2.crate",
+      "sha256": "b97154e67e32c85465826e8bcc1c59429aaaf107c1e4a9e53c8d8ccd5eff88d0",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 20907,
+      "local_file": "c05d9f5d1a469214.source",
+      "notices": [
+        {
+          "path": "zeroize-1.8.2/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "zeroize-1.8.2/LICENSE-MIT",
+          "sha256": "0b04ee3ce0021a922f43f37a17fee09a5a1ee6d1f4e149d5bf75b72395a49c72"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "zeroize",
+        "version": "1.8.2",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/utils"
+      }
+    },
+    {
+      "id": "32f2e24dfab3ed9f",
+      "label": "davey required: zeroize_derive 1.4.3",
+      "url": "https://static.crates.io/crates/zeroize_derive/zeroize_derive-1.4.3.crate",
+      "sha256": "85a5b4158499876c763cb03bc4e49185d3cccbabb15b33c627f7884f43db852e",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 11695,
+      "local_file": "32f2e24dfab3ed9f.source",
+      "notices": [
+        {
+          "path": "zeroize_derive-1.4.3/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "zeroize_derive-1.4.3/LICENSE-MIT",
+          "sha256": "90a8b6622d5e3faa3055007a9ab99c4e99a51e6ebdccbada7530cb16dc2bd4fb"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "zeroize_derive",
+        "version": "1.4.3",
+        "declared_spdx": "Apache-2.0 OR MIT",
+        "repository": "https://github.com/RustCrypto/utils/tree/master/zeroize/derive"
+      }
+    },
+    {
+      "id": "df5d99a440b06d10",
+      "label": "davey required: zmij 1.0.21",
+      "url": "https://static.crates.io/crates/zmij/zmij-1.0.21.crate",
+      "sha256": "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa",
+      "relation": "exact crate source from wheel SBOM + pinned upstream Cargo.lock",
+      "bytes": 26665,
+      "local_file": "df5d99a440b06d10.source",
+      "notices": [
+        {
+          "path": "zmij-1.0.21/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "supplemental_notice_ids": [],
+      "component": {
+        "name": "zmij",
+        "version": "1.0.21",
+        "declared_spdx": "MIT",
+        "repository": "https://github.com/dtolnay/zmij"
+      }
+    },
+    {
+      "id": "a1f641fc56ecb670",
+      "label": "davey workspace 0.2.1",
+      "url": "https://codeload.github.com/Snazzah/davey/tar.gz/fbe6acf48e2a5becdb4156c743f5502d2225509b",
+      "sha256": "7d0d68ab294b9d3f8d6d6952e88fd3f4a5b9365a3ee05f1c74aafb1788e7d388",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 206138,
+      "local_file": "a1f641fc56ecb670.source",
+      "notices": [
+        {
+          "path": "davey-fbe6acf48e2a5becdb4156c743f5502d2225509b/LICENSE",
+          "sha256": "90760006b6e6c76a67476de39bee25e42e584679eac5d608765355d5d54e8afa"
+        }
+      ],
+      "supplemental_notice_ids": []
+    }
+  ],
+  "total_source_bytes": 46142130,
+  "notice_bundle_sha256": "a3a2e16e16b169ba000dcc7bd518ee36fcda54a5a67a8ef8487cb45f76c74398",
+  "complete_corresponding_source": false,
+  "evidence_files": [
+    {
+      "id": "5f1773f2f60f50c1",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/026a87ab6d88ad3626b9fbbf3710d1e0483c1849/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "5f1773f2f60f50c1.text",
+      "covers_archive_ids": [
+        "7d75d20c3ca6d3e2"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "97d3c7723bb1ed2a",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/026a87ab6d88ad3626b9fbbf3710d1e0483c1849/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "97d3c7723bb1ed2a.text",
+      "covers_archive_ids": [
+        "7d75d20c3ca6d3e2"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "80cbbc386c8b23c4",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/316fcd6c19c2e33bd0429e1319b6557d91038512/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "80cbbc386c8b23c4.text",
+      "covers_archive_ids": [
+        "d2807333138e2f65"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "0e262aac53478fd7",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/316fcd6c19c2e33bd0429e1319b6557d91038512/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "0e262aac53478fd7.text",
+      "covers_archive_ids": [
+        "d2807333138e2f65"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "c1c3215f42bb3ff4",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/5732f8d113972da8ce19d3f9dd7763a0409b1c25/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "c1c3215f42bb3ff4.text",
+      "covers_archive_ids": [
+        "ae78721d71526204",
+        "9a4201ca5cc3a19b",
+        "92ffea489a89da9f",
+        "7595a181c5baf9d7",
+        "505e1cfc78b791d1",
+        "61de1e11326e80ce",
+        "d9c815b24c3db3e5",
+        "45a044cf6c25401a",
+        "d18ec19b73d75f5d"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "f5f88e8b5f56a46e",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/5732f8d113972da8ce19d3f9dd7763a0409b1c25/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "f5f88e8b5f56a46e.text",
+      "covers_archive_ids": [
+        "ae78721d71526204",
+        "9a4201ca5cc3a19b",
+        "92ffea489a89da9f",
+        "7595a181c5baf9d7",
+        "505e1cfc78b791d1",
+        "61de1e11326e80ce",
+        "d9c815b24c3db3e5",
+        "45a044cf6c25401a",
+        "d18ec19b73d75f5d"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "24f7a7ffe49648d6",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/8ebe73237378c80b86a953ec8a77bdd3299918e7/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "24f7a7ffe49648d6.text",
+      "covers_archive_ids": [
+        "cc97f51f19294a24"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "535b9acc0eb974f8",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/8ebe73237378c80b86a953ec8a77bdd3299918e7/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "535b9acc0eb974f8.text",
+      "covers_archive_ids": [
+        "cc97f51f19294a24"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "d1d0f98c7cdf035a",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/a0b2887b1b22b5d502f97787f0c3f99a598b1a89/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "d1d0f98c7cdf035a.text",
+      "covers_archive_ids": [
+        "38ef6ffc05a33f22"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "46fb6f5307e4ef58",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/a0b2887b1b22b5d502f97787f0c3f99a598b1a89/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "46fb6f5307e4ef58.text",
+      "covers_archive_ids": [
+        "38ef6ffc05a33f22"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "a7878ed68d7dc1b0",
+      "label": "cryspen/libcrux:LICENSE",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/f0c2b0a9506bdb28e3ecfeed07c64532da542b21/LICENSE",
+      "sha256": "c517c468fc7f8d83319dd8b3743923f6891e0dfbaf7c57a874758c8f39b98564",
+      "bytes": 10756,
+      "local_file": "a7878ed68d7dc1b0.text",
+      "covers_archive_ids": [
+        "b4c5ceeb76b9332a",
+        "d76b96832af89235",
+        "058e2c2c8e28e7a1",
+        "67082ca6bfaebe28",
+        "2e346b7936da031a",
+        "2972bd88c8e624f9"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "ac0fc507e4f45aa0",
+      "label": "cryspen/libcrux:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/cryspen/libcrux/f0c2b0a9506bdb28e3ecfeed07c64532da542b21/LICENSE-MIT",
+      "sha256": "e40d41f94826514279cc7648088180e19621f7acd281dd394a0534d535da51fd",
+      "bytes": 1064,
+      "local_file": "ac0fc507e4f45aa0.text",
+      "covers_archive_ids": [
+        "b4c5ceeb76b9332a",
+        "d76b96832af89235",
+        "058e2c2c8e28e7a1",
+        "67082ca6bfaebe28",
+        "2e346b7936da031a",
+        "2972bd88c8e624f9"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "1ca808470fd59113",
+      "label": "dropbox/rust-alloc-no-stdlib:LICENSE",
+      "url": "https://raw.githubusercontent.com/dropbox/rust-alloc-no-stdlib/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE",
+      "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae",
+      "bytes": 1483,
+      "local_file": "1ca808470fd59113.text",
+      "covers_archive_ids": [
+        "2f7b0b5be16c03a1"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "c0b6b2f4d9d64bfa",
+      "label": "hacspec/hax:LICENSE",
+      "url": "https://raw.githubusercontent.com/hacspec/hax/87ba96831ecfeb7dbb54efcf97036fbc5f25bc71/LICENSE",
+      "sha256": "9a50bad5a51e0ad726ea3a7f4b7b758e1b4d1784e6abefe1367f5bf01e972725",
+      "bytes": 10756,
+      "local_file": "c0b6b2f4d9d64bfa.text",
+      "covers_archive_ids": [
+        "4b6f3a4b2641da5d",
+        "8b641a00399857d2"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "8fccf755fc4df808",
+      "label": "napi-rs/napi-rs:LICENSE",
+      "url": "https://raw.githubusercontent.com/napi-rs/napi-rs/0b80be8d9e64ba6c1733fcf31533e4f58bfc46b4/LICENSE",
+      "sha256": "3f1ce66533302df3a32edbfdfc0b78f0dd34659e4c1f5817162e5ea3c2297215",
+      "bytes": 2138,
+      "local_file": "8fccf755fc4df808.text",
+      "covers_archive_ids": [
+        "3f4f6d30de3fd661"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "0a1b6eca17b62fa8",
+      "label": "napi-rs/napi-rs:LICENSE",
+      "url": "https://raw.githubusercontent.com/napi-rs/napi-rs/7f65844403ae5c23ec30e05f0480e1f468c4b65b/LICENSE",
+      "sha256": "3f1ce66533302df3a32edbfdfc0b78f0dd34659e4c1f5817162e5ea3c2297215",
+      "bytes": 2138,
+      "local_file": "0a1b6eca17b62fa8.text",
+      "covers_archive_ids": [
+        "9f6875f21fcb2dac",
+        "729ff1abb8918796"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "7b2055ce1496ef58",
+      "label": "napi-rs/napi-rs:LICENSE",
+      "url": "https://raw.githubusercontent.com/napi-rs/napi-rs/be4b16ca00aa2cecd19be6ffe6de59495b471b14/LICENSE",
+      "sha256": "3f1ce66533302df3a32edbfdfc0b78f0dd34659e4c1f5817162e5ea3c2297215",
+      "bytes": 2138,
+      "local_file": "7b2055ce1496ef58.text",
+      "covers_archive_ids": [
+        "1c00851880160b30"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "0293d9ebdf245a10",
+      "label": "openmls/openmls:LICENSE",
+      "url": "https://raw.githubusercontent.com/openmls/openmls/47dbedecad0c1fd8eb5368d582250ebfcc1e1ce6/LICENSE",
+      "sha256": "43e5e3c4b5cca67f9ea912f7e1929702a848aa765d3b3e14f25d3838a5a5565d",
+      "bytes": 1058,
+      "local_file": "0293d9ebdf245a10.text",
+      "covers_archive_ids": [
+        "03fc2d0bd8f3679b",
+        "517cb324b67427f3"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "cb217a70e073dbb2",
+      "label": "openmls/openmls:LICENSE",
+      "url": "https://raw.githubusercontent.com/openmls/openmls/6b85f0edc560b4fe0f5b9266092947a774614f3f/LICENSE",
+      "sha256": "43e5e3c4b5cca67f9ea912f7e1929702a848aa765d3b3e14f25d3838a5a5565d",
+      "bytes": 1058,
+      "local_file": "cb217a70e073dbb2.text",
+      "covers_archive_ids": [
+        "1c9d76a0795dfb2c",
+        "957ad41d6d3819da",
+        "a8e9ca3d1615c0ac"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "04973e9ca920d184",
+      "label": "tauri-apps/tauri:LICENSE-APACHE-2.0",
+      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/e8a798648533627cda58889c09ec970a47e56dc8/LICENSE-APACHE-2.0",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174,
+      "local_file": "04973e9ca920d184.text",
+      "covers_archive_ids": [
+        "44e6e6859f414761"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "6d8ad4e370f3772c",
+      "label": "tauri-apps/tauri:LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/e8a798648533627cda58889c09ec970a47e56dc8/LICENSE-MIT",
+      "sha256": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d",
+      "bytes": 1090,
+      "local_file": "6d8ad4e370f3772c.text",
+      "covers_archive_ids": [
+        "44e6e6859f414761"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "a4a18ad4cd485d85",
+      "label": "tauri-apps/tauri:LICENSE.spdx",
+      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/e8a798648533627cda58889c09ec970a47e56dc8/LICENSE.spdx",
+      "sha256": "5e834fe9788c524210deda859c46a550ffa5aa0cba9ea0572f0d81120e97c008",
+      "bytes": 889,
+      "local_file": "a4a18ad4cd485d85.text",
+      "covers_archive_ids": [
+        "44e6e6859f414761"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "6e0b3b085a2bb182",
+      "label": "wravery/webview2-rs:LICENSE",
+      "url": "https://raw.githubusercontent.com/wravery/webview2-rs/dffa41a8a46d3f5565eefbff2de57d38d399f158/LICENSE",
+      "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73",
+      "bytes": 1067,
+      "local_file": "6e0b3b085a2bb182.text",
+      "covers_archive_ids": [
+        "f295f3c139e440ed"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "f0e3df9e4c2d4d1a",
+      "label": "wravery/webview2-rs:LICENSE",
+      "url": "https://raw.githubusercontent.com/wravery/webview2-rs/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE",
+      "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73",
+      "bytes": 1067,
+      "local_file": "f0e3df9e4c2d4d1a.text",
+      "covers_archive_ids": [
+        "324e9caa4de70dbb",
+        "11ea728a23e4e547"
+      ],
+      "relation": "workspace root notice at exact .cargo_vcs_info commit"
+    },
+    {
+      "id": "08461ba7130b2b95",
+      "label": "SPDX license-list-data v3.27.0: MPL-2.0",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/MPL-2.0.txt",
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "bytes": 16727,
+      "local_file": "08461ba7130b2b95.text",
+      "relation": "standard license/exception text; does not establish a grant by any component author",
+      "covers_archive_ids": []
+    },
+    {
+      "id": "d79a6ba6ace20d1d",
+      "label": "SPDX license-list-data v3.27.0: GPL-3.0-or-later",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/GPL-3.0-or-later.txt",
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
+      "bytes": 34674,
+      "local_file": "d79a6ba6ace20d1d.text",
+      "relation": "standard license/exception text; does not establish a grant by any component author",
+      "covers_archive_ids": []
+    },
+    {
+      "id": "9528c26241f296dc",
+      "label": "SPDX license-list-data v3.27.0: LGPL-3.0-or-later",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/LGPL-3.0-or-later.txt",
+      "sha256": "996af0513df21f7496288951c41428a03c174e9e4a9d63665c57d670f845ccb1",
+      "bytes": 42098,
+      "local_file": "9528c26241f296dc.text",
+      "relation": "standard license/exception text; does not establish a grant by any component author",
+      "covers_archive_ids": []
+    },
+    {
+      "id": "d960a5a0c77c89ea",
+      "label": "SPDX license-list-data v3.27.0: LLVM-exception",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/LLVM-exception.txt",
+      "sha256": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e",
+      "bytes": 919,
+      "local_file": "d960a5a0c77c89ea.text",
+      "relation": "standard license/exception text; does not establish a grant by any component author",
+      "covers_archive_ids": []
+    }
+  ],
+  "unresolved_notice_archives": [
+    "f299c65370d843ef",
+    "2b11f4a29d195248",
+    "512d92b5674051db",
+    "11909a21fcfbada9",
+    "47515617bcf1102e",
+    "66cd2e2d84b01b9d"
+  ],
+  "notice_text_count": 324,
+  "source_completeness_note": "Exact archives and available notices, not a complete native corresponding-source closure or legal approval.",
+  "component_notices": [
+    {
+      "source_id": "512d92b5674051db",
+      "name": "hpke-rs",
+      "version": "0.6.1",
+      "declared_spdx": "MPL-2.0",
+      "published_authors": [
+        "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+      ],
+      "repository": "https://github.com/cryspen/hpke-rs",
+      "license_terms_source_id": "08461ba7130b2b95",
+      "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+    },
+    {
+      "source_id": "11909a21fcfbada9",
+      "name": "hpke-rs-crypto",
+      "version": "0.6.1",
+      "declared_spdx": "MPL-2.0",
+      "published_authors": [
+        "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+      ],
+      "repository": "https://github.com/cryspen/hpke-rs",
+      "license_terms_source_id": "08461ba7130b2b95",
+      "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+    },
+    {
+      "source_id": "47515617bcf1102e",
+      "name": "hpke-rs-libcrux",
+      "version": "0.6.1",
+      "declared_spdx": "MPL-2.0",
+      "published_authors": [
+        "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+      ],
+      "repository": "https://github.com/cryspen/hpke-rs",
+      "license_terms_source_id": "08461ba7130b2b95",
+      "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+    },
+    {
+      "source_id": "66cd2e2d84b01b9d",
+      "name": "hpke-rs-rust-crypto",
+      "version": "0.6.1",
+      "declared_spdx": "MPL-2.0",
+      "published_authors": [
+        "Franziskus Kiefer <franziskuskiefer@gmail.com>"
+      ],
+      "repository": "https://github.com/cryspen/hpke-rs",
+      "license_terms_source_id": "08461ba7130b2b95",
+      "notice": "Author metadata is reproduced as published, not converted into an invented copyright statement. Exact crate source and all original notices retained; upstream has no separate LICENSE/LICENCE file."
+    }
+  ]
+}

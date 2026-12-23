@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "base": [
+    {
+      "url": "https://github.com/msys2/msys2-installer/releases/download/2026-12-16/msys2-base-x86_64-20261216.sfx.exe",
+      "bytes": 43488272,
+      "sha256": "a05733f07e50a41649316ed7d850f50ecaf1750b2a1bfba3fd31f9d9dfe41024"
+    },
+    {
+      "url": "https://github.com/msys2/msys2-installer/releases/download/2026-12-16/msys2-base-x86_64-20261216.sfx.exe.sig",
+      "bytes": 566,
+      "sha256": "97774b18bd8c89be16d26c04d99f3ef46f328178f7e6af697982a8d461afd987"
+    }
+  ],
+  "base_release": "2026-12-16",
+  "pgp_primary_fingerprint": "0EBF782C5D53F7E5FB02A66746BD761F7A49B0EC",
+  "pgp_signing_subkey": "E0AA0F031DBD80FFBA57B06D5A62D0CAB6264964",
+  "verification": "GPG VALIDSIG with independently published MSYS2 fingerprint; isolated keyring; no trust modification to user keyring",
+  "packages": [
+    {
+      "name": "diffutils-3.12-1-x86_64.pkg.tar.zst",
+      "bytes": 394515,
+      "sha256": "7902c8ce3d4dd69a0f5e98dc9d5c83c17b23314ba486169db57ef6e2835ce3b6",
+      "url": "https://repo.msys2.org/msys/x86_64/diffutils-3.12-1-x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "diffutils-3.12-1-x86_64.pkg.tar.zst.sig",
+      "bytes": 566,
+      "sha256": "f25457caac4b77e5341e8fd02a53e696a023024ed398992eec199a43fd26c811",
+      "url": "https://repo.msys2.org/msys/x86_64/diffutils-3.12-1-x86_64.pkg.tar.zst.sig"
+    },
+    {
+      "name": "make-4.4.1-3-x86_64.pkg.tar.zst",
+      "bytes": 514683,
+      "sha256": "af0bdba17f06fe037f0194069adaa31a8fe45f1a11381501896aea1fae37bd5d",
+      "url": "https://repo.msys2.org/msys/x86_64/make-4.4.1-3-x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "make-4.4.1-3-x86_64.pkg.tar.zst.sig",
+      "bytes": 566,
+      "sha256": "7f53c96aeb1a29d9917e2b00e9f709fbdc5b0458e6535e88b1fed69365191265",
+      "url": "https://repo.msys2.org/msys/x86_64/make-4.4.1-3-x86_64.pkg.tar.zst.sig"
+    },
+    {
+      "name": "nasm-3.02-1-x86_64.pkg.tar.zst",
+      "bytes": 420069,
+      "sha256": "1ab3d9d7f86f57a66cc506799648527b9215c3eb1b7bd404d886d59b503a05b7",
+      "url": "https://repo.msys2.org/msys/x86_64/nasm-3.02-1-x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "nasm-3.02-1-x86_64.pkg.tar.zst.sig",
+      "bytes": 566,
+      "sha256": "945695a7d715c5c01519493be751cd36a22fb993a5a7069bff0a2a5a83ff7dc9",
+      "url": "https://repo.msys2.org/msys/x86_64/nasm-3.02-1-x86_64.pkg.tar.zst.sig"
+    },
+    {
+      "name": "pkgconf-3.0.11-1-x86_64.pkg.tar.zst",
+      "bytes": 121011,
+      "sha256": "7a0ab528bac969e66d65f3a0a510cbc85dad3d8a201b421aab94c485a8eb9022",
+      "url": "https://repo.msys2.org/msys/x86_64/pkgconf-3.0.11-1-x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "pkgconf-3.0.11-1-x86_64.pkg.tar.zst.sig",
+      "bytes": 566,
+      "sha256": "f4b4330ec894d47a22b2aaf9a1db51882d3957f706e63c4c9a2dca7644188aa1",
+      "url": "https://repo.msys2.org/msys/x86_64/pkgconf-3.0.11-1-x86_64.pkg.tar.zst.sig"
+    }
+  ],
+  "package_validation": "pacman -Qi: SHA-256 Sum Signature for make/pkgconf/diffutils/nasm",
+  "compiler": "MSVC 14.52.37025 / cl 19.52.37032; existing VS2026 Community, v145; no global installation",
+  "build_tool_only": true,
+  "limits": {
+    "download_bytes": 1073741824,
+    "temporary_disk_bytes": 3221225472,
+    "elapsed_seconds": 2700
+  },
+  "owner_redistribution_eligibility": "Conditional; no private account/license records read",
+  "failed_metadata": "VS LTSC .vsman mismatch rejected; official winget exact VC 14.40.33810 and Microsoft Authenticode independently verified"
+}

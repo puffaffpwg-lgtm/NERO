@@ -1,0 +1,13 @@
+[project]
+name = "nero-backend"
+version = "0.1.0"
+description = "Standalone local backend foundation for NERO"
+requires-python = ">=3.12,<3.13"
+
+# Dependency workflow: pip + venv; install requirements.lock.
+# requirements.in records the direct dependencies for deliberate lock updates.
+# Run from backend/; packaging for desktop distribution is a later task.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-config --strict-markers"

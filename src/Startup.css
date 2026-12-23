@@ -1,0 +1,16 @@
+.startup-screen { min-height:calc(100vh - 44px); display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:16px; padding:24px; box-sizing:border-box; background:#101015; color:#e4def0; font:16px/1.6 system-ui,sans-serif; }
+.startup-screen h1 { font-size:26px; letter-spacing:8px; margin:0; font-weight:400; }
+.startup-screen h2 { font-size:19px; font-weight:400; margin:0; }
+.startup-screen p { max-width:540px; color:#b7afc8; }
+.startup-screen button { background:#31273f; color:#eee7fa; border:1px solid #9a7abe; padding:12px 22px; border-radius:12px; cursor:pointer; font:inherit; }
+.startup-screen button:focus-visible { outline:2px solid #9cd6eb; outline-offset:4px; }
+.startup-mark { font-size:64px; color:#ba9ce4; text-shadow:0 0 30px #8359bd66; }
+body > #root > .window-titlebar { display:flex; height:44px; background:#101015; color:#e4def0; border-bottom:1px solid #6d627c36; }
+body > #root > .window-titlebar .window-drag { flex:1; display:flex; align-items:center; gap:20px; padding-left:24px; }
+body > #root > .window-titlebar .window-caption { font-size:14px; color:#b7afc8; }
+body > #root > .window-titlebar .window-controls { display:flex; }
+body > #root > .window-titlebar button { width:48px; color:inherit; border:0; background:transparent; }
+body > #root > .window-titlebar svg { width:16px; height:16px; stroke:currentColor; fill:none; }
+.startup-progress { width:160px; height:2px; background:linear-gradient(90deg,transparent,#b795e5,transparent); animation:startup-wait 1.5s ease-in-out infinite; }
+@keyframes startup-wait { 50% { opacity:.25; transform:scaleX(.65); } }
+@media(prefers-reduced-motion:reduce) { .startup-progress { animation:none; } }

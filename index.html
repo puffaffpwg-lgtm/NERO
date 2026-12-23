@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NERO</title>
+    <style>html,body{margin:0;background:#101015;color:#e4def0;font:16px system-ui,sans-serif}.early-start{min-height:100vh;display:grid;place-content:center;text-align:center;gap:18px}.early-start strong{font-size:28px;letter-spacing:8px;font-weight:400}.early-start p{color:#b7afc8}.early-start button{background:#31273f;color:#eee7fa;padding:12px;border:1px solid #9a7abe;border-radius:12px}</style>
+  </head>
+
+  <body>
+    <div id="root"><div class="early-start"><strong>NERO</strong><p id="early-stage" role="status">Запуск интерфейса…</p><button id="early-retry" hidden>Повторить загрузку</button></div></div>
+    <script>performance.mark("nero-html-ready");document.getElementById("early-retry").addEventListener("click",function(){location.reload();});window.addEventListener("error",function(){var stage=document.getElementById("early-stage");if(stage){stage.textContent="Не удалось загрузить интерфейс.";document.getElementById("early-retry").hidden=false;}});setTimeout(function(){var stage=document.getElementById("early-stage");if(stage){stage.textContent="Загрузка интерфейса занимает больше времени, чем обычно.";document.getElementById("early-retry").hidden=false;}},20000);</script>
+    <noscript>Для интерфейса NERO требуется JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

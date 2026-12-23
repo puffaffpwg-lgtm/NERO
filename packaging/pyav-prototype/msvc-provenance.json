@@ -1,0 +1,70 @@
+{
+  "official_terms": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution",
+  "owner_license_eligibility_verified": false,
+  "files_replaced": false,
+  "files": [
+    {
+      "path": "backend/_internal/ucrtbase.dll",
+      "sha256": "3239227d27667ba20d10a880751924e5719de0078f9fce232d149d383f7681f6",
+      "source_record": "old candidate retained",
+      "exact_redist_match": false,
+      "note": "OS UCRT or wheel-renamed runtime; do not infer a redistributable source from name/signature alone"
+    },
+    {
+      "path": "backend/_internal/VCRUNTIME140.dll",
+      "sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+      "exact_redist_match": true
+    },
+    {
+      "path": "backend/_internal/VCRUNTIME140_1.dll",
+      "sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+      "exact_redist_match": true
+    },
+    {
+      "path": "stt/_internal/msvcp140.dll",
+      "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+      "exact_redist_match": false
+    },
+    {
+      "path": "stt/_internal/MSVCP140_1.dll",
+      "sha256": "456aebccb449fcba35f1109c259ba0aa10923e660f4de812a490d35f37f54fc9",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "1c6522f4d005539109aa040f063659704bfda94a224142f50942573cfbcf7ec9",
+      "exact_redist_match": false
+    },
+    {
+      "path": "stt/_internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "source_record": "old candidate retained",
+      "exact_redist_match": false,
+      "note": "OS UCRT or wheel-renamed runtime; do not infer a redistributable source from name/signature alone"
+    },
+    {
+      "path": "stt/_internal/ucrtbase.dll",
+      "sha256": "3239227d27667ba20d10a880751924e5719de0078f9fce232d149d383f7681f6",
+      "source_record": "old candidate retained",
+      "exact_redist_match": false,
+      "note": "OS UCRT or wheel-renamed runtime; do not infer a redistributable source from name/signature alone"
+    },
+    {
+      "path": "stt/_internal/vcruntime140.dll",
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+      "exact_redist_match": false
+    },
+    {
+      "path": "stt/_internal/vcruntime140_1.dll",
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "source_record": "old candidate retained",
+      "official_vs2026_redist_sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+      "exact_redist_match": false
+    }
+  ]
+}

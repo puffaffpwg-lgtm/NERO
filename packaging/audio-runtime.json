@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "ffmpeg_root": ".release-tools/audio-production/ffmpeg",
+  "ffmpeg_revision": "n8.1.4-43-gfc652537fd",
+  "ffmpeg_license_report": "LGPL version 2.1 or later",
+  "external_runtime_libraries": [
+    "Opus 1.5.2 statically linked; BSD-3-Clause and patent terms"
+  ],
+  "ffmpeg_files": [
+    {
+      "path": "bin/avcodec-62.dll",
+      "bytes": 1534976,
+      "sha256": "34ca84132076af13d186e2ab9d49d1a0bb0ba3add3a203caf99ad08cd02ed1af"
+    },
+    {
+      "path": "bin/avdevice-62.dll",
+      "bytes": 111616,
+      "sha256": "bce057500ac1efb234e951dabc17d682a545e5a2dee0af7374a7c608b5c7ff92"
+    },
+    {
+      "path": "bin/avfilter-11.dll",
+      "bytes": 315392,
+      "sha256": "71179b599a48a34db767184f3d06b6d828213e64fd4427e08e95edcfc0025787"
+    },
+    {
+      "path": "bin/avformat-62.dll",
+      "bytes": 702976,
+      "sha256": "b157d8fb03b8d8775be6fca2a5e457bdef05100416a836662ab824afd0155389"
+    },
+    {
+      "path": "bin/avutil-60.dll",
+      "bytes": 998400,
+      "sha256": "179990984d1362a3117bef6c812d28ef1257c7d36f7dfc0f21bf212884a9bf67"
+    },
+    {
+      "path": "bin/ffmpeg.exe",
+      "bytes": 593408,
+      "sha256": "425e0b91177407e977f594b35d37318d7b59367a0d82d58ebd6394b14dd04842"
+    },
+    {
+      "path": "bin/swresample-6.dll",
+      "bytes": 208896,
+      "sha256": "e6078a96bda429f20d1d93cb680d2d4668a17591590057ac42682a20caee152d"
+    },
+    {
+      "path": "bin/swscale-9.dll",
+      "bytes": 946688,
+      "sha256": "9099b08deb1d7a89e63d28fa5efc1a9159f2492b932ca685dd126161f83696ae"
+    }
+  ],
+  "native_imports": {
+    "avcodec-62.dll": [
+      "KERNEL32.dll",
+      "avutil-60.dll",
+      "swresample-6.dll"
+    ],
+    "avdevice-62.dll": [
+      "KERNEL32.dll",
+      "avformat-62.dll",
+      "avutil-60.dll"
+    ],
+    "avfilter-11.dll": [
+      "KERNEL32.dll",
+      "avutil-60.dll",
+      "swresample-6.dll"
+    ],
+    "avformat-62.dll": [
+      "KERNEL32.dll",
+      "avcodec-62.dll",
+      "avutil-60.dll"
+    ],
+    "avutil-60.dll": [
+      "KERNEL32.dll",
+      "bcrypt.dll"
+    ],
+    "ffmpeg.exe": [
+      "KERNEL32.dll",
+      "PSAPI.DLL",
+      "SHELL32.dll",
+      "avcodec-62.dll",
+      "avdevice-62.dll",
+      "avfilter-11.dll",
+      "avformat-62.dll",
+      "avutil-60.dll",
+      "swresample-6.dll",
+      "swscale-9.dll"
+    ],
+    "swresample-6.dll": [
+      "KERNEL32.dll",
+      "avutil-60.dll"
+    ],
+    "swscale-9.dll": [
+      "KERNEL32.dll",
+      "avutil-60.dll"
+    ]
+  },
+  "wheel": {
+    "path": ".release-tools/audio-production/wheels/av-15.1.0-cp312-cp312-win_amd64.whl",
+    "bytes": 3760999,
+    "sha256": "8a5749f309f097b0dd95f85cca9c7d67480e8cba97c0c4cea8883f8c016cbc59",
+    "version": "15.1.0",
+    "repair": "delvewheel 1.13.4 --no-mangle-all, no bundled VC/UCRT",
+    "headers": "compiled with exact minimal FFmpeg headers/import libraries, --force"
+  },
+  "microsoft": {
+    "vcruntime140.dll": {
+      "path": ".release-tools/audio-production/msvc/vcruntime140.dll",
+      "sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+      "source": "installed VS2026 official VC/Redist/MSVC/14.52.37025/x64/Microsoft.VC145.CRT",
+      "signature": "Microsoft Corporation, Valid; eligibility conditional on applicable VS terms"
+    },
+    "vcruntime140_1.dll": {
+      "path": ".release-tools/audio-production/msvc/vcruntime140_1.dll",
+      "sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+      "source": "installed VS2026 official VC/Redist/MSVC/14.52.37025/x64/Microsoft.VC145.CRT",
+      "signature": "Microsoft Corporation, Valid; eligibility conditional on applicable VS terms"
+    },
+    "msvcp140.dll": {
+      "path": ".release-tools/audio-production/msvc/msvcp140.dll",
+      "sha256": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+      "source": "installed VS2026 official VC/Redist/MSVC/14.52.37025/x64/Microsoft.VC145.CRT",
+      "signature": "Microsoft Corporation, Valid; eligibility conditional on applicable VS terms"
+    },
+    "msvcp140_1.dll": {
+      "path": ".release-tools/audio-production/msvc/msvcp140_1.dll",
+      "sha256": "1c6522f4d005539109aa040f063659704bfda94a224142f50942573cfbcf7ec9",
+      "source": "installed VS2026 official VC/Redist/MSVC/14.52.37025/x64/Microsoft.VC145.CRT",
+      "signature": "Microsoft Corporation, Valid; eligibility conditional on applicable VS terms"
+    },
+    "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll": {
+      "path": ".release-tools/audio-production/msvc/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "source": "Microsoft signed VC_redist 14.40.33810, exact extracted CAB file matches NumPy",
+      "signature": "Microsoft Corporation, Valid"
+    }
+  },
+  "excluded_os_dlls": "ucrtbase.dll and api-ms-win-* on Windows 10/11; OS supplied",
+  "microsoft_eligibility": "Owner must comply with applicable non-preview VS/SDK license terms; not inferred from signatures",
+  "sources": {
+    "ffmpeg": {
+      "id": "64e79c7e110fa497",
+      "label": "Standalone FFmpeg base source",
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/fc652537fd46691a7f29c9dcd2de4aaca45cec6f",
+      "sha256": "b16bb2c2a0affb8d50051d928d151b2879312e13a81f8fa3943b48fffdfcc56c",
+      "relation": "commit-pinned archive; correspondence/build-dependency closure not certified",
+      "bytes": 16986708,
+      "local_file": "64e79c7e110fa497.source",
+      "notices": [
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/COPYING.LGPLv3",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        },
+        {
+          "path": "FFmpeg-fc652537fd46691a7f29c9dcd2de4aaca45cec6f/doc/authors.texi",
+          "sha256": "fb5fac6dd8f7474033e933814491a8297d8723c52be4dcbcc82eef9c4f008dd2"
+        }
+      ],
+      "supplemental_notice_ids": []
+    },
+    "opus": {
+      "label": "Opus 1.5.2 source",
+      "url": "https://github.com/xiph/opus/releases/download/v1.5.2/opus-1.5.2.tar.gz",
+      "bytes": 7839412,
+      "sha256": "65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1"
+    }
+  },
+  "runtime_source_closure": "FFmpeg exact base + Opus exact tarball + build/flags/scripts, no GPL/nonfree libraries",
+  "legal_compliance_certified": false,
+  "build_instructions": "docs/AUDIO_RUNTIME_BUILD.md",
+  "build_scripts": [
+    "scripts/build-audio-runtime.py",
+    "scripts/build-audio-runtime.sh",
+    "scripts/build-discord-opus.ps1"
+  ],
+  "toolchain_manifest": "packaging/audio-toolchain.json",
+  "discord_opus": {
+    "version": "1.5.2",
+    "path": ".release-tools/audio-production/discord-opus/discord-bin/libopus-0.x64.dll",
+    "sha256": "4a74f7365039750358f66a5ba8d6528260d13fff1d364784f7fdbd25defaebed",
+    "bytes": 447488,
+    "source": ".release-tools/audio-minimal/opus-1.5.2.tar.gz",
+    "destination": "discord/bin/libopus-0.x64.dll"
+  }
+}

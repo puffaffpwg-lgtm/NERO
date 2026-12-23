@@ -1,0 +1,1461 @@
+{
+  "schema": 1,
+  "complete_selected_dependency_closure": false,
+  "standalone": [
+    {
+      "recipe": "scripts.d/10-mingw-std-threads.sh",
+      "repository": "https://github.com/meganz/mingw-std-threads.git",
+      "commit_expression": "c931bac289dd431f1dd30fc4a5d1a7be36668073",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/10-mingw.sh",
+      "repository": "https://git.code.sf.net/p/mingw-w64/mingw-w64.git",
+      "commit_expression": "41eb042358a52011b35350392130dcdc94a8ead8",
+      "configure_flags": [
+        "--disable-lib32",
+        "--disable-lib64",
+        "--disable-shared",
+        "--disable-w32threads",
+        "--enable-idl",
+        "--enable-lib32",
+        "--enable-lib64",
+        "--enable-libarm32",
+        "--enable-libarm64",
+        "--enable-pthreads",
+        "--enable-sdk",
+        "--enable-static",
+        "--enable-wildcard"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/10-xorg-macros.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/util/macros.git",
+      "commit_expression": "ea1e15a4909ac8b03b2c5a08ac3810b385985157",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/20-libiconv.sh",
+      "repository": "https://git.savannah.gnu.org/git/libiconv.git",
+      "commit_expression": "baaba39736e3b498e1597bf0e5e899b1f753fb01",
+      "configure_flags": [
+        "--disable-iconv",
+        "--disable-shared",
+        "--enable-extra-encodings",
+        "--enable-iconv",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/20-zlib.sh",
+      "repository": "https://github.com/madler/zlib.git",
+      "commit_expression": "99623ef7097352da7993ba614161fd6a311e046e",
+      "configure_flags": [
+        "--disable-zlib",
+        "--enable-zlib"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-fftw3.sh",
+      "repository": "https://github.com/FFTW/fftw3.git",
+      "commit_expression": "a7b679c528330cf6258253d6dcf5ec90552e6c93",
+      "configure_flags": [
+        "--disable-doc",
+        "--disable-fortran",
+        "--disable-shared",
+        "--enable-avx",
+        "--enable-avx2",
+        "--enable-maintainer-mode",
+        "--enable-sse2",
+        "--enable-static",
+        "--enable-threads"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-fribidi.sh",
+      "repository": "https://github.com/fribidi/fribidi.git",
+      "commit_expression": "15393e4937aa95bcf865d92143735746aeb654fa",
+      "configure_flags": [
+        "--disable-libfribidi",
+        "--enable-libfribidi"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-gmp.sh",
+      "repository": "https://github.com/BtbN/gmplib.git",
+      "commit_expression": "f9095918ead819c0a2340232891b5acac24b8085",
+      "configure_flags": [
+        "--disable-gmp",
+        "--disable-shared",
+        "--enable-gmp",
+        "--enable-maintainer-mode",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-libogg.sh",
+      "repository": "https://github.com/xiph/ogg.git",
+      "commit_expression": "06a5e0262cdc28aa4ae6797627a783b5010440f0",
+      "configure_flags": [
+        "--disable-shared",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-libpng.sh",
+      "repository": "https://github.com/glennrp/libpng.git",
+      "commit_expression": "5408ee7a2e56555cc4b0acc4051ae241fee38cf3",
+      "configure_flags": [
+        "--disable-shared",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-libxml2.sh",
+      "repository": "https://github.com/GNOME/libxml2.git",
+      "commit_expression": "21c8223ac091b81d5914c52eb20b1b063e29cb92",
+      "configure_flags": [
+        "--disable-libxml2",
+        "--disable-maintainer-mode",
+        "--disable-shared",
+        "--enable-libxml2",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-openssl.sh",
+      "repository": "https://github.com/openssl/openssl.git",
+      "commit_expression": "openssl-3.6.5",
+      "configure_flags": [
+        "--enable-openssl"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/25-xz.sh",
+      "repository": "https://github.com/tukaani-project/xz.git",
+      "commit_expression": "f54febc540607b3bdee0a0e6793355df2a7e9f61",
+      "configure_flags": [
+        "--disable-lzma",
+        "--disable-shared",
+        "--disable-symbol-versions",
+        "--enable-lzma",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-brotli.sh",
+      "repository": "https://github.com/google/brotli.git",
+      "commit_expression": "3dce8720b74194027c7b4cf42dee5bd159786df5",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-fonts/25-freetype.sh",
+      "repository": "https://gitlab.freedesktop.org/freetype/freetype.git",
+      "commit_expression": "dbb00e529e69a2be629a9ef98498e4f9b188aab1",
+      "configure_flags": [
+        "--disable-shared",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-fonts/35-fontconfig.sh",
+      "repository": "https://gitlab.freedesktop.org/fontconfig/fontconfig.git",
+      "commit_expression": "bb21be622280981392c0335fc22202fbba46d247",
+      "configure_flags": [
+        "--disable-fontconfig",
+        "--enable-fontconfig"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-fonts/45-harfbuzz.sh",
+      "repository": "https://github.com/harfbuzz/harfbuzz.git",
+      "commit_expression": "8f1a4e0634a35182e5dd04401edcf57acf5eb12e",
+      "configure_flags": [
+        "--disable-libharfbuzz",
+        "--enable-libharfbuzz"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-fonts/50-freetype.sh",
+      "repository": "https://gitlab.freedesktop.org/freetype/freetype.git",
+      "commit_expression": "dbb00e529e69a2be629a9ef98498e4f9b188aab1",
+      "configure_flags": [
+        "--disable-libfreetype",
+        "--disable-shared",
+        "--enable-libfreetype",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-lcms2.sh",
+      "repository": "https://github.com/mm2/Little-CMS.git",
+      "commit_expression": "ed288c301bd85eaabcb9e1ae0f73540c5f129e1e",
+      "configure_flags": [
+        "--disable-lcms2",
+        "--enable-lcms2"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-libffi.sh",
+      "repository": "https://github.com/libffi/libffi.git",
+      "commit_expression": "de7afe7aa9e8ab7ac36429428a7222caae1e7988",
+      "configure_flags": [
+        "--disable-docs",
+        "--disable-multi-os-directory",
+        "--disable-shared",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-libsamplerate.sh",
+      "repository": "https://github.com/libsndfile/libsamplerate.git",
+      "commit_expression": "0844c208f683527c08ea8a80acc13b398aa9c8bf",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-libudfread.sh",
+      "repository": "https://code.videolan.org/videolan/libudfread.git",
+      "commit_expression": "b0bc6957e7e07d5f35391f210596d9eb71cffdd9",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-libunibreak.sh",
+      "repository": "https://github.com/adah1972/libunibreak.git",
+      "commit_expression": "ff24f284a567a006c183b3507b6c650d6ec68b94",
+      "configure_flags": [
+        "--disable-shared",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-libvorbis.sh",
+      "repository": "https://github.com/xiph/vorbis.git",
+      "commit_expression": "1b75110b5a2754ba1931d82dd83cb822b266a21d",
+      "configure_flags": [
+        "--disable-libvorbis",
+        "--disable-oggtest",
+        "--disable-shared",
+        "--enable-libvorbis",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-opencl.sh",
+      "repository": "https://github.com/KhronosGroup/OpenCL-Headers.git",
+      "commit_expression": "82f60316cc142e7b21dc1d8983b26de18858fbd9",
+      "configure_flags": [
+        "--disable-opencl",
+        "--enable-opencl"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-pcre2.sh",
+      "repository": "https://github.com/PCRE2Project/pcre2.git",
+      "commit_expression": "49d26bca00694ae940adde6d8bd056d8bfc168fa",
+      "configure_flags": [
+        "--disable-pcre2-16",
+        "--disable-pcre2-32",
+        "--disable-pcre2grep-libbz2",
+        "--disable-pcre2grep-libz",
+        "--disable-pcre2test-libedit",
+        "--disable-pcre2test-libreadline",
+        "--disable-shared",
+        "--enable-pcre2-8",
+        "--enable-static",
+        "--enable-unicode"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-pixman.sh",
+      "repository": "https://gitlab.freedesktop.org/pixman/pixman.git",
+      "commit_expression": "b88b92e512a33a222e08352e87ff90a57d33c7b5",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-pulseaudio.sh",
+      "repository": "https://gitlab.freedesktop.org/pulseaudio/pulseaudio.git",
+      "commit_expression": "819f2c06ccdc105739e1c714de968f2af1d3e205",
+      "configure_flags": [
+        "--disable-libpulse",
+        "--enable-libpulse"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-vmaf.sh",
+      "repository": "https://github.com/Netflix/vmaf.git",
+      "commit_expression": "159f2da61118d3b9f20f0ae39cf6bfa7a6057a82",
+      "configure_flags": [
+        "--disable-libvmaf",
+        "--enable-libvmaf"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/10-xcbproto.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/proto/xcbproto.git",
+      "commit_expression": "dea37a7033abfdef3376dc9ad5e8756e9fee959b",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/10-xproto.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/proto/xorgproto.git",
+      "commit_expression": "6d3907b6d5dc4aa7d7ee6ee5d7d8714e7466630b",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/10-xtrans.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxtrans.git",
+      "commit_expression": "79f6b0bfe2170496e8c37626043d009f4cd3f1e1",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/20-libxau.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxau.git",
+      "commit_expression": "be1daeb909f1d678e7859ac1555e90b4e768d5c4",
+      "configure_flags": [
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/30-libxcb.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxcb.git",
+      "commit_expression": "aa7f3256060451ad65a38feeccf792f44181a4e0",
+      "configure_flags": [
+        "--disable-devel-docs",
+        "--disable-libxcb",
+        "--disable-static",
+        "--enable-libxcb",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/40-libx11.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libx11.git",
+      "commit_expression": "bf893321132251b17b5224fa8830787b45aec4f6",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-specs",
+        "--disable-static",
+        "--enable-ipv6",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxext.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxext.git",
+      "commit_expression": "4770cdff013c036ba4f043b2c895d1b0bfeb0973",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxfixes.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxfixes.git",
+      "commit_expression": "156e1e39c518f0443073e9c27071e4eceb02e3c0",
+      "configure_flags": [
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxi.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxi.git",
+      "commit_expression": "9584453906a144fb8b4dbe92d9bf79219391f8e1",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxinerama.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxinerama.git",
+      "commit_expression": "92d8f35d672537721dcd3a071d04306aa065c29b",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxrender.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxrender.git",
+      "commit_expression": "3aff9046bc91b31cc3dd6974876c29bc309a250a",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxscrnsaver.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxscrnsaver.git",
+      "commit_expression": "723953c9a8dba44bcb1866cf06a54be74fbb8089",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/50-libxxf86vm.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxxf86vm.git",
+      "commit_expression": "cf0c73fe2d5847eec3fb966487769f460c722cc4",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/60-libglvnd.sh",
+      "repository": "https://gitlab.freedesktop.org/glvnd/libglvnd.git",
+      "commit_expression": "8731041dbd78566bffafb5145aec8b8df8b5260e",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/60-libxcursor.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxcursor.git",
+      "commit_expression": "15efad7ccd035f5d1ddc8d437e047569d1775fa7",
+      "configure_flags": [
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/60-libxrandr.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxrandr.git",
+      "commit_expression": "cc7082d2af97458dbb6d7e4bbda7b8884030e05f",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--enable-shared"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-x11/60-libxv.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libxv.git",
+      "commit_expression": "f315ec50fcad9bdbaed46c3e78dc5e7fe209f933",
+      "configure_flags": [
+        "--disable-malloc0returnsnull",
+        "--disable-static",
+        "--disable-xlib",
+        "--enable-shared",
+        "--enable-xlib"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-xxhash.sh",
+      "repository": "https://github.com/Cyan4973/xxHash.git",
+      "commit_expression": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/45-zstd.sh",
+      "repository": "https://github.com/facebook/zstd.git",
+      "commit_expression": "de6359d7ea2949afa1407ed2fc2423777ebf1e23",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/47-vulkan/40-vulkan-headers.sh",
+      "repository": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+      "commit_expression": "v1.4.368",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/47-vulkan/45-vulkan-loader.sh",
+      "repository": "https://github.com/BtbN/Vulkan-Shim-Loader.git",
+      "commit_expression": "65b3936528cd92eb4ea3de485d03f858a3850484",
+      "configure_flags": [
+        "--disable-vulkan",
+        "--enable-vulkan"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/47-vulkan/50-shaderc.sh",
+      "repository": "https://github.com/google/shaderc.git",
+      "commit_expression": "05814952134d09f8b54ae925afe578fc341cf6c1",
+      "configure_flags": [
+        "--disable-libshaderc",
+        "--enable-libshaderc"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/47-vulkan/55-spirv-cross.sh",
+      "repository": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+      "commit_expression": "57e4efcc84112abcd426dc5ec248b5339bee04f2",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/47-vulkan/60-spirv-headers.sh",
+      "repository": "https://github.com/KhronosGroup/SPIRV-Headers.git",
+      "commit_expression": "5c6004e758e0c80185ef2cee93ae5c10fa342a5b",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-amf.sh",
+      "repository": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+      "commit_expression": "57ee0cfb0e1a08d9041f77435653794c1b012be0",
+      "configure_flags": [
+        "--disable-amf",
+        "--enable-amf"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-aom.sh",
+      "repository": "https://aomedia.googlesource.com/aom",
+      "commit_expression": "aac27b8f291ed449fac576bcce0ad0ca189be851",
+      "configure_flags": [
+        "--disable-libaom",
+        "--enable-libaom"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-avisynth.sh",
+      "repository": "https://github.com/AviSynth/AviSynthPlus.git",
+      "commit_expression": "5da089a5889a69ebacc25139c7718b4ab12f3cfb",
+      "configure_flags": [
+        "--disable-avisynth",
+        "--enable-avisynth"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-chromaprint.sh",
+      "repository": "https://github.com/acoustid/chromaprint.git",
+      "commit_expression": "3b38c100022bdfb49be7797c4828a476f1621d55",
+      "configure_flags": [
+        "--disable-chromaprint",
+        "--enable-chromaprint"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-dav1d.sh",
+      "repository": "https://code.videolan.org/videolan/dav1d.git",
+      "commit_expression": "6c7bee685677fd997a431302be4fea8ea4017606",
+      "configure_flags": [
+        "--disable-libdav1d",
+        "--enable-libdav1d"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-davs2.sh",
+      "repository": "https://github.com/pkuvcl/davs2.git",
+      "commit_expression": "b41cf117452e2d73d827f02d3e30aa20f1c721ac",
+      "configure_flags": [
+        "--disable-cli",
+        "--disable-libdavs2",
+        "--enable-libdavs2",
+        "--enable-pic"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-dvd/30-libdvdcss.sh",
+      "repository": "https://code.videolan.org/videolan/libdvdcss.git",
+      "commit_expression": "811ce97a1d4d1c9d936f4b2707f533a9ef768251",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-dvd/40-libdvdread.sh",
+      "repository": "https://code.videolan.org/videolan/libdvdread.git",
+      "commit_expression": "0f30df53125b564ef45903714403ce0a1e6c5e9e",
+      "configure_flags": [
+        "--disable-libdvdread",
+        "--enable-libdvdread"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-dvd/50-libdvdnav.sh",
+      "repository": "https://code.videolan.org/videolan/libdvdnav.git",
+      "commit_expression": "8147ccd35e5aae4afdd21171cf7b6b4d8f179d28",
+      "configure_flags": [
+        "--disable-libdvdnav",
+        "--enable-libdvdnav"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-fdk-aac.sh",
+      "repository": "https://github.com/mstorsjo/fdk-aac.git",
+      "commit_expression": "ec82feb39662ac77e24ee9b324d5962e91bc79c5",
+      "configure_flags": [
+        "--disable-example",
+        "--disable-libfdk-aac",
+        "--disable-shared",
+        "--enable-libfdk-aac",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-ffnvcodec.sh",
+      "repository": "https://github.com/FFmpeg/nv-codec-headers.git",
+      "commit_expression": "f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+      "configure_flags": [
+        "--disable-cuda-llvm",
+        "--disable-ffnvcodec",
+        "--enable-cuda-llvm",
+        "--enable-ffnvcodec"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-frei0r.sh",
+      "repository": "https://github.com/dyne/frei0r.git",
+      "commit_expression": "f09dad3aeb8160244febac49589e47a1513549d4",
+      "configure_flags": [
+        "--disable-frei0r",
+        "--enable-frei0r"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-gme.sh",
+      "repository": "https://github.com/libgme/game-music-emu.git",
+      "commit_expression": "8238afd9503a59ffcec0e2685584d5ce819ad7c6",
+      "configure_flags": [
+        "--disable-libgme",
+        "--enable-libgme"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-kvazaar.sh",
+      "repository": "https://github.com/ultravideo/kvazaar.git",
+      "commit_expression": "96aa3ed05a9a86b422d307b8618c91d12919bc73",
+      "configure_flags": [
+        "--disable-libkvazaar",
+        "--disable-shared",
+        "--enable-libkvazaar",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lcevcdec.sh",
+      "repository": "https://github.com/v-novaltd/LCEVCdec.git",
+      "commit_expression": "e295d8438ba554bc541fb269baa9cbd567b626a8",
+      "configure_flags": [
+        "--disable-liblcevc-dec",
+        "--enable-liblcevc-dec"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libaribb24.sh",
+      "repository": "https://github.com/nkoriyama/aribb24.git",
+      "commit_expression": "5e9be272f96e00f15a2f3c5f8ba7e124862aec38",
+      "configure_flags": [
+        "--disable-libaribb24",
+        "--disable-shared",
+        "--enable-libaribb24",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libaribcaption.sh",
+      "repository": "https://github.com/xqq/libaribcaption.git",
+      "commit_expression": "d59c9d6403645dd7e8098b02b887a6723b15259b",
+      "configure_flags": [
+        "--disable-libaribcaption",
+        "--enable-libaribcaption"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libass.sh",
+      "repository": "https://github.com/libass/libass.git",
+      "commit_expression": "21b5a54fceff49c126c201d4b51c6445287a5072",
+      "configure_flags": [
+        "--disable-libass",
+        "--enable-libass"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libbluray.sh",
+      "repository": "https://code.videolan.org/videolan/libbluray.git",
+      "commit_expression": "4613535451af402c6d72665e8cd88be1b29c9158",
+      "configure_flags": [
+        "--disable-libbluray",
+        "--enable-libbluray"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libcurl/40-libpsl.sh",
+      "repository": "https://github.com/rockdaboot/libpsl.git",
+      "commit_expression": "88331dae18f1824ab033f7e77880cf65814fc21a",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libcurl/40-nghttp2.sh",
+      "repository": "https://github.com/nghttp2/nghttp2.git",
+      "commit_expression": "c785bf23f9d77966085ae1b32717f3e8c8d12090",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libcurl/40-nghttp3.sh",
+      "repository": "https://github.com/ngtcp2/nghttp3.git",
+      "commit_expression": "e06a63ac6a0267149b480cd7fe04c8ea9a366d9e",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libcurl/40-ngtcp2.sh",
+      "repository": "https://github.com/ngtcp2/ngtcp2.git",
+      "commit_expression": "9595a0dda7990b95cc2ff728d2524d7db0a8b7f3",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libcurl/50-libcurl.sh",
+      "repository": "https://github.com/curl/curl.git",
+      "commit_expression": "d999cc6c6bb1f73ca60593355e522f97240317ad",
+      "configure_flags": [
+        "--enable-libcurl"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libjxl/50-libjxl.sh",
+      "repository": "https://github.com/libjxl/libjxl.git",
+      "commit_expression": "a14f4e0ff32c07cbd19eae144c850e8bbfee2261",
+      "configure_flags": [
+        "--disable-libjxl",
+        "--enable-libjxl"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libmp3lame.sh",
+      "repository": "https://svn.code.sf.net/p/lame/svn/trunk/lame",
+      "commit_expression": null,
+      "configure_flags": [
+        "--disable-cpml",
+        "--disable-decoder",
+        "--disable-frontend",
+        "--disable-libmp3lame",
+        "--disable-shared",
+        "--enable-libmp3lame",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libopus.sh",
+      "repository": "https://github.com/xiph/opus.git",
+      "commit_expression": "f1afc4222aff7c5456d27581ec618ae64158fbe1",
+      "configure_flags": [
+        "--disable-extra-programs",
+        "--disable-libopus",
+        "--disable-rtcd",
+        "--disable-shared",
+        "--enable-libopus",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libplacebo.sh",
+      "repository": "https://code.videolan.org/videolan/libplacebo.git",
+      "commit_expression": "e608e5b799b6515af2689fddbbed66ffae7b724c",
+      "configure_flags": [
+        "--disable-libplacebo",
+        "--enable-libplacebo"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librist/40-mbedtls.sh",
+      "repository": "https://github.com/ARMmbed/mbedtls.git",
+      "commit_expression": "v4.3.0",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librist/50-librist.sh",
+      "repository": "https://code.videolan.org/rist/librist.git",
+      "commit_expression": "a911bee8904d88beb1ccd3349ff9a3de1cadc1a6",
+      "configure_flags": [
+        "--disable-librist",
+        "--enable-librist"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librsvg/10-glib.sh",
+      "repository": "https://github.com/GNOME/glib.git",
+      "commit_expression": "5cf924587ed152260d85c6ca8733546bcad5ee42",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librsvg/20-cairo.sh",
+      "repository": "https://gitlab.freedesktop.org/cairo/cairo.git",
+      "commit_expression": "07adef44b00a9765e9bdb92c4e6f3772debc83c2",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librsvg/30-pango.sh",
+      "repository": "https://github.com/GNOME/pango.git",
+      "commit_expression": "6bd640fdbdfe4d751cc17e0fff25caa6a372d303",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-librsvg/99-librsvg.sh",
+      "repository": "https://github.com/GNOME/librsvg.git",
+      "commit_expression": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+      "configure_flags": [
+        "--disable-librsvg",
+        "--enable-librsvg"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libssh.sh",
+      "repository": "https://gitlab.com/libssh/libssh-mirror.git",
+      "commit_expression": "5138d46fd3b844d525b05938bf55a6d0d924c8d2",
+      "configure_flags": [
+        "--disable-libssh",
+        "--enable-libssh"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libtheora.sh",
+      "repository": "https://github.com/xiph/theora.git",
+      "commit_expression": "28fd5ec77f0ad0e07a371cef1047828116f6bd8a",
+      "configure_flags": [
+        "--disable-asm",
+        "--disable-doc",
+        "--disable-examples",
+        "--disable-libtheora",
+        "--disable-oggtest",
+        "--disable-shared",
+        "--disable-spec",
+        "--disable-vorbistest",
+        "--enable-libtheora",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libvpx.sh",
+      "repository": "https://chromium.googlesource.com/webm/libvpx",
+      "commit_expression": "7e000a41a7727d5b9477dbbe5727431560d6a16c",
+      "configure_flags": [
+        "--disable-docs",
+        "--disable-examples",
+        "--disable-libvpx",
+        "--disable-shared",
+        "--disable-tools",
+        "--disable-unit-tests",
+        "--enable-libvpx",
+        "--enable-pic",
+        "--enable-static",
+        "--enable-vp9-highbitdepth"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libwebp.sh",
+      "repository": "https://chromium.googlesource.com/webm/libwebp",
+      "commit_expression": "67b8354c37d21f36d6d5cdd027ca0bcf94d3243d",
+      "configure_flags": [
+        "--disable-gif",
+        "--disable-gl",
+        "--disable-jpeg",
+        "--disable-libwebp",
+        "--disable-libwebpextras",
+        "--disable-png",
+        "--disable-sdl",
+        "--disable-shared",
+        "--disable-tiff",
+        "--enable-libwebp",
+        "--enable-libwebpdemux",
+        "--enable-libwebpmux",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-libzmq.sh",
+      "repository": "https://github.com/zeromq/libzmq.git",
+      "commit_expression": "46493370217ac135246617fa2f6ac819d8b61bfc",
+      "configure_flags": [
+        "--disable-libzmq",
+        "--enable-libzmq"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/96-lv2.sh",
+      "repository": "https://github.com/lv2/lv2.git",
+      "commit_expression": "3c57dae600a5ad8d05acd53ee3490f7d91cb7be6",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/96-serd.sh",
+      "repository": "https://github.com/drobilla/serd.git",
+      "commit_expression": "b621b0bc790d1e8102d3138ead16b974ddda8432",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/96-zix.sh",
+      "repository": "https://github.com/drobilla/zix.git",
+      "commit_expression": "17d632393f5addb6fa24dda2927b96515407cca7",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/97-sord.sh",
+      "repository": "https://github.com/drobilla/sord.git",
+      "commit_expression": "4b5232bb91e7f2f1b84df384494d073fabbcd312",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/98-sratom.sh",
+      "repository": "https://github.com/lv2/sratom.git",
+      "commit_expression": "9e8ee84eed502e6030ce8bb49694fd28542b08fc",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-lilv/99-lilv.sh",
+      "repository": "https://github.com/lv2/lilv.git",
+      "commit_expression": "4b8f30055fa5cb4134a2eb45fc1555bc04289314",
+      "configure_flags": [
+        "--disable-lv2",
+        "--enable-lv2"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-onevpl.sh",
+      "repository": "https://github.com/intel/libvpl.git",
+      "commit_expression": "412c5cffe3022d5ebb8a955c3b30afe7bd2e3929",
+      "configure_flags": [
+        "--disable-libvpl",
+        "--enable-libvpl"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-openal.sh",
+      "repository": "https://github.com/kcat/openal-soft.git",
+      "commit_expression": "0609c8df5848040a13d67d790ac65ed95fad265f",
+      "configure_flags": [
+        "--disable-openal",
+        "--enable-openal"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-openapv.sh",
+      "repository": "https://github.com/AcademySoftwareFoundation/openapv.git",
+      "commit_expression": "3f0291391dbb1fbc27229b2543aad4ce778b0d72",
+      "configure_flags": [
+        "--disable-liboapv",
+        "--enable-liboapv"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-opencore-amr.sh",
+      "repository": "https://git.code.sf.net/p/opencore-amr/code",
+      "commit_expression": "7dba8c32238418ce0b316a852b2224df586ca896",
+      "configure_flags": [
+        "--disable-examples",
+        "--disable-libopencore-amrnb",
+        "--disable-libopencore-amrwb",
+        "--disable-shared",
+        "--enable-amrnb-decoder",
+        "--enable-amrnb-encoder",
+        "--enable-libopencore-amrnb",
+        "--enable-libopencore-amrwb",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-openh264.sh",
+      "repository": "https://github.com/cisco/openh264.git",
+      "commit_expression": "1bca62311e447fd9c39fc93de2c4b96cd5ce971c",
+      "configure_flags": [
+        "--disable-libopenh264",
+        "--enable-libopenh264"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-openjpeg.sh",
+      "repository": "https://github.com/uclouvain/openjpeg.git",
+      "commit_expression": "8314119b067c0fc77834731168daaebd379fdb12",
+      "configure_flags": [
+        "--disable-libopenjpeg",
+        "--enable-libopenjpeg"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-openmpt.sh",
+      "repository": "https://github.com/OpenMPT/openmpt.git",
+      "commit_expression": "ad7ba02b3fd1212e65cca02c41476af4368491ce",
+      "configure_flags": [
+        "--disable-libopenmpt",
+        "--enable-libopenmpt"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-rav1e.sh",
+      "repository": "https://github.com/xiph/rav1e.git",
+      "commit_expression": "31435de9d76fddd38f6dcc31d4014574cebb2092",
+      "configure_flags": [
+        "--disable-librav1e",
+        "--enable-librav1e"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-rubberband.sh",
+      "repository": "https://github.com/breakfastquay/rubberband.git",
+      "commit_expression": "e4296ac80b1170018a110bc326fd0d45a0eb27d6",
+      "configure_flags": [
+        "--disable-librubberband",
+        "--enable-librubberband"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-sdl.sh",
+      "repository": "https://github.com/libsdl-org/SDL.git",
+      "commit_expression": "fe30456e94e89ef2cab50172121bffb7f7f50830",
+      "configure_flags": [
+        "--disable-sdl2",
+        "--enable-sdl2"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-snappy.sh",
+      "repository": "https://github.com/google/snappy.git",
+      "commit_expression": "946606459314e55d029c85f9a8c46f8809467f0f",
+      "configure_flags": [
+        "--disable-libsnappy",
+        "--enable-libsnappy"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-soxr.sh",
+      "repository": "https://git.code.sf.net/p/soxr/code",
+      "commit_expression": "945b592b70470e29f917f4de89b4281fbbd540c0",
+      "configure_flags": [
+        "--disable-libsoxr",
+        "--enable-libsoxr"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-srt.sh",
+      "repository": "https://github.com/Haivision/srt.git",
+      "commit_expression": "23af65f7dafb0f65b80312b859f80aeece557924",
+      "configure_flags": [
+        "--disable-libsrt",
+        "--enable-libsrt"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-svtav1.sh",
+      "repository": "https://github.com/AOMediaCodec/SVT-AV1.git",
+      "commit_expression": "5fdf6b2f373bd96256bb6b45f892077b1b4431d9",
+      "configure_flags": [
+        "--disable-libsvtav1",
+        "--enable-libsvtav1"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-twolame.sh",
+      "repository": "https://github.com/njh/twolame.git",
+      "commit_expression": "6fced852d4d5cfad58cf9dbe3ea619b08e87d398",
+      "configure_flags": [
+        "--disable-libtwolame",
+        "--disable-shared",
+        "--disable-sndfile",
+        "--enable-libtwolame",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-uavs3d.sh",
+      "repository": "https://github.com/uavs3/uavs3d.git",
+      "commit_expression": "0e20d2c291853f196c68922a264bcd8471d75b68",
+      "configure_flags": [
+        "--disable-libuavs3d",
+        "--enable-libuavs3d"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vaapi/30-libpciaccess.sh",
+      "repository": "https://gitlab.freedesktop.org/xorg/lib/libpciaccess.git",
+      "commit_expression": "e33aa5fd28f63b9842e36c1a8a954577eec042e3",
+      "configure_flags": [],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vaapi/40-libdrm.sh",
+      "repository": "https://gitlab.freedesktop.org/mesa/drm.git",
+      "commit_expression": "33fab8cbca7f7581e955a675597d14412702edc4",
+      "configure_flags": [
+        "--disable-libdrm",
+        "--enable-libdrm"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vaapi/50-libva.sh",
+      "repository": "https://github.com/intel/libva.git",
+      "commit_expression": "f052e984e0c8bf10784198cc311b23c567b1367f",
+      "configure_flags": [
+        "--disable-vaapi",
+        "--enable-vaapi"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vapoursynth.sh",
+      "repository": "https://github.com/vapoursynth/vapoursynth.git",
+      "commit_expression": "R82",
+      "configure_flags": [
+        "--disable-vapoursynth",
+        "--enable-vapoursynth"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vidstab.sh",
+      "repository": "https://github.com/georgmartius/vid.stab.git",
+      "commit_expression": "e2445c4081658318223762a696eb1c645c2d7168",
+      "configure_flags": [
+        "--disable-libvidstab",
+        "--enable-libvidstab"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-vvenc.sh",
+      "repository": "https://github.com/fraunhoferhhi/vvenc.git",
+      "commit_expression": "7804c92e133983e5d81c88d0ae642201d73ee457",
+      "configure_flags": [
+        "--disable-libvvenc",
+        "--enable-libvvenc"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-whisper.sh",
+      "repository": "https://github.com/ggml-org/whisper.cpp.git",
+      "commit_expression": "aba02defd6bb6ff5de63721c21e3456645c153e2",
+      "configure_flags": [
+        "--disable-whisper",
+        "--enable-whisper"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-x264.sh",
+      "repository": "https://code.videolan.org/videolan/x264.git",
+      "commit_expression": "0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee",
+      "configure_flags": [
+        "--disable-cli",
+        "--disable-lavf",
+        "--disable-libx264",
+        "--disable-swscale",
+        "--enable-libx264",
+        "--enable-pic",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-x265.sh",
+      "repository": "https://github.com/Multicorewareinc/x265.git",
+      "commit_expression": "217c4f9b88a06513afb7ea44d55b832d6618f80c",
+      "configure_flags": [
+        "--disable-libx265",
+        "--enable-libx265"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-xavs2.sh",
+      "repository": "https://github.com/pkuvcl/xavs2.git",
+      "commit_expression": "eae1e8b9d12468059bdd7dee893508e470fa83d8",
+      "configure_flags": [
+        "--disable-avs",
+        "--disable-cli",
+        "--disable-ffms",
+        "--disable-gpac",
+        "--disable-lavf",
+        "--disable-libxavs2",
+        "--disable-lsmash",
+        "--disable-swscale",
+        "--enable-libxavs2",
+        "--enable-pic",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-xvid.sh",
+      "repository": "https://svn.xvid.org/trunk/xvidcore",
+      "commit_expression": null,
+      "configure_flags": [
+        "--disable-libxvid",
+        "--enable-libxvid"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-zimg.sh",
+      "repository": "https://github.com/sekrit-twc/zimg.git",
+      "commit_expression": "67e0603271c080e22c8429856dd4a8a56587e61e",
+      "configure_flags": [
+        "--disable-libzimg",
+        "--disable-shared",
+        "--enable-libzimg",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    },
+    {
+      "recipe": "scripts.d/50-zvbi.sh",
+      "repository": "https://github.com/zapping-vbi/zvbi",
+      "commit_expression": "34bb6f660c5c1bacd4a66cc7b22311e4ca3c1ab5",
+      "configure_flags": [
+        "--disable-bktr",
+        "--disable-dvb",
+        "--disable-libzvbi",
+        "--disable-nls",
+        "--disable-proxy",
+        "--disable-shared",
+        "--enable-libzvbi",
+        "--enable-static"
+      ],
+      "selection": "build-recipe inventory; not proof this dependency is in the selected binary"
+    }
+  ],
+  "pyav": [
+    {
+      "name": "alsa-lib",
+      "source_url": "https://www.alsa-project.org/files/pub/lib/alsa-lib-1.2.14.tar.bz2",
+      "sha256": "be9c88a0b3604367dd74167a2b754a35e142f670292ae47a2fdef27a2ee97a32"
+    },
+    {
+      "name": "nv-codec-headers",
+      "source_url": "https://github.com/FFmpeg/nv-codec-headers/archive/refs/tags/n13.0.19.0.tar.gz",
+      "sha256": "86d15d1a7c0ac73a0eafdfc57bebfeba7da8264595bf531cf4d8db1c22940116"
+    },
+    {
+      "name": "ffmpeg",
+      "source_url": "https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz",
+      "sha256": "733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1"
+    },
+    {
+      "name": "gmp",
+      "source_url": "https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz",
+      "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+    },
+    {
+      "name": "unistring",
+      "source_url": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.gz",
+      "sha256": "8ea8ccf86c09dd801c8cac19878e804e54f707cf69884371130d20bde68386b7"
+    },
+    {
+      "name": "nettle",
+      "source_url": "https://ftp.gnu.org/gnu/nettle/nettle-3.10.1.tar.gz",
+      "sha256": "b0fcdd7fc0cdea6e80dcf1dd85ba794af0d5b4a57e26397eee3bc193272d9132"
+    },
+    {
+      "name": "gnutls",
+      "source_url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.9.tar.xz",
+      "sha256": "69e113d802d1670c4d5ac1b99040b1f2d5c7c05daec5003813c049b5184820ed"
+    },
+    {
+      "name": "aom",
+      "source_url": "https://storage.googleapis.com/aom-releases/libaom-3.11.0.tar.gz",
+      "sha256": "cf7d103d2798e512aca9c6e7353d7ebf8967ee96fffe9946e015bb9947903e3e"
+    },
+    {
+      "name": "dav1d",
+      "source_url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.1/dav1d-1.5.1.tar.bz2",
+      "sha256": "4eddffd108f098e307b93c9da57b6125224dc5877b1b3d157b31be6ae8f1f093"
+    },
+    {
+      "name": "libsvtav1",
+      "source_url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v3.0.1/SVT-AV1-v3.0.1.tar.bz2",
+      "sha256": "f1d1ad8db551cd84ab52ae579b0e5086d8a0b7e47aea440e75907242a51b4cb9"
+    },
+    {
+      "name": "lame",
+      "source_url": "http://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz",
+      "sha256": "ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e"
+    },
+    {
+      "name": "ogg",
+      "source_url": "http://downloads.xiph.org/releases/ogg/libogg-1.3.5.tar.gz",
+      "sha256": "0eb4b4b9420a0f51db142ba3f9c64b333f826532dc0f48c6410ae51f4799b664"
+    },
+    {
+      "name": "opus",
+      "source_url": "https://github.com/xiph/opus/releases/download/v1.5.2/opus-1.5.2.tar.gz",
+      "sha256": "65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1"
+    },
+    {
+      "name": "speex",
+      "source_url": "http://downloads.xiph.org/releases/speex/speex-1.2.1.tar.gz",
+      "sha256": "4b44d4f2b38a370a2d98a78329fefc56a0cf93d1c1be70029217baae6628feea"
+    },
+    {
+      "name": "twolame",
+      "source_url": "http://deb.debian.org/debian/pool/main/t/twolame/twolame_0.4.0.orig.tar.gz",
+      "sha256": "cc35424f6019a88c6f52570b63e1baf50f62963a3eac52a03a800bb070d7c87d"
+    },
+    {
+      "name": "vorbis",
+      "source_url": "https://ftp.osuosl.org/pub/xiph/releases/vorbis/libvorbis-1.3.7.tar.xz",
+      "sha256": "b33cc4934322bcbf6efcbacf49e3ca01aadbea4114ec9589d1b1e9d20f72954b"
+    },
+    {
+      "name": "vpx",
+      "source_url": "https://github.com/webmproject/libvpx/archive/v1.15.1.tar.gz",
+      "sha256": "6cba661b22a552bad729bd2b52df5f0d57d14b9789219d46d38f73c821d3a990"
+    },
+    {
+      "name": "png",
+      "source_url": "https://download.sourceforge.net/libpng/libpng-1.6.47.tar.gz",
+      "sha256": "084115c62fe023e3d88cd78764a4d8e89763985ee4b4a085825f7a00d85eafbb"
+    },
+    {
+      "name": "webp",
+      "source_url": "https://github.com/webmproject/libwebp/archive/refs/tags/v1.5.0.tar.gz",
+      "sha256": "668c9aba45565e24c27e17f7aaf7060a399f7f31dba6c97a044e1feacb930f37"
+    },
+    {
+      "name": "openh264",
+      "source_url": "https://github.com/cisco/openh264/archive/refs/tags/v2.6.0.tar.gz",
+      "sha256": "558544ad358283a7ab2930d69a9ceddf913f4a51ee9bf1bfb9e377322af81a69"
+    },
+    {
+      "name": "fdk_aac",
+      "source_url": "https://github.com/mstorsjo/fdk-aac/archive/refs/tags/v2.0.3.tar.gz",
+      "sha256": "e25671cd96b10bad896aa42ab91a695a9e573395262baed4e4a2ff178d6a3a78"
+    },
+    {
+      "name": "opencore-amr",
+      "source_url": "http://deb.debian.org/debian/pool/main/o/opencore-amr/opencore-amr_0.1.5.orig.tar.gz",
+      "sha256": "2c006cb9d5f651bfb5e60156dbff6af3c9d35c7bbcc9015308c0aff1e14cd341"
+    },
+    {
+      "name": "x264",
+      "source_url": "https://code.videolan.org/videolan/x264/-/archive/32c3b801191522961102d4bea292cdb61068d0dd/x264-32c3b801191522961102d4bea292cdb61068d0dd.tar.bz2",
+      "sha256": "d7748f350127cea138ad97479c385c9a35a6f8527bc6ef7a52236777cf30b839"
+    },
+    {
+      "name": "x265",
+      "source_url": "https://bitbucket.org/multicoreware/x265_git/downloads/x265_4.1.tar.gz",
+      "sha256": "a31699c6a89806b74b0151e5e6a7df65de4b49050482fe5ebf8a4379d7af8f29"
+    },
+    {
+      "name": "srt",
+      "source_url": "https://github.com/Haivision/srt/archive/refs/tags/v1.5.4.tar.gz",
+      "sha256": "d0a8b600fe1b4eaaf6277530e3cfc8f15b8ce4035f16af4a5eb5d4b123640cdd"
+    },
+    {
+      "name": "gperf",
+      "source_url": "http://ftp.gnu.org/pub/gnu/gperf/gperf-3.1.tar.gz",
+      "sha256": "588546b945bba4b70b6a3a616e80b4ab466e3f33024a352fc2198112cdbb3ae2"
+    },
+    {
+      "name": "nasm",
+      "source_url": "https://www.nasm.us/pub/nasm/releasebuilds/2.14.02/nasm-2.14.02.tar.bz2",
+      "sha256": "34fd26c70a277a9fdd54cb5ecf389badedaf48047b269d1008fbc819b24e80bc"
+    }
+  ]
+}

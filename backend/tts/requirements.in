@@ -1,0 +1,28 @@
+# Локальный TTS NERO. Отдельное окружение от backend/.venv: torch+CUDA не должны
+# попадать в окружение основного Python-backend.
+#
+# PyTorch ставится с CUDA-индексом отдельно, иначе pip возьмёт CPU-сборку:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu126
+#
+# transformers жёстко зафиксирован самим qwen-tts==0.1.1 (4.57.3).
+# huggingface-hub и tokenizers закреплены ниже верхних границ transformers 4.57.3,
+# иначе pip тянет несовместимые 2.x/1.0.
+qwen-tts==0.1.1
+transformers==4.57.3
+accelerate==1.12.0
+numpy
+soundfile
+librosa
+einops
+sox
+onnxruntime
+cffi
+lazy_loader
+# gradio намеренно не установлен: он нужен только для CLI-демо `qwen-tts-demo`,
+# а не для импорта Qwen3TTSModel.
+
+# HTTP-контур сервиса
+fastapi==0.115.12
+uvicorn
+pydantic==2.11.4
+psutil
