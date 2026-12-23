@@ -1,3 +1,11 @@
+# NERO 0.1.1-alpha.2
+
+- Fix Discord voice playback with the bundled minimal FFmpeg by using explicit stdin pipe input.
+- Fix /nero testtone using a synthetic in-memory tone, without cloud TTS or lavfi.
+- Preserve existing settings and signed update support.
+
+34 focused Discord/audio tests passed, including MP3 and WAV conversion through the exact Alpha.1 FFmpeg. Live Discord and real signed upgrade acceptance remain to be tested. This is an Alpha prerelease; Windows Authenticode remains unsigned.
+
 # NERO 0.1.1-alpha.1
 
 - Add ResellAPI ElevenLabs jobs as a selectable TTS protocol for clean Desktop/Discord profiles. Existing settings remain intact.

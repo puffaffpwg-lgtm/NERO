@@ -1,4 +1,4 @@
-# Signed Alpha updates (not published)
+# Signed Alpha updates
 
 Official Rust and JS updater pinned to 2.14.1 (MIT OR Apache-2.0).
 Exact dependency declarations: packaging/updater-dependencies.json; Cargo.lock
@@ -12,7 +12,7 @@ Settings -> Updates NERO -> Check -> review version/notes -> Update.
 Check is manual. HTTPS channel is fixed to
 https://raw.githubusercontent.com/puffaffpwg-lgtm/NERO/updates/alpha.json .
 This is a dedicated channel branch, not GitHub latest (which excludes prerelease).
-It has not been published: 404 is a visible recoverable check error.
+The channel is public; an HTTP 404 is a visible recoverable check error.
 
 Stop Discord through its existing control after playback completes first. The
 updater conservatively refuses any running bot because cross-process speech
@@ -45,8 +45,7 @@ his build shell/CI only (never commit .env or log environment contents):
 - Upload artifacts first, verify public bytes/signature, update alpha.json last.
   requireSignedVersion=true and allowDowngrades=false remain mandatory.
 
-This is updater signing, separate from Windows Authenticode. No key generation,
-production signing, manifest publication or release replacement was performed.
+This is updater signing, separate from Windows Authenticode. Published Alpha releases use an owner-supplied signing key.
 The current installed 0.1.0 lacks updater: ONE manual install of the new updater-
 enabled build is necessary. Subsequent versions can update from the button.
 
@@ -86,7 +85,6 @@ update artifacts. Runtime resources remain an explicit runtime/ bundle, not the
 project/key directory. No signing was run during preparation.
 
 Expected installer and detached signature:
-`src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/NERO_0.1.1-alpha.1_x64-setup.exe`
+`src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/NERO_0.1.1-alpha.2_x64-setup.exe`
 and the adjacent `.exe.sig`. Confirm actual output names in the build log.
-Do not publish until artifact/notice/source closure scans and upgrade acceptance
-are repeated for these newly built binaries. No secrets belong in the manifest.
+Verify artifact/notice/source closure before publishing a prerelease. Live upgrade acceptance remains mandatory before stable publication. No secrets belong in the manifest.

@@ -2031,7 +2031,7 @@ dependencies = [
 
 [[package]]
 name = "nero"
-version = "0.1.1-alpha.1"
+version = "0.1.1-alpha.2"
 dependencies = [
  "serde",
  "serde_json",

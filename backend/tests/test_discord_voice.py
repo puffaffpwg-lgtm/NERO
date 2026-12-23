@@ -321,7 +321,7 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
     })
     monkeypatch.setattr(discord_bot.LocalSTT, "start", stt_start)
     monkeypatch.setattr(discord_bot.httpx, "AsyncClient", Http)
-    monkeypatch.setattr(discord, "FFmpegOpusAudio", lambda *_args, **_kwargs: Audio())
+    monkeypatch.setattr(discord_bot, "StdinOpusAudio", lambda *_args, **_kwargs: Audio())
     asyncio.run(discord_bot.run())
 
     assert [(p["server_id"], p["channel_id"], p["user_id"], p["display_name"], p["content"]) for p in requests[:2]] == [

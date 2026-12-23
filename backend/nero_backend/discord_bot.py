@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Literal
 
 import discord
+from nero_backend.discord_audio import StdinOpusAudio, test_tone_wav
 from discord import app_commands
 from discord.ext import voice_recv
 import httpx
@@ -479,7 +480,7 @@ async def run(*, read_activation_updates: bool = False):
         voice = channels.get(guild_id)
         if not voice or not voice.is_connected() or generation != generations.get(guild_id, 0):
             return False
-        source = discord.FFmpegOpusAudio(
+        source = StdinOpusAudio(
             io.BytesIO(response.content), pipe=True,
             executable=imageio_ffmpeg.get_ffmpeg_exe(),
         )
@@ -1056,8 +1057,8 @@ async def run(*, read_activation_updates: bool = False):
         await interaction.response.defer(ephemeral=True)
         playing_guilds.add(guild_id)
         try:
-            source = discord.FFmpegOpusAudio(
-                "sine=frequency=440:duration=1", before_options="-f lavfi",
+            source = StdinOpusAudio(
+                test_tone_wav(), pipe=True,
                 executable=imageio_ffmpeg.get_ffmpeg_exe(),
             )
             ok = await play_audio_source(guild_id, source, generations.get(guild_id, 0))
