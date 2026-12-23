@@ -1,0 +1,11 @@
+{
+  "version": "0.1.1-alpha.1",
+  "notes": "# NERO 0.1.1-alpha.1\n\n- Add ResellAPI ElevenLabs jobs as a selectable TTS protocol for clean Desktop/Discord profiles. Existing settings remain intact.\n- Add official signed in-app updater: explicit check/install, notes, progress/errors, mandatory signed version and downgrade protection.\n- Stop Discord after speech before updating; Desktop refuses active/pending replies. Services stop only after verified download. User data is preserved.\n\nUpdater signature is provided; Windows Authenticode remains unsigned. Published 0.1.0 needs one manual install to gain the updater. Live Discord, final GUI and real signed upgrade/data-preservation acceptance are not confirmed by offline mocks. Alpha channel manifest is prepared locally only.\n",
+  "pub_date": "2026-12-23T14:21:27.754493+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/puffaffpwg-lgtm/NERO/releases/download/v0.1.1-alpha.1/NERO_0.1.1-alpha.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTNPYTVzZHA4OWE5OHNrWjZtc0JQTjR3WE1MQVVPYkoxVHhyRkdlQndhQUJCeGhWWlRzcDB6b2J1ZFVDRUE2ZENLTjZkYllqLysrZUtLb1BNOVc3WUFKelFVNXpVb3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1MDM4CWZpbGU6TkVST18wLjEuMS1hbHBoYS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMS1hbHBoYS4xCmtzN2lKUnVwQVJnVzN5R3BOdkU5UTlrZWJPYk9PbW1pazVmZExSOFZIazJxN3hvb0FhRHBjTlFTRWVPMVlpYVp6OVJ3MTZGSTRFKzdYa0ZhaXZtd0RRPT0K"
+    }
+  }
+}
