@@ -2,7 +2,7 @@ import { invoke } from "@tauri-apps/api/core";
 
 export type Task = "dialogue" | "memory" | "speech" | "image_generation" | "image_edit" | "vision";
 export type ProviderDraft = { name: string; base_url: string; chat_protocol: "chat_completions" | "responses" | "anthropic" | null;
-  tts_protocol: "elevenlabs_tts" | "openai_speech" | null; model_id: string; voice_id: string; streaming: boolean };
+  tts_protocol: "resellapi_jobs" | "elevenlabs_tts" | "openai_speech" | null; model_id: string; voice_id: string; streaming: boolean };
 export type ProviderProfile = ProviderDraft & { id: string; revision: number; legacy: string | null; credential_bound: boolean; network_allowed: boolean };
 export type TaskRoute = { task: Task; provider_id: string | null; model_id: string; voice_id: string; enabled: number; consent_revision: number | null; route_version?: string | null };
 export type RegistrySnapshot = { providers: ProviderProfile[]; routes: TaskRoute[];

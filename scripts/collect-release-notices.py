@@ -79,7 +79,7 @@ if __name__ == "__main__":
             texts.append(store(package["name"]+":published license declaration",Path(package["manifest_path"]).read_bytes()))
         records["rust"].append({"name":package["name"],"version":package["version"],"license":package["license"] or "UNKNOWN","texts":texts})
     records["frontend"]=[]
-    for name in ("react","react-dom","scheduler","@tauri-apps/api","@tauri-apps/plugin-opener","vite"):
+    for name in ("react","react-dom","scheduler","@tauri-apps/api","@tauri-apps/plugin-opener","@tauri-apps/plugin-updater","vite"):
         directory=ROOT/"node_modules"/name
         package=json.loads((directory/"package.json").read_text())
         texts=[store(name+":"+file.name,file.read_bytes()) for file in directory.iterdir() if file.is_file() and file.name.lower().startswith(("license","licence","copying","notice"))]

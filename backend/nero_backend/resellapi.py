@@ -69,12 +69,12 @@ def _audio_url(job_id: str, value: object) -> str | None:
     return f"{ORIGIN}{parts.path}" + (f"?{parts.query}" if parts.query else "")
 
 
-def synthesize(payload: SpeechRequest) -> tuple[str, bytes]:
+def synthesize(payload: SpeechRequest, *, api_key: str | None = None) -> tuple[str, bytes]:
     if (not re.fullmatch(r"[A-Za-z0-9_-]{1,80}", payload.voice_id)
             or not re.fullmatch(r"[A-Za-z0-9_-]{1,80}", payload.model_id)):
         return "invalid_settings", b""
     try:
-        key = read_key("resellapi")
+        key = read_key("resellapi") if api_key is None else api_key
     except (RuntimeError, OSError, AttributeError, UnicodeError):
         return "key_unavailable", b""
     if not key.startswith("resell_api_"):

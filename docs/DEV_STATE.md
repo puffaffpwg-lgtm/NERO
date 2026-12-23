@@ -1,3 +1,3 @@
-# Alpha V1
+# Alpha 0.1.1-alpha.1
 
-Whisper Small CPU INT8 remains production STT, Desktop sequential and Discord two workers/FIFO. KWS rejected/deferred; T-one experimental only. Legacy Discord Opus DLL replaced by official source-built Opus 1.5.2. Headless packaged audio/DAVE bootstrap, stereo encode/decode, local WAV/WebM/AAC/MP3 and two streams passed; 51 targeted offline tests passed. No live cloud/Discord or GUI test of this final candidate was performed. Previous candidate clean first launch was confirmed by the owner. See ALPHA_FINAL_VERIFICATION.md.
+ResellAPI jobs can be configured from a clean profile. Official Tauri updater 2.14.1 uses a fixed HTTPS Alpha channel, mandatory signed version/signature and no downgrade. The channel is not published yet. Discord must be stopped after speech before updating. See UPDATER.md. Offline checks: 108 backend, 67 frontend and 7 updater flow mocks passed; cargo check/frontend build passed. Real signed upgrade/GUI acceptance remains pending.

@@ -483,3 +483,20 @@ def test_legacy_tts_requirements_validated_without_loading_models_or_network(har
     response = client.post("/internal/discord/speech", headers=RELAY, json={"provider": "registered", "text": "Hi", "voice_id": "legacy_qwen",
         "model_id": "1_" + app.state.ai_registry.resolve("speech")[1]["route_version"]})
     assert response.json()["status"] == "local_qwen_desktop_only" and not calls
+
+def test_fresh_resellapi_jobs_profile_and_adapter(harness, monkeypatch):
+    from nero_backend import resellapi
+    app, client, _ = harness
+    identifier = create(client, chat_protocol=None, tts_protocol="resellapi_jobs", base_url="https://resellapi.top/v1")
+    assert assign(client, identifier, task="speech", voice_id="testvoice")["status"] == "ok"
+    calls = []
+    def jobs(payload, *, api_key=None):
+        calls.append((payload, api_key))
+        return "ok", b"audio"
+    monkeypatch.setattr(resellapi, "synthesize", jobs)
+    adapter = SpeechAdapter("resellapi_jobs", "https://resellapi.top/v1")
+    assert adapter.synthesize(SECRET, "hello", "model", "voice") == b"audio"
+    assert calls[0][1] == SECRET
+    assert calls[0][0].model_id == "model"
+    with pytest.raises(AdapterError):
+        SpeechAdapter("resellapi_jobs", "https://other.example/v1")

@@ -1,0 +1,262 @@
+[
+  {
+    "name": "android_system_properties",
+    "version": "0.1.7",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "cfg_aliases",
+    "version": "0.2.2",
+    "license": "MIT"
+  },
+  {
+    "name": "constant_time_eq",
+    "version": "0.6.2",
+    "license": "CC0-1.0 OR MIT-0 OR Apache-2.0"
+  },
+  {
+    "name": "filetime",
+    "version": "0.2.30",
+    "license": "MIT/Apache-2.0"
+  },
+  {
+    "name": "getrandom",
+    "version": "0.2.17",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "hyper-rustls",
+    "version": "0.27.11",
+    "license": "Apache-2.0 OR ISC OR MIT"
+  },
+  {
+    "name": "jni",
+    "version": "0.22.5",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "jni-macros",
+    "version": "0.22.5",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "minisign-verify",
+    "version": "0.3.2",
+    "license": "MIT"
+  },
+  {
+    "name": "nix",
+    "version": "0.32.0",
+    "license": "MIT"
+  },
+  {
+    "name": "objc2-osa-kit",
+    "version": "0.3.2",
+    "license": "Zlib OR Apache-2.0 OR MIT"
+  },
+  {
+    "name": "openssl-probe",
+    "version": "0.2.2",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "osakit",
+    "version": "0.3.1",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "ring",
+    "version": "0.17.14",
+    "license": "Apache-2.0 AND ISC"
+  },
+  {
+    "name": "rustls",
+    "version": "0.23.49",
+    "license": "Apache-2.0 OR ISC OR MIT"
+  },
+  {
+    "name": "rustls-native-certs",
+    "version": "0.8.5",
+    "license": "Apache-2.0 OR ISC OR MIT"
+  },
+  {
+    "name": "rustls-pki-types",
+    "version": "1.16.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "rustls-platform-verifier",
+    "version": "0.7.1",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "rustls-platform-verifier-android",
+    "version": "0.2.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "rustls-webpki",
+    "version": "0.103.17",
+    "license": "ISC"
+  },
+  {
+    "name": "schannel",
+    "version": "0.1.31",
+    "license": "MIT"
+  },
+  {
+    "name": "security-framework",
+    "version": "3.7.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "security-framework-sys",
+    "version": "2.17.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "simd_cesu8",
+    "version": "1.2.1",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "name": "simdutf8",
+    "version": "0.1.5",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "subtle",
+    "version": "2.6.1",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "system-configuration",
+    "version": "0.8.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "system-configuration-sys",
+    "version": "0.6.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "tar",
+    "version": "0.4.47",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "tauri-plugin-updater",
+    "version": "2.14.1",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "name": "tokio-rustls",
+    "version": "0.26.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "typed-path",
+    "version": "0.13.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "untrusted",
+    "version": "0.9.0",
+    "license": "ISC"
+  },
+  {
+    "name": "webpki-root-certs",
+    "version": "1.0.12",
+    "license": "CDLA-Permissive-2.0"
+  },
+  {
+    "name": "windows-link",
+    "version": "0.100.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows-registry",
+    "version": "0.101.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows-result",
+    "version": "0.101.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows-strings",
+    "version": "0.101.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows-sys",
+    "version": "0.52.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows-targets",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_aarch64_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_aarch64_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_i686_gnu",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_i686_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_i686_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_x86_64_gnu",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_x86_64_gnullvm",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "windows_x86_64_msvc",
+    "version": "0.52.6",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "xattr",
+    "version": "1.7.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "zeroize",
+    "version": "1.9.2",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "name": "zeroize_derive",
+    "version": "1.5.0",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "name": "zip",
+    "version": "9.10.1",
+    "license": "MIT"
+  }
+]

@@ -32,7 +32,7 @@ class ProviderDraft(Strict):
     name: str = Field(min_length=1, max_length=80)
     base_url: str = Field(min_length=1, max_length=500)
     chat_protocol: Literal["chat_completions", "responses", "anthropic"] | None = None
-    tts_protocol: Literal["elevenlabs_tts", "openai_speech"] | None = None
+    tts_protocol: Literal["resellapi_jobs", "elevenlabs_tts", "openai_speech"] | None = None
     model_id: str = Field(default="", max_length=200)
     voice_id: str = Field(default="", max_length=200)
     streaming: bool = False
@@ -317,7 +317,7 @@ class Registry:
                     raise AdapterError("voice_and_model_required")
             if config.get("tts_protocol") == "elevenlabs_tts" and not action.voice_id.strip():
                 raise AdapterError("voice_required")
-            if config.get("tts_protocol") == "openai_speech" and (not action.model_id.strip() or not action.voice_id.strip()):
+            if config.get("tts_protocol") in {"openai_speech", "resellapi_jobs"} and (not action.model_id.strip() or not action.voice_id.strip()):
                 raise AdapterError("voice_and_model_required")
         elif not action.model_id.strip() or (not config.get("chat_protocol") and row["legacy"] not in {"starimg", "ollama"}):
             raise AdapterError("model_required")

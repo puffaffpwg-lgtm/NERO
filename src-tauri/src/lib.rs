@@ -1,4 +1,5 @@
 mod backend;
+mod updates;
 mod runtime;
 mod ai;
 mod credentials;
@@ -32,7 +33,9 @@ pub fn run() {
             Ok(())
         })
         .plugin(tauri_plugin_opener::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
         .invoke_handler(tauri::generate_handler![
+            updates::prepare_update,
             backend::backend_status,
             backend::stt_model_status,
             backend::stt_model_download,

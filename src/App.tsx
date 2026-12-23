@@ -589,7 +589,10 @@ function App() {
 
         <div key={activeSection} className={`workspace ${activeSection === "Главная" ? "home-workspace" : "page-workspace"}`}>
           {activeSection === "Discord" ? <DiscordBot changeVoiceMode={changeDiscordMode} /> : activeSection === "Настройки" ? (
-            <Settings desktopVoiceAvailable={voiceModeReady && !discordMode} isDesktopVoiceAllowed={desktopVoiceAllowed}
+            <Settings prepareUpdate={() => {
+              if (inFlight.current || speechPending.current || speech.active || desktopAudio.busy || pendingVoiceCommands.current.length) throw new Error("Дождитесь завершения ответа и озвучки");
+              wakeRequested.current = false; mic.current?.stop(); setMicMode("idle");
+            }} desktopVoiceAvailable={voiceModeReady && !discordMode} isDesktopVoiceAllowed={desktopVoiceAllowed}
               onVoicePreviewSettled={() => void drainVoiceCommands()} />
           ) : activeSection === "История" ? (
             <HistoryView messages={messages} onClear={clearHistory} />

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { invoke, isTauri } from "@tauri-apps/api/core";
 import "./Settings.css";
 import SystemPermissions from "./SystemPermissions";
+import UpdateSettings from "./UpdateSettings";
 import ProviderManager from "./ProviderManager";
 import { activationVolume, desktopAudio, readActivationSettings, saveActivationSettings, type ActivationSettings } from "./activationSound";
 import { readDialogueSettings, saveDialogueSettings, type DialogueSettings } from "./voiceDialogue";
@@ -31,7 +32,8 @@ const STARIMG_BASE_URL = "https://ai.starimg.ru/v1";
 const MODEL_STORAGE_KEY = "nero.starimg.model";
 const OLLAMA_MODEL_STORAGE_KEY = "nero.ollama.model";
 
-export default function Settings({ desktopVoiceAvailable, isDesktopVoiceAllowed, onVoicePreviewSettled }: {
+export default function Settings({ desktopVoiceAvailable, isDesktopVoiceAllowed, onVoicePreviewSettled, prepareUpdate }: {
+  prepareUpdate: () => void;
   desktopVoiceAvailable: boolean;
   isDesktopVoiceAllowed: () => boolean;
   onVoicePreviewSettled: () => void;
@@ -357,6 +359,7 @@ export default function Settings({ desktopVoiceAvailable, isDesktopVoiceAllowed,
   return (
     <section className="provider-settings" aria-labelledby="provider-title">
       <h1 id="provider-title">Настройки</h1>
+      <UpdateSettings prepare={prepareUpdate} />
       <ProviderManager />
       <details className="legacy-settings"><summary>Личность, микрофон и совместимость прежних настроек</summary>
       <p>Существующие значения и ключи сохранены. Явные назначения в AI-провайдерах имеют приоритет; изменение прежнего поля не переключает их автоматически.</p>

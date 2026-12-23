@@ -15,9 +15,11 @@ router = APIRouter()
 
 class SpeechAdapter:
     def __init__(self, protocol, base_url, *, client_factory=None, guard=destination_guard):
-        if protocol not in {"elevenlabs_tts", "openai_speech"}:
+        if protocol not in {"resellapi_jobs", "elevenlabs_tts", "openai_speech"}:
             raise AdapterError("unsupported")
         self.protocol, self.base_url = protocol, normalize_base_url(base_url)
+        if protocol == "resellapi_jobs" and self.base_url != "https://resellapi.top/v1":
+            raise AdapterError("unsupported")
         self.client_factory = client_factory or (lambda: httpx.Client(timeout=httpx.Timeout(120, connect=10), follow_redirects=False, trust_env=False))
         self.guard = guard
 
@@ -26,6 +28,14 @@ class SpeechAdapter:
             raise AdapterError("invalid_text")
         if not voice or len(voice) > 200 or len(model) > 200:
             raise AdapterError("voice_required")
+        if self.protocol == "resellapi_jobs":
+            from nero_backend import resellapi
+            if not model or len(model) > 80 or len(voice) > 80:
+                raise AdapterError("voice_and_model_required")
+            status, audio = resellapi.synthesize(resellapi.SpeechRequest(text=text, model_id=model, voice_id=voice), api_key=key)
+            if status != "ok":
+                raise AdapterError(status)
+            return audio
         destination, host_headers, extensions = pinned_destination(self.base_url, self.guard)
         if self.protocol == "elevenlabs_tts":
             if not re.fullmatch(r"[A-Za-z0-9_-]{1,200}", voice):
