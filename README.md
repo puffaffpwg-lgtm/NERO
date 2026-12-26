@@ -1,19 +1,17 @@
-# NERO Alpha V1
+# NERO 0.2.0-alpha.1
 
-Windows AI companion with Desktop and Discord Text/Voice, local Faster-Whisper Small CPU INT8, configurable LLM/TTS providers, personal memory and permission-controlled Desktop actions.
+Windows AI companion: Desktop/Discord text and voice, local Whisper Small CPU INT8, configurable LLM/TTS providers and scoped memory/history by consent.
 
-## Install
+Local publication candidate; no release upload has been performed. See [release notes and limitations](docs/RELEASE_0_2_0_ALPHA_1.md), [installation](docs/INSTALLATION.md), [providers](docs/AI_PROVIDERS.md), [Router](docs/SMART_ROUTER.md) and [usage/billing](docs/USAGE_BILLING_API.md). Router is opt-in and heuristic; savings are not guaranteed. Semantic retrieval is not included. Usage is marked exact/estimated/unknown, not an authoritative external balance.
 
-Use the unsigned Windows x64 NSIS installer from the [v0.1.1-alpha.2 prerelease](https://github.com/puffaffpwg-lgtm/NERO/releases/tag/v0.1.1-alpha.2). Verify SHA256SUMS.txt. Windows 10/11 and WebView2 are required; the installer can obtain WebView2. Python/Node are not required for installed use. Whisper Small is an explicit optional download (~486 MB), with local speech processing. First launch has no private keys, accounts, voice/model selections, history or memory. Add your own providers and give cloud/memory consent explicitly. No hidden fallback.
-
-See [installation](docs/INSTALLATION.md), [providers](docs/AI_PROVIDERS.md) and [manual acceptance](docs/ALPHA_ACCEPTANCE_CHECKLIST.md). Alpha is unsigned; final live Discord, cloud TTS/LLM, microphone permissions and upgrade/uninstall remain manual checks. Headless checks do not prove live service operation. KWS/T-one/3D are not production features.
+Windows x64 and WebView2 are required; NSIS is per-user. Python/Node are not required for installed use. Whisper Small is an explicit separate download (~486 MB). First launch contains no private keys, provider selections, history or memory. No hidden fallback. Updater signatures are separate from Windows Authenticode. Owner upgrade acceptance is pending.
 
 ## Build
 
-Use Node/npm, Rust, licensed MSVC/Windows SDK and Python 3.12. Run npm.cmd ci, prepare pinned audio dependencies following [audio build instructions](docs/AUDIO_RUNTIME_BUILD.md), including scripts/build-discord-opus.ps1, then py -3.12 scripts/prepare-release.py --fetch and npm.cmd run release:windows. Release preparation never bundles a working profile or downloaded speech models. Exact corresponding upstream sources and build recipes accompany the release in NERO_0.1.1-alpha.2_sources.zip. Compiler output hashes require review when rebuilding with a different environment.
+Use Node/npm, Rust, licensed MSVC/Windows SDK and Python 3.12. Run `npm.cmd ci`, prepare pinned audio dependencies following [audio build instructions](docs/AUDIO_RUNTIME_BUILD.md), then `py -3.12 scripts/prepare-release.py --fetch`. Owner signing uses `powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\build-signed-release.ps1` in an interactive console without transcripts/debug logging. See [packaging](packaging/README.md) and [updater](docs/UPDATER.md). Never include signing keys, profiles or downloaded models in release resources. Unsigned preparation: `npm.cmd run build:release`.
+
+Offline source checks: generate the deterministic cue with `node scripts/ensure-activation-sound.mjs`; use pytest with PYTHONPATH=backend and `node --test tests/*.test.mjs`. No user recordings are required.
 
 ## License
 
-Author code: [MIT](LICENSE), Copyright (c) 2026 PUFF. Third-party components retain their own licenses; see [notices](packaging/THIRD_PARTY_NOTICES.md) and the installer runtime/licenses directory. LGPL shared libraries may be replaced with compatible builds; corresponding sources and build flags are supplied separately. No warranty of fitness or legal advice.
-
-Offline checks from a fresh checkout: run node scripts/ensure-activation-sound.mjs before backend voice tests (generated WAV is ignored), then run pytest with PYTHONPATH=backend and node --test tests/*.test.mjs. No user recordings are required.
+Author code: [MIT](LICENSE), Copyright (c) 2026 PUFF. Third-party components retain their licenses: [notices](packaging/THIRD_PARTY_NOTICES.md) and installer runtime/licenses. `NERO_0.2.0-alpha.1_sources.zip` supplies corresponding upstream sources/build recipes/notices; `NERO_0.2.0-alpha.1_public-source.zip` supplies NERO source. LGPL shared libraries may be replaced with compatible builds. No legal certification or warranty of fitness is claimed.

@@ -6,6 +6,11 @@
 .provider-settings input[readonly] { color: var(--muted); cursor: default; }
 .provider-settings input[type="checkbox"] { width: auto; }
 .settings-note { color: var(--muted); font-size: 13px; }
+.usage-billing { margin: 26px 0; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.usage-billing summary { cursor: pointer; color: var(--purple); }
+.usage-table { overflow-x: auto; }
+.usage-table table { width: 100%; font-size: 13px; border-collapse: collapse; }
+.usage-table th, .usage-table td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .provider-settings code { color: var(--ice); overflow-wrap: anywhere; }
 .settings-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .system-permissions { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; margin: 26px 0; }

@@ -128,6 +128,21 @@ class MessageStore:
                     PRIMARY KEY(source, subject_id, fingerprint)
                 )
             """)
+            # Separate, default-off consent per exact Discord transcript scope.
+            # Never migrate fact consent into permission to store conversation.
+            db.execute("""CREATE TABLE IF NOT EXISTS discord_history_consent (
+                source TEXT NOT NULL, guild_id TEXT NOT NULL, channel_id TEXT NOT NULL, user_id TEXT NOT NULL,
+                enabled INTEGER NOT NULL CHECK(enabled IN (0,1)), revision INTEGER NOT NULL DEFAULT 1,
+                PRIMARY KEY(source, guild_id, channel_id, user_id))""")
+            db.execute("""CREATE TABLE IF NOT EXISTS discord_history_pairs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                source TEXT NOT NULL, guild_id TEXT NOT NULL, channel_id TEXT NOT NULL, user_id TEXT NOT NULL,
+                user_text TEXT NOT NULL, assistant_text TEXT NOT NULL,
+                created_at INTEGER NOT NULL DEFAULT (unixepoch()))""")
+            db.execute("CREATE INDEX IF NOT EXISTS idx_discord_history_scope ON discord_history_pairs(source,guild_id,channel_id,user_id,id)")
+            db.execute("CREATE INDEX IF NOT EXISTS idx_discord_history_user ON discord_history_pairs(user_id,id)")
+            from nero_backend.discord_history import DAYS
+            db.execute("DELETE FROM discord_history_pairs WHERE created_at < unixepoch() - ?", (DAYS * 86400,))
     def recent(self, limit: int = 100) -> list[StoredMessage]:
         with sqlite3.connect(self.path) as db:
             rows = db.execute("SELECT role, content FROM messages ORDER BY id DESC LIMIT ?", (limit,)).fetchall()
@@ -137,6 +152,86 @@ class MessageStore:
             db.executemany("INSERT INTO messages(role, content) VALUES (?, ?)", [(m["role"], m["content"]) for m in messages])
     def clear(self) -> None:
         with sqlite3.connect(self.path) as db: db.execute("DELETE FROM messages")
+
+    def history_pairs(self):
+        """Existing Desktop retention, streamed; no second store or truncation."""
+        from nero_backend.context_engine import whole_pairs
+        with sqlite3.connect(self.path) as db:
+            rows = db.execute("SELECT role, content FROM messages ORDER BY id")
+            yield from whole_pairs({"role": role, "content": content} for role, content in rows)
+
+    @staticmethod
+    def _discord_history_state(db, scope):
+        row = db.execute("SELECT enabled, revision FROM discord_history_consent WHERE source=? AND guild_id=? AND channel_id=? AND user_id=?", scope).fetchone()
+        return (bool(row[0]), row[1]) if row else (False, 0)
+
+    def discord_history_state(self, scope):
+        from nero_backend.discord_history import checked_scope
+        scope = checked_scope(scope)
+        with sqlite3.connect(self.path) as db:
+            return self._discord_history_state(db, scope)
+
+    def manage_discord_history(self, scope, action, *, confirmed=False):
+        from nero_backend.discord_history import checked_scope, DAYS
+        scope = checked_scope(scope)
+        if action not in {"status", "enable", "disable", "clear"} or (action == "enable" and not confirmed):
+            raise ValueError("history_confirmation_required")
+        with sqlite3.connect(self.path) as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute("DELETE FROM discord_history_pairs WHERE source=? AND guild_id=? AND channel_id=? AND user_id=? AND created_at < unixepoch() - ?", (*scope, DAYS * 86400))
+            if action != "status":
+                db.execute("""INSERT INTO discord_history_consent(source,guild_id,channel_id,user_id,enabled)
+                    VALUES(?,?,?,?,?) ON CONFLICT(source,guild_id,channel_id,user_id)
+                    DO UPDATE SET enabled=excluded.enabled, revision=revision+1""", (*scope, action == "enable"))
+            if action == "clear":
+                db.execute("DELETE FROM discord_history_pairs WHERE source=? AND guild_id=? AND channel_id=? AND user_id=?", scope)
+            enabled, revision = self._discord_history_state(db, scope)
+            count = db.execute("SELECT COUNT(*) FROM discord_history_pairs WHERE source=? AND guild_id=? AND channel_id=? AND user_id=?", scope).fetchone()[0]
+            return {"enabled": enabled, "revision": revision, "pairs": count}
+
+    def discord_history_pairs(self, scope):
+        from nero_backend.discord_history import checked_scope, allowed_transcript_pair, DAYS
+        scope = checked_scope(scope)
+        with sqlite3.connect(self.path) as db:
+            # Consent and exact scope are checked in the same read snapshot.
+            rows = db.execute("""SELECT h.user_text,h.assistant_text FROM discord_history_pairs h
+                JOIN discord_history_consent c USING(source,guild_id,channel_id,user_id)
+                WHERE h.source=? AND h.guild_id=? AND h.channel_id=? AND h.user_id=? AND c.enabled=1
+                    AND h.created_at >= unixepoch() - ? ORDER BY h.id""", (*scope, DAYS * 86400)).fetchall()
+        return [pair for pair in rows if allowed_transcript_pair(*pair)]
+
+    def manage_all_discord_history(self, scope, action):
+        from nero_backend.discord_history import checked_scope, DAYS
+        user = checked_scope(scope)[3]
+        if action not in {"status", "disable", "clear"}:
+            raise ValueError("history_enable_requires_exact_scope")
+        with sqlite3.connect(self.path) as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute("DELETE FROM discord_history_pairs WHERE user_id=? AND created_at < unixepoch()-?", (user, DAYS * 86400))
+            if action != "status":
+                db.execute("UPDATE discord_history_consent SET enabled=0, revision=revision+1 WHERE user_id=?", (user,))
+            if action == "clear":
+                db.execute("DELETE FROM discord_history_pairs WHERE user_id=?", (user,))
+            enabled = bool(db.execute("SELECT 1 FROM discord_history_consent WHERE user_id=? AND enabled=1 LIMIT 1", (user,)).fetchone())
+            count = db.execute("SELECT COUNT(*) FROM discord_history_pairs WHERE user_id=?", (user,)).fetchone()[0]
+            return {"enabled": enabled, "pairs": count}
+
+    def append_discord_pair(self, scope, user, assistant, revision):
+        from nero_backend.discord_history import checked_scope, allowed_transcript_pair, DAYS, SCOPE_PAIRS, USER_PAIRS
+        scope = checked_scope(scope)
+        if not allowed_transcript_pair(user, assistant):
+            return False
+        with sqlite3.connect(self.path) as db:
+            db.execute("BEGIN IMMEDIATE")
+            if self._discord_history_state(db, scope) != (True, revision):
+                return False
+            db.execute("DELETE FROM discord_history_pairs WHERE user_id=? AND created_at < unixepoch() - ?", (scope[3], DAYS * 86400))
+            db.execute("INSERT INTO discord_history_pairs(source,guild_id,channel_id,user_id,user_text,assistant_text) VALUES(?,?,?,?,?,?)", (*scope, user, assistant))
+            db.execute("""DELETE FROM discord_history_pairs WHERE id IN (SELECT id FROM discord_history_pairs
+                WHERE source=? AND guild_id=? AND channel_id=? AND user_id=? ORDER BY id DESC LIMIT -1 OFFSET ?)""", (*scope, SCOPE_PAIRS))
+            db.execute("""DELETE FROM discord_history_pairs WHERE id IN (SELECT id FROM discord_history_pairs
+                WHERE user_id=? ORDER BY id DESC LIMIT -1 OFFSET ?)""", (scope[3], USER_PAIRS))
+            return True
 
     def linked_discord_user(self) -> str | None:
         with sqlite3.connect(self.path) as db:

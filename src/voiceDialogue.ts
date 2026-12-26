@@ -7,7 +7,7 @@ export function readDialogueSettings(): DialogueSettings {
   let saved;
   try { saved = JSON.parse(localStorage.getItem(KEY) ?? "null"); } catch { /* use defaults */ }
   const timeout = Number.isInteger(saved?.timeout) && saved.timeout >= 5 && saved.timeout <= 60 ? saved.timeout : 15;
-  return { enabled: saved?.enabled !== false, timeout, speakerOnly: saved?.speakerOnly !== false, repeatCue: saved?.repeatCue === true };
+  return { enabled: saved?.enabled === true, timeout, speakerOnly: saved?.speakerOnly !== false, repeatCue: saved?.repeatCue === true };
 }
 
 export function encodeDialogueSettings(settings = readDialogueSettings()): string {

@@ -1,10 +1,10 @@
 import { invoke } from "@tauri-apps/api/core";
 
-export type Task = "dialogue" | "memory" | "speech" | "image_generation" | "image_edit" | "vision";
+export type Task = "dialogue" | "simple_dialogue" | "memory" | "speech" | "image_generation" | "image_edit" | "vision";
 export type ProviderDraft = { name: string; base_url: string; chat_protocol: "chat_completions" | "responses" | "anthropic" | null;
   tts_protocol: "resellapi_jobs" | "elevenlabs_tts" | "openai_speech" | null; model_id: string; voice_id: string; streaming: boolean };
 export type ProviderProfile = ProviderDraft & { id: string; revision: number; legacy: string | null; credential_bound: boolean; network_allowed: boolean };
-export type TaskRoute = { task: Task; provider_id: string | null; model_id: string; voice_id: string; enabled: number; consent_revision: number | null; route_version?: string | null };
+export type TaskRoute = { task: Task; provider_id: string | null; model_id: string; voice_id: string; enabled: number; consent_revision: number | null; context_tokens?: number | null; route_version?: string | null };
 export type RegistrySnapshot = { providers: ProviderProfile[]; routes: TaskRoute[];
   checks: { provider_id: string; model_id: string; capability: string; revision: number; status: string; latency_ms: number; checked_at: string }[];
   catalogs: { provider_id: string; count: number; revision: number; updated_at: string }[]; future_tasks: Task[] };
@@ -58,6 +58,8 @@ export async function ensureProviderMigration(): Promise<RegistrySnapshot> {
 }
 
 export const registryErrors: Record<string, string> = {
+  smart_route_unavailable: "Smart Router: простая модель недоступна или согласие изменилось. Проверьте назначение либо отключите Router. Запрос не перенаправлен.",
+  model_context_too_small: "Окно выбранной модели слишком мало для системных правил и запроса. Увеличьте бюджет модели.",
   key_unavailable: "Сохраните API-ключ в Credential Manager.", invalid_key: "Провайдер отклонил API-ключ.",
   invalid_request: "Проверьте поля и допустимый адрес API.", protocol_required: "Выберите хотя бы один поддерживаемый протокол.",
   route_not_configured: "Назначьте провайдера и модель для этой задачи.", route_consent_required: "Подтвердите назначение после изменения провайдера.",
@@ -74,3 +76,25 @@ export const registryErrors: Record<string, string> = {
   credential_cleanup_required: "Не удалось очистить ключ. Профиль сохранён без привязки ключа; повторите удаление после восстановления доступа к Credential Manager.",
 };
 export function registryError(code: string) { return registryErrors[code] ?? `Операция не выполнена (${code}).`; }
+
+export function routingReason(reason?: string): string {
+  return ({ simple_greeting: "Smart Router · простая модель: точное приветствие без истории.",
+    simple_fact: "Smart Router · простая модель: общий вопрос из разрешённого списка без истории.",
+    main_context: "Smart Router · основная модель: есть предыдущий контекст или личная тема.",
+    main_uncertain: "Smart Router · основная модель: нет уверенного совпадения с простым обращением." } as Record<string, string>)[reason ?? ""] ?? "";
+}
+
+export function simpleRouteReady(profile: ProviderProfile | undefined, model: string): boolean {
+  if (!profile || !model.trim() || !(profile.chat_protocol || ["starimg", "ollama"].includes(profile.legacy ?? ""))) return false;
+  const local = /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\])(?::|\/)/.test(profile.base_url);
+  return local || !!profile.legacy || profile.credential_bound;
+}
+
+// User supplied context window, never inferred from an arbitrary Model ID.
+export function contextWindow(value: string): number | null {
+  if (!value.trim()) return null;
+  if (!/^\d+$/.test(value) || !Number.isSafeInteger(Number(value)) || Number(value) < 1025 || Number(value) > 10_000_000) {
+    throw new Error("Укажите целое окно от 1025 до 10000000 токенов или оставьте поле пустым.");
+  }
+  return Number(value);
+}

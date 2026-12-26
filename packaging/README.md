@@ -1,6 +1,6 @@
 # Windows release assembly
 
-Baseline before this stage: `4bb83a4`. Build outputs are ignored. Never copy a
+Build outputs are ignored. Never copy a
 working venv, user database, logs, recordings, model cache or credentials into the
 installer. Do not execute the generated installer on PUFF's working profile.
 
@@ -33,7 +33,7 @@ fallback; missing files produce a visible startup error. The backend executable
 also runs the Discord relay in a fixed separate mode. Its STT subprocess uses the
 fixed sibling frozen STT executable and resets PyInstaller child environment.
 
-JSON files `wake_words.json`, `voice_dialogue.json`, `whisper_model.json` and a new
+JSON files `wake_words.json`, `voice_dialogue.json`, `whisper_model.json`, `personality.json`, `context_policy.json` and a new
 deterministic activation WAV are bundled for backend. Local preferred WAV remains
 untouched. The standalone FFmpeg is the pinned LGPL-shared build, not imageio's
 GPL executable. CFFI/Opus/VAD/DAVE runtime imports are checked by a real frozen
@@ -82,14 +82,4 @@ See [third-party obligations](THIRD_PARTY_NOTICES.md) and
 WebView/cold start, microphone access, speaker output, upgrade or uninstall in a
 clean Windows environment.
 
-The follow-up [licensing/readiness packet](../docs/RELEASE_READINESS.md) provides
-pinned source retrieval and a private companion, with explicit PyAV GPL/source
-and Microsoft runtime blockers. `prepare-release-readiness.py` never changes the
-installer and a successful hash verification does not mean release approval.
-
-An [isolated PyAV rebuild](../docs/PYAV_LGPL_PROTOTYPE.md) now passes real frozen
-audio/Whisper checks without x264/x265 files. It has not been promoted: source
-closure and Microsoft redistribution gates remain, and the bounded minimal
-FFmpeg compile failed. Do not treat its wheel as a complete standalone runtime.
-
-Current production uses the [minimal audio-only source build](../docs/AUDIO_RUNTIME_BUILD.md), not the legacy full BtbN/PyPI av artifacts described in historical prototype notes. Final hashes/tests: [Windows audio release](../docs/WINDOWS_AUDIO_RELEASE.md).
+Current production uses the [minimal audio-only source build](../docs/AUDIO_RUNTIME_BUILD.md). Pinned sources and notices accompany the candidate. See [current release notes](../docs/RELEASE_0_2_0_ALPHA_1.md) for verification and remaining acceptance checks.

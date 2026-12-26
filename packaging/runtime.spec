@@ -31,6 +31,8 @@ if kind == "backend":
     hidden += ["_cffi_backend"]
     data += [(str(root / "backend/wake_words.json"), "."), (str(root / "backend/voice_dialogue.json"), "."),
              (str(root / "backend/whisper_model.json"), "."),
+             (str(root / "backend/personality.json"), "."),
+             (str(root / "backend/context_policy.json"), "."),
              (str(root / ".release-build/generated/nero-activation.wav"), "assets")]
     audio = Path(os.environ["NERO_FFMPEG_ROOT"]) / "bin"
     binaries += [(str(path), "audio") for path in audio.iterdir() if path.suffix.lower() == ".dll" or path.name == "ffmpeg.exe"]

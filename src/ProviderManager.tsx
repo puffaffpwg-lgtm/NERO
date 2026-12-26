@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { invoke, isTauri } from "@tauri-apps/api/core";
-import { ensureProviderMigration, registryAction, registryError, routeProfile,
+import { ensureProviderMigration, registryAction, registryError, routeProfile, contextWindow, simpleRouteReady,
   type ProviderDraft, type ProviderProfile, type RegistrySnapshot, type RegistryResult, type Task } from "./providerRegistry";
 import "./ProviderManager.css";
 import LocalSpeechSetup from "./LocalSpeechSetup";
@@ -16,11 +16,14 @@ function Routing({ task, label, snapshot, apply }: { task: Task; label: string; 
   const [id, setId] = useState(current.route?.provider_id ?? "");
   const [model, setModel] = useState(current.route?.model_id ?? "");
   const [voice, setVoice] = useState(current.route?.voice_id ?? "");
+  const [windowTokens, setWindowTokens] = useState(String(current.route?.context_tokens ?? ""));
+  const [budgetError, setBudgetError] = useState("");
   const [busy, setBusy] = useState(false);
   const [models, setModels] = useState<string[]>([]);
   useEffect(() => {
+    setWindowTokens(String(current.route?.context_tokens ?? ""));
     setId(current.route?.provider_id ?? ""); setModel(current.route?.model_id ?? ""); setVoice(current.route?.voice_id ?? "");
-  }, [current.route?.provider_id, current.route?.model_id, current.route?.voice_id, current.route?.enabled, task]);
+  }, [current.route?.provider_id, current.route?.model_id, current.route?.voice_id, current.route?.enabled, current.route?.context_tokens, task]);
   const profile = snapshot.providers.find(item => item.id === id);
   const catalogStamp = snapshot.catalogs.find(item => item.provider_id === id)?.updated_at;
   useEffect(() => {
@@ -32,28 +35,36 @@ function Routing({ task, label, snapshot, apply }: { task: Task; label: string; 
     return () => { active = false; };
   }, [id, profile?.revision, catalogStamp]);
   const speech = task === "speech";
+  const simple = task === "simple_dialogue";
   const providers = snapshot.providers.filter(item => speech ? item.tts_protocol || ["qwen", "elevenlabs", "resellapi"].includes(item.legacy ?? "")
     : item.chat_protocol || ["starimg", "ollama"].includes(item.legacy ?? ""));
   async function save(event: FormEvent) {
     event.preventDefault();
-    if (!window.confirm(profile ? `Назначить «${profile.name}» для «${label}»? Этот адрес получит ${speech ? "текст ответов для озвучки" : task === "memory" ? "разрешённую текущую реплику для отдельной обработки памяти (дополнительный запрос)" : "сообщения диалогов Desktop и Discord с релевантным контекстом"}. Запросы могут расходовать баланс. Автоматического fallback нет.`
+    let contextTokens: number | null = null;
+    try { contextTokens = speech ? null : contextWindow(windowTokens); setBudgetError(""); }
+    catch (error) { setBudgetError((error as Error).message); return; }
+    if (!window.confirm(profile ? `Назначить «${profile.name}» (${profile.base_url}), модель «${model}» для «${label}»? ${simple ? "Это отдельное согласие на Smart Router для текущей версии подключения. Даже если провайдер отличается от основного, ему будут переданы простой запрос Desktop/Discord, единая личность и разрешённый контекст. " : ""}Этот адрес получит ${speech ? "текст ответов для озвучки" : task === "memory" ? "разрешённую текущую реплику для отдельной обработки памяти (дополнительный запрос)" : "сообщения диалогов Desktop и Discord с релевантным контекстом"}. Запросы могут расходовать баланс. Автоматического fallback нет.`
       : `Отключить задачу «${label}»? Другой провайдер автоматически выбран не будет.`)) return;
     setBusy(true);
-    try { await apply({ op: "assign", task, provider_id: profile?.id ?? null, revision: profile?.revision, model_id: model, voice_id: voice, confirmed: true }); }
+    try { await apply({ op: "assign", task, provider_id: profile?.id ?? null, revision: profile?.revision, model_id: model, voice_id: voice, context_tokens: contextTokens, confirmed: true }); }
     finally { setBusy(false); }
   }
   return <form className="ai-routing" onSubmit={event => void save(event)}>
     <h3>{label}</h3>
-    {!current.route && <p className="settings-note">{task === "memory" ? "Сейчас память извлекается в основном запросе. Отдельная модель необязательна." : "Существующий режим сохранён до явного назначения здесь."}</p>}
+    {simple && <><p className="settings-note">По умолчанию выключен: все запросы идут в основной диалог. Выберите недорогую модель и подтвердите отдельное согласие, чтобы включить. Цена и качество автоматически не проверяются.</p><p className="settings-note">Причина выбора определяется локально, без отдельной LLM: только точные короткие приветствия и небольшой список общих вопросов без предыдущих реплик → простая модель. История, неоднозначность, команды, код, память и остальные формулировки → основной диалог. При ошибке простой модели запрос не перенаправляется; можно изменить назначение или отключить Router.</p><p role="status">{current.route?.enabled === 1 ? current.profile?.revision === current.route.consent_revision ? "Smart Router включён для подтверждённого назначения." : "Smart Router требует повторного согласия; простые запросы будут остановлены." : current.route?.route_version ? "Smart Router приостановлен · требуется выбор или явное отключение." : "Smart Router выключен · основной диалог."}</p></>}
+    {!current.route && !simple && <p className="settings-note">{task === "memory" ? "Сейчас память извлекается в основном запросе. Отдельная модель необязательна." : "Существующий режим сохранён до явного назначения здесь."}</p>}
     <label>Провайдер<select value={id} onChange={event => {
       const next = snapshot.providers.find(item => item.id === event.target.value);
-      setId(event.target.value); setModel(next?.model_id ?? ""); setVoice(next?.voice_id ?? "");
-    }}><option value="">Не назначен / отключить</option>{providers.map(item => <option key={item.id} value={item.id}>{item.name} · {/^https?:\/\/(127\.0\.0\.1|localhost|\[::1\])(?::|\/)/.test(item.base_url) ? "локальный" : "облачный"}</option>)}</select></label>
-    {profile && profile.legacy !== "qwen" && <label>Model ID {speech && profile.tts_protocol === "elevenlabs_tts" ? "(необязательно)" : ""}<input list={`ai-models-${task}`} value={model} maxLength={200} onChange={event => setModel(event.target.value)} placeholder="Точный ID из каталога или вручную" /><datalist id={`ai-models-${task}`}>{models.map(item => <option key={item} value={item} />)}</datalist></label>}
+      setId(event.target.value); setModel(next?.model_id ?? ""); setVoice(next?.voice_id ?? ""); setWindowTokens("");
+    }}><option value="">{simple ? "Выключен · основной диалог" : "Не назначен / отключить"}</option>{providers.map(item => <option key={item.id} value={item.id}>{item.name} · {/^https?:\/\/(127\.0\.0\.1|localhost|\[::1\])(?::|\/)/.test(item.base_url) ? "локальный" : "облачный"}</option>)}</select></label>
+    {profile && profile.legacy !== "qwen" && <label>Model ID {speech && profile.tts_protocol === "elevenlabs_tts" ? "(необязательно)" : ""}<input list={`ai-models-${task}`} value={model} maxLength={200} onChange={event => { setModel(event.target.value); setWindowTokens(""); }} placeholder="Точный ID из каталога или вручную" /><datalist id={`ai-models-${task}`}>{models.map(item => <option key={item} value={item} />)}</datalist></label>}
+    {profile && !speech && <><label>Окно выбранной модели, токены (необязательно)<input type="number" min={1025} max={10000000} step={1} value={windowTokens} onChange={event => setWindowTokens(event.target.value)} placeholder="Не задано" /></label><p className="settings-note">Введите известный размер окна или меньший личный бюджет для этого назначения. 1024 токена резервируются под ответ. Вход оценивается консервативно: 1 байт UTF-8 ≈ 1 токен, включая обёртки; это estimate, не фактический usage. Пусто — прежний лимит 36 KB; он сохраняется и для больших окон.</p>{budgetError && <p role="alert">{budgetError}</p>}</>}
     {profile && speech && <label>{profile.legacy === "qwen" ? "Локальный пресет (необязательно)" : "Voice ID"}<input value={voice} maxLength={200} onChange={event => setVoice(event.target.value)} placeholder={profile.legacy === "qwen" ? "nero / nero_calm / nero_playful" : "ID голоса выбранного API"} /></label>}
     {profile?.legacy === "qwen" && <p className="settings-note">Локальная Qwen3-TTS в Desktop. В Discord этот локальный маршрут пока unsupported; подмены облачным нет.</p>}
+    {simple && current.route?.route_version && !current.route.enabled && <p role="alert">Назначение приостановлено после удаления провайдера. Простые запросы остановлены. Выберите модель заново или явно сохраните «Выключен».</p>}
     {current.route?.enabled === 1 && current.profile?.revision !== current.route.consent_revision && <p role="status">Провайдер изменён: требуется повторное назначение.</p>}
-    <button disabled={busy || !isTauri()}>Сохранить назначение</button>
+    {simple && profile && !simpleRouteReady(profile, model) && <p className="settings-note">Для включения нужны Model ID и сохранённый ключ облачного подключения. Доступность модели проверяется только отдельной явной проверкой.</p>}
+    <button disabled={busy || !isTauri() || simple && !!profile && !simpleRouteReady(profile, model)}>Сохранить назначение{simple && profile ? " и включить Router" : ""}</button>
   </form>;
 }
 
@@ -137,7 +148,7 @@ export default function ProviderManager() {
       <button type="button" disabled={!isTauri() || busy} onClick={() => { if (keyInput.current) keyInput.current.value = ""; setSelected(null); setDraft(empty()); setEditing(true); setCatalog([]); }}>Добавить нового AI-провайдера</button></div>
     <div className="ai-tabs" role="tablist" aria-label="Возможности AI">{tabs.map(([id, label]) => <button key={id} id={`ai-tab-${id}`} role="tab" type="button" aria-selected={tab === id} aria-controls="ai-category" onClick={() => setTab(id)}>{label}</button>)}</div>
     {snapshot && <div id="ai-category" role="tabpanel" aria-labelledby={`ai-tab-${tab}`}>
-      {tab === "models" && <><Routing task="dialogue" label="Основной диалог" snapshot={snapshot} apply={apply} /><Routing task="memory" label="Память / служебная обработка" snapshot={snapshot} apply={apply} /></>}
+      {tab === "models" && <><Routing task="dialogue" label="Основной диалог" snapshot={snapshot} apply={apply} /><Routing task="simple_dialogue" label="Smart Router · простые обращения (необязательно)" snapshot={snapshot} apply={apply} /><Routing task="memory" label="Память / служебная обработка" snapshot={snapshot} apply={apply} /></>}
       {tab === "voice" && <><LocalSpeechSetup /><Routing task="speech" label="Активная озвучка" snapshot={snapshot} apply={apply} />
         {routeProfile(snapshot, "speech").profile?.legacy === "qwen" && <div className="ai-routing"><h3>Локальная Qwen3-TTS</h3><p>Qwen — отдельный необязательный локальный вариант. В этом Alpha-установщике его runtime и веса не поставляются; кнопки загрузки доступны только в подготовленном dev-окружении.</p><div className="settings-actions"><button type="button" disabled={!import.meta.env.DEV} onClick={() => { if (!speech.active && !desktopAudio.busy) void invoke("tts_load").then(() => setNotice("Локальная загрузка запрошена; статус доступен в прежних настройках голоса.")).catch(() => setNotice("Локальное окружение Qwen3-TTS недоступно.")); }}>Загрузить локальный голос</button><button type="button" disabled={!import.meta.env.DEV} onClick={() => { if (!speech.active && !desktopAudio.busy) void invoke("tts_unload").then(() => setNotice("Локальный голос выгружен.")).catch(() => setNotice("Не удалось выгрузить локальный голос.")); }}>Выгрузить голос</button></div></div>}
       </>}

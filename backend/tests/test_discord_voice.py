@@ -109,11 +109,11 @@ def test_segmenter_reassembles_short_packets_without_mixing_speakers():
     assert not segmenter.speakers
 
 
-@pytest.mark.parametrize("volume, private", [(None, False), ("0", False), ("0", True)],
-                         ids=["default-cue", "muted", "private-memory"])
+@pytest.mark.parametrize("volume, private, continuous", [(None, False, True), (None, False, False), ("0", False, True), ("0", True, True)],
+                         ids=["saved-continuous", "named-only", "muted", "private-memory"])
 @pytest.mark.parametrize("stt_mode", ["sequential", "parallel"])
 @pytest.mark.parametrize("speech_provider", ["resellapi", "elevenlabs"])
-def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatch, volume, private, stt_mode, speech_provider):
+def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatch, volume, private, stt_mode, speech_provider, continuous):
     import base64
     import wave
 
@@ -125,6 +125,7 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
     }
     for key, value in discord_env.items():
         monkeypatch.setenv(key, value)
+    monkeypatch.setenv("NERO_VOICE_DIALOGUE", "1,15,1,0" if continuous else "0,15,1,0")
     monkeypatch.setenv("NERO_DISCORD_STT_MODE", stt_mode)
     monkeypatch.setenv("NERO_DISCORD_SPEECH_PROVIDER", speech_provider)
     # The synthetic constant PCM marks speakers. Test real VAD separately.
@@ -289,8 +290,12 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
             for user_id in (200, 201):
                 for _ in range(15):
                     voice.sink.write(SimpleNamespace(id=user_id, bot=False), SimpleNamespace(pcm=struct.pack("<hh", 9000, 9000) * 960))
-            await expect_play(opus=True)  # No activation cue for a follow-up.
-            finish_audio()
+            if continuous:
+                await expect_play(opus=True)  # No activation cue for a follow-up.
+                finish_audio()
+            else:
+                await asyncio.sleep(0.65)
+                assert not player and len(requests) == 2  # unaddressed: no LLM or TTS
             await asyncio.sleep(0.05)
             for utterance in ("Всё, спасибо!", "А дальше?"):
                 followup_text = utterance
@@ -299,7 +304,7 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
                     voice.sink.write(SimpleNamespace(id=201, bot=False), SimpleNamespace(pcm=struct.pack("<hh", 9000, 9000) * 960))
                 await asyncio.wait_for(segment_transcribed.wait(), 3)
                 await asyncio.sleep(0.02)  # Ordered STT delivery follows HTTP completion.
-                assert not player and len(requests) == 3
+                assert not player and len(requests) == (3 if continuous else 2)
         await group.get_command("status").callback(interaction)
         assert any("Уникальных отправителей PCM: 2" in message for message in replies)
         assert any("wake_detected=2" in message for message in replies)
@@ -308,7 +313,7 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
         assert any("inference=4" in message and "server=6.5" in message and "queue=" in message for message in replies)
         assert any(f"STT workers={1 if stt_mode == 'sequential' else 2}" in message and "throughput=" in message for message in replies)
         assert any(f"TTS provider={speech_provider}" in message for message in replies)
-        if cue_enabled:
+        if cue_enabled and continuous:
             assert any("queue_peak=2" in message and "finished=6" in message for message in replies)
 
     monkeypatch.setattr(discord.Client, "start", fake_start)
@@ -327,17 +332,17 @@ def test_voice_pipeline_queues_second_user_until_first_audio_finishes(monkeypatc
     assert [(p["server_id"], p["channel_id"], p["user_id"], p["display_name"], p["content"]) for p in requests[:2]] == [
         ("100", "301", "200", "Same name", "первый"), ("100", "301", "201", "Same name", "второй"),
     ]
-    assert len(requests) == (3 if cue_enabled else 2)
+    assert len(requests) == (3 if cue_enabled and continuous else 2)
     assert all(p["source"] == "discord_voice" for p in requests)
-    if cue_enabled:
+    if cue_enabled and continuous:
         assert requests[2]["user_id"] == "201" and requests[2]["content"] == "А дальше?"
-        assert requests[2]["voice_previous"] == {"user": "второй", "assistant": "ответ второй"}
+        assert "voice_previous" not in requests[2]  # gateway owns recent context
     assert " ".join(speech[:2]) == "ответ первый " + " ".join(["слово"] * 100)
     if private:
         assert direct_messages == ["Личный факт 201"]
         assert speech[2:] == ["Ответ о памяти отправлен в личные сообщения."]
     else:
-        assert direct_messages == [] and speech[2:] == (["ответ второй", "ответ А дальше?"] if cue_enabled else ["ответ второй"])
+        assert direct_messages == [] and speech[2:] == (["ответ второй", "ответ А дальше?"] if cue_enabled and continuous else ["ответ второй"])
 
 
 def test_activation_asset_duration_and_gain():
@@ -415,7 +420,7 @@ def test_discord_tts_provider_selection_without_fallback(monkeypatch, db_path, p
 
     for name, adapter in adapters.items():
         monkeypatch.setattr(adapter, "synthesize", selected if name == provider else forbidden)
-    body = {"text": "Ответ модели", "voice_id": "voice123", "model_id": "test-model-id"}
+    body = {"text": "Ответ модели", "voice_id": "voice123", "model_id": "synthetic-author-default-1"}
     with TestClient(create_app(Settings(), session_token="a" * 64,
                                relay_token="b" * 64, database_path=db_path)) as client:
         response = client.post("/internal/discord/speech", json={**body, "provider": provider},
@@ -441,7 +446,7 @@ def test_slash_group_registers_join_and_leave_without_network(monkeypatch):
     async def fake_start(_client, _token):
         group = captured[0].get_command("nero")
         assert isinstance(group, discord_bot.app_commands.Group)
-        assert {command.name for command in group.commands} == {"join", "leave", "status", "testvoice", "testtone", "link", "memory-consent", "auto-memory", "memory", "server-memory", "episode"}
+        assert {command.name for command in group.commands} == {"join", "leave", "status", "testvoice", "testtone", "link", "memory-consent", "history", "auto-memory", "memory", "server-memory", "episode"}
 
         async def send(*args, **kwargs):
             sent.append((args, kwargs))

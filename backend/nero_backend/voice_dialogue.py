@@ -23,7 +23,7 @@ def followup(text):
 
 @dataclass(frozen=True)
 class DialogueSettings:
-    enabled: bool = True
+    enabled: bool = False
     timeout: int = 15
     speaker_only: bool = True
     repeat_cue: bool = False

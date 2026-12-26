@@ -148,3 +148,96 @@ pub async fn ai_speech_speak(text: String, expected_provider: Option<String>, ro
         Ok(tauri::ipc::Response::new(payload.to_vec()))
     }).await.map_err(|_| "backend_unavailable")?
 }
+
+// Usage IPC has fixed local endpoints and never accepts a URL or credentials.
+#[derive(serde::Deserialize, serde::Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct UsageAction {
+    op: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    domain: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    unit: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    basis: Option<String>,
+    provider_id: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    model_id: Option<String>,
+    value: String,
+}
+fn validate_usage(action: &UsageAction) -> Result<(), &'static str> {
+    if action.domain.as_ref().is_some_and(|s| !matches!(s.as_str(), "llm" | "voice"))
+        || action.unit.as_ref().is_some_and(|s| !matches!(s.as_str(), "credits" | "billed_character" | "provider_unit"))
+        || action.basis.as_ref().is_some_and(|s| !matches!(s.as_str(), "sent_character" | "billed_character"))
+        || (action.domain.as_deref() == Some("voice") && action.op == "top_up")
+        || (action.domain.as_deref() == Some("voice") && (action.unit.is_none() || (action.op == "coefficient" && action.basis.is_none())))
+        || !matches!(action.op.as_str(), "balance" | "top_up" | "coefficient")
+        || action.provider_id.is_empty() || action.provider_id.len() > 50
+        || action.model_id.as_ref().is_some_and(|s| s.len() > 200)
+        || (action.op == "coefficient" && action.model_id.as_ref().is_none_or(|s| s.is_empty())) {
+        return Err("invalid_request");
+    }
+    let parts: Vec<_> = action.value.split('.').collect();
+    if parts.len() > 2 || parts.iter().any(|s| s.is_empty() || !s.bytes().all(|c| c.is_ascii_digit()))
+        || action.value.len() > 128 || parts.get(1).is_some_and(|s| s.len() > 12) { return Err("invalid_request"); }
+    let whole = parts[0].trim_start_matches('0');
+    if whole.len() > 13 || (whole.len() == 13 && (whole > "1000000000000" || parts.get(1).is_some_and(|s| s.bytes().any(|c| c != b'0')))) {
+        return Err("invalid_request");
+    }
+    Ok(())
+}
+#[tauri::command]
+pub async fn ai_usage_configure(action: UsageAction, window: tauri::WebviewWindow, state: tauri::State<'_, Backend>) -> Result<Value, &'static str> {
+    verify_action_window(&window)?;
+    validate_usage(&action)?;
+    request_backend_timeout("POST", "/internal/ai/usage/configure", serde_json::to_string(&action).map_err(|_| "invalid_request")?, state, 10).await
+}
+#[tauri::command]
+pub async fn ai_usage_get(since: Option<String>, until: Option<String>, window: tauri::WebviewWindow, state: tauri::State<'_, Backend>) -> Result<Value, &'static str> {
+    verify_action_window(&window)?;
+    let mut path = String::from("/internal/ai/usage");
+    for (name, value) in [("since", since), ("until", until)] {
+        if let Some(value) = value {
+            if value.len() > 40 || value.is_empty() || !value.bytes().all(|c| c.is_ascii_digit() || b"-:TtZz.+".contains(&c)) { return Err("invalid_time_range"); }
+            path.push(if path.contains('?') { '&' } else { '?' });
+            path.push_str(name); path.push('='); path.push_str(&value.replace('+', "%2B"));
+        }
+    }
+    request_backend_timeout("GET", &path, String::new(), state, 10).await
+}
+#[cfg(test)]
+mod usage_tests {
+    use super::*;
+    #[test]
+    fn voice_units_are_explicit_and_do_not_accept_tokens() {
+        for (unit, basis, op, valid) in [
+            (Some("credits"), Some("billed_character"), "coefficient", true),
+            (Some("provider_unit"), Some("sent_character"), "coefficient", true),
+            (Some("tokens"), Some("sent_character"), "coefficient", false),
+            (Some("credits"), Some("tokens"), "coefficient", false),
+            (None, None, "balance", false),
+            (Some("credits"), None, "coefficient", false),
+            (Some("credits"), None, "top_up", false),
+        ] {
+            let a = UsageAction { domain: Some("voice".into()), unit: unit.map(String::from), basis: basis.map(String::from),
+                op: op.into(), provider_id: "existing".into(), model_id: Some("model".into()), value: "0.000000000001".into() };
+            assert_eq!(validate_usage(&a).is_ok(), valid);
+        }
+    }
+    #[test]
+    fn usage_actions_are_decimal_strings_and_allowlisted() {
+        for value in ["0", "0.000000000001", "1000000000000", "0001.20"] {
+            let a = UsageAction { domain: None, unit: None, basis: None, op: "balance".into(), provider_id: "synthetic".into(), model_id: None, value: value.into() };
+            assert!(validate_usage(&a).is_ok());
+        }
+        for value in ["-1", "1e3", "NaN", "1,2", "1.0000000000001", "1000000000000.1", "", ".1"] {
+            let a = UsageAction { domain: None, unit: None, basis: None, op: "balance".into(), provider_id: "synthetic".into(), model_id: None, value: value.into() };
+            assert!(validate_usage(&a).is_err());
+        }
+        for a in [json!({"op":"balance","provider_id":"x","value":1}), json!({"op":"balance","provider_id":"x","value":"1","url":"https://invalid"})] {
+            assert!(serde_json::from_value::<UsageAction>(a).is_err());
+        }
+        let a = UsageAction { domain: None, unit: None, basis: None, op: "proxy".into(), provider_id: "x".into(), model_id: None, value: "1".into() };
+        assert!(validate_usage(&a).is_err());
+    }
+}

@@ -140,8 +140,8 @@ def test_real_discord_handler_does_not_dispatch_actions(harness, monkeypatch, so
     grant(client)
     monkeypatch.setattr(provider, "chat", lambda payload: {"status": "ok", "text": "открой блокнот"})
     response = client.post("/internal/discord/message", headers=RELAY, json={
-        "user_id": "123456789012345678", "server_id": "223456789012345678",
-        "channel_id": "323456789012345678", "display_name": "Owner",
+        "user_id": "900000000000000001", "server_id": "900000000000000002",
+        "channel_id": "900000000000000003", "display_name": "Owner",
         "content": "открой блокнот", "model_id": "test-model", "source": source})
     assert response.status_code == 200
     assert response.json()["text"] == "открой блокнот"

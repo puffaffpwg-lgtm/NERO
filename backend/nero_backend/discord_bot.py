@@ -347,6 +347,7 @@ async def run(*, read_activation_updates: bool = False):
     automatic_memory_url = relay_url.rsplit("/", 1)[0] + "/memory/automatic"
     server_memory_url = relay_url.rsplit("/", 1)[0] + "/memory/server"
     episode_memory_url = relay_url.rsplit("/", 1)[0] + "/memory/episodes"
+    history_url = relay_url.rsplit("/", 1)[0] + "/history"
     speech_url = os.environ["NERO_RELAY_SPEECH_URL"]
     relay_token = os.environ["NERO_RELAY_TOKEN"]
     model_id = os.environ["NERO_MODEL_ID"]
@@ -596,7 +597,7 @@ async def run(*, read_activation_updates: bool = False):
         dialogue = dialogues[guild_id]
         while guild_id in channels:
             try:
-                user_id, text, channel_id, acknowledgement, ticket, previous = await asyncio.wait_for(queue.get(), timeout=1)
+                user_id, text, channel_id, acknowledgement, ticket = await asyncio.wait_for(queue.get(), timeout=1)
                 working_guilds.add(guild_id)
                 diagnostics[guild_id]["ai_requested"] += 1
                 last_stage[guild_id] = "запрос к AI"
@@ -610,8 +611,8 @@ async def run(*, read_activation_updates: bool = False):
                     "display_name": await voice_display_name(guild, user_id),
                     "content": text, "model_id": model_id, "personality_style": style,
                 }
-                if previous is not None:
-                    payload["voice_previous"] = previous
+                # The Desktop gateway selects accepted recent turns by participant/channel.
+                # Activation tickets and their 15s window never own conversation history.
                 result = await relay(payload)
                 if generation != generations.get(guild_id, 0) or result.get("status") != "ok":
                     diagnostics[guild_id]["ai_failed"] += 1
@@ -645,8 +646,7 @@ async def run(*, read_activation_updates: bool = False):
                         break
                 else:
                     if chunks and str(channels[guild_id].channel.id) == channel_id and not result.get("private_text"):
-                        dialogue.complete(ticket, loop.time(), dialogue_settings,
-                                          {"user": text[:1200], "assistant": answer[:1200]})
+                        dialogue.complete(ticket, loop.time(), dialogue_settings)
             except asyncio.TimeoutError:
                 continue
             except (httpx.HTTPError, ValueError, discord.DiscordException, OSError):
@@ -729,11 +729,10 @@ async def run(*, read_activation_updates: bool = False):
             state.tasks.add(acknowledgement)
             acknowledgement.add_done_callback(state.tasks.discard)
             diagnostics[guild_id]["cue_queued"] += 1
-        previous = dialogue.context if available and dialogue.owner == owner else None
         if command is None and available and loop.time() >= dialogue.deadline:
             diagnostics[guild_id]["dialogue_late_stt"] += 1
         ticket = dialogue.begin(owner)
-        queue.put_nowait((user_id, text if command is None else command or "Привет!", channel_id, acknowledgement, ticket, previous))
+        queue.put_nowait((user_id, text if command is None else command or "Привет!", channel_id, acknowledgement, ticket))
         diagnostics[guild_id]["queued"] += 1
 
     async def recognize_segments(guild_id: int):
@@ -1096,6 +1095,39 @@ async def run(*, read_activation_updates: bool = False):
         except (httpx.HTTPError, ValueError):
             text = "Не удалось изменить согласие. Проверьте NERO Desktop."
         await interaction.followup.send(text, ephemeral=True)
+
+    @voice_commands.command(name="history", description="Отдельное согласие на текстовую историю: сначала status, затем enable с confirm")
+    @app_commands.describe(source="Text: текущий текстовый канал; Voice: ваш текущий голосовой канал",
+                           confirm="True подтверждает прочитанные правила хранения и передачи выбранному LLM",
+                           all_scopes="Только status/disable/clear: все ваши Discord-области, включая недоступные каналы")
+    async def nero_history(
+        interaction: discord.Interaction,
+        action: Literal["status", "enable", "disable", "clear"] = "status",
+        source: Literal["discord_text", "discord_voice"] = "discord_text",
+        confirm: bool = False,
+        all_scopes: bool = False,
+    ):
+        await interaction.response.defer(ephemeral=True)
+        channel_id = interaction.channel_id
+        if all_scopes and action == "enable":
+            await interaction.followup.send("Включение разрешено только для выбранного канала: all_scopes:False.", ephemeral=True)
+            return
+        if source == "discord_voice" and not all_scopes:
+            voice = getattr(interaction.user, "voice", None)
+            channel = getattr(voice, "channel", None)
+            if interaction.guild_id is None or channel is None:
+                await interaction.followup.send("Для Voice войдите в нужный голосовой канал сервера. Для Text выбран текущий текстовый канал.", ephemeral=True)
+                return
+            channel_id = channel.id
+        try:
+            result = await post_relay(history_url, {**actor_payload(interaction.user),
+                "server_id": str(interaction.guild_id) if interaction.guild_id else None,
+                "channel_id": str(channel_id), "source": "discord_text" if all_scopes else source,
+                "action": action, "confirm": confirm, "all_scopes": all_scopes})
+            text = result.get("text") or "История недоступна. Согласие не подтверждено."
+        except (httpx.HTTPError, ValueError):
+            text = "Не удалось проверить историю. Проверьте NERO Desktop."
+        await interaction.followup.send(text[:1950], ephemeral=True, allowed_mentions=discord.AllowedMentions.none())
 
     @voice_commands.command(name="auto-memory", description="Отдельное согласие на автоматическое запоминание")
     async def nero_auto_memory(interaction: discord.Interaction, enabled: bool):

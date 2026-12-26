@@ -15,7 +15,7 @@ from typing import Literal
 from nero_backend.ai_adapters import Adapter, AdapterError, normalize_base_url, origin, credential_scope, looks_like_secret
 
 router = APIRouter(prefix="/internal/ai")
-TASKS = {"dialogue", "memory", "speech", "image_generation", "image_edit", "vision"}
+TASKS = {"dialogue", "simple_dialogue", "memory", "speech", "image_generation", "image_edit", "vision"}
 FUTURE = {"image_generation", "image_edit", "vision"}
 ID = re.compile(r"p_[a-f0-9]{32}")
 
@@ -55,9 +55,10 @@ class ManageAction(Strict):
     provider_id: str | None = Field(default=None, max_length=50)
     revision: int | None = Field(default=None, ge=1)
     profile: ProviderDraft | None = None
-    task: Literal["dialogue", "memory", "speech", "image_generation", "image_edit", "vision"] | None = None
+    task: Literal["dialogue", "simple_dialogue", "memory", "speech", "image_generation", "image_edit", "vision"] | None = None
     model_id: str = Field(default="", max_length=200)
     voice_id: str = Field(default="", max_length=200)
+    context_tokens: int | None = Field(default=None, ge=1025, le=10_000_000)
     capability: Literal["chat", "streaming", "tools", "vision", "tts"] = "chat"
     confirmed: bool = False
     legacy: dict[str, str] | None = None
@@ -82,6 +83,10 @@ class Registry:
     def __init__(self, path):
         from nero_backend.memory_jobs import MemoryJobs
         self.path = path
+        from nero_backend.usage import Usage
+        self.usage = Usage(self)
+        from nero_backend.voice_usage import VoiceUsage
+        self.voice_usage = VoiceUsage(self)
         self.memory_jobs = MemoryJobs()
         self.adapter_factory = Adapter
         self.tts_factory = None  # Installed by the speech adapter module.
@@ -109,6 +114,12 @@ class Registry:
             """)
             if "route_version" not in {row[1] for row in db.execute("PRAGMA table_info(ai_task_routes)")}:
                 db.execute("ALTER TABLE ai_task_routes ADD COLUMN route_version TEXT")
+
+            if "context_tokens" not in {row[1] for row in db.execute("PRAGMA table_info(ai_task_routes)")}:
+                db.execute("ALTER TABLE ai_task_routes ADD COLUMN context_tokens INTEGER")
+
+        self.usage.initialize()
+        self.voice_usage.initialize()
 
     @staticmethod
     def public(row):
@@ -174,7 +185,7 @@ class Registry:
                 db.execute("DELETE FROM ai_model_catalogs WHERE provider_id=?", (row["id"],))
                 db.execute("UPDATE ai_task_routes SET consent_revision=NULL WHERE provider_id=?", (row["id"],))
             else:
-                db.execute("UPDATE ai_task_routes SET consent_revision=? WHERE provider_id=? AND consent_revision=?", (revision, row["id"], row["revision"]))
+                db.execute("UPDATE ai_task_routes SET consent_revision=? WHERE provider_id=? AND consent_revision=? AND task!='simple_dialogue'", (revision, row["id"], row["revision"]))
                 db.execute("UPDATE ai_model_checks SET revision=? WHERE provider_id=?", (revision, row["id"]))
                 db.execute("UPDATE ai_model_catalogs SET revision=? WHERE provider_id=?", (revision, row["id"]))
 
@@ -262,6 +273,14 @@ class Registry:
     def probe(self, action):
         row = self.get(action.provider_id, action.revision)
         config = json.loads(row["config"])
+        with self.usage.scope(row["id"], action.model_id, "probe", "desktop", not self.is_cloud(config)):
+            from nero_backend.voice_usage import scope
+            with scope(self.voice_usage, row["id"], task="probe"):
+                return self._probe(action)
+
+    def _probe(self, action):
+        row = self.get(action.provider_id, action.revision)
+        config = json.loads(row["config"])
         if not action.confirmed:
             raise AdapterError("probe_confirmation_required")
         self.network(row, True)
@@ -306,6 +325,10 @@ class Registry:
             raise AdapterError("unsupported")
         row = self.get(action.provider_id, action.revision)
         config = json.loads(row["config"])
+        if action.task == "simple_dialogue":
+            self.resolve("dialogue")  # An explicitly disabled primary is not bypassed.
+            if not row["legacy"] and self.is_cloud(config) and not row["key_origin"]:
+                raise AdapterError("key_unavailable")
         if action.task == "speech":
             if not config.get("tts_protocol") and row["legacy"] not in {"qwen", "elevenlabs", "resellapi"}:
                 raise AdapterError("unsupported")
@@ -321,8 +344,10 @@ class Registry:
                 raise AdapterError("voice_and_model_required")
         elif not action.model_id.strip() or (not config.get("chat_protocol") and row["legacy"] not in {"starimg", "ollama"}):
             raise AdapterError("model_required")
+        if action.task == "speech" and action.context_tokens is not None:
+            raise AdapterError("unsupported")
         with self.connect() as db:
-            db.execute("INSERT OR REPLACE INTO ai_task_routes(task,provider_id,model_id,voice_id,consent_revision,enabled,route_version) VALUES(?,?,?,?,?,1,?)", (action.task, row["id"], action.model_id, action.voice_id, row["revision"], uuid.uuid4().hex))
+            db.execute("INSERT OR REPLACE INTO ai_task_routes(task,provider_id,model_id,voice_id,consent_revision,enabled,route_version,context_tokens) VALUES(?,?,?,?,?,1,?,?)", (action.task, row["id"], action.model_id, action.voice_id, row["revision"], uuid.uuid4().hex, action.context_tokens))
             db.execute("UPDATE ai_providers SET network_revision=revision WHERE id=? AND revision=?", (row["id"], row["revision"]))
 
     def resolve(self, task):
@@ -365,14 +390,37 @@ class Registry:
                 db.execute("INSERT OR IGNORE INTO ai_task_routes(task,enabled) VALUES('speech',0)")
             db.execute("INSERT INTO ai_registry_meta VALUES('legacy_import_v1','1')")
 
-    def chat(self, payload, task="dialogue", expected_route=None):
-        from nero_backend.provider import chat, prepared_messages
+    def context_window(self, task="dialogue"):
+        # Invalid/disabled routes are reported by chat, never replaced.
+        try:
+            resolved = self.resolve(task)
+        except AdapterError:
+            return None
+        return resolved[1].get("context_tokens") if resolved else None
+
+    def chat(self, payload, task="dialogue", expected_route=None, source="desktop"):
         resolved = self.resolve(task)
+        if resolved:
+            row, route = resolved
+            provider_id, model = row["id"], route["model_id"]
+            local = row["legacy"] == "ollama" or not self.is_cloud(json.loads(row["config"]))
+        else:
+            # Old clients may call before registry import. Attribute without creating a provider.
+            provider_id, model, local = None, payload.model_id, payload.provider == "ollama"
+        with self.usage.scope(provider_id, model, task, source, local):
+            return self._chat(payload, resolved, expected_route)
+
+    def _chat(self, payload, resolved, expected_route=None):
+        from nero_backend.provider import chat, prepared_messages
         if resolved is None:
+            if expected_route is not None and expected_route != ("legacy", None, None):
+                raise AdapterError("configuration_changed")
             return chat(payload)
         row, route = resolved
         if expected_route is not None and (row["id"], row["revision"], route["route_version"]) != expected_route:
             raise AdapterError("configuration_changed")
+        from nero_backend.provider import fit_model_budget
+        payload = fit_model_budget(payload.model_copy(update={"model_id": route["model_id"]}), route.get("context_tokens"))
         self.network(row)
         config = json.loads(row["config"])
         if row["legacy"] in {"starimg", "ollama"}:

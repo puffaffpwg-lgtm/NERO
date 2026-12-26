@@ -8,7 +8,7 @@ import NeroMark from "./NeroMark";
 import PresenceWave from "./PresenceWave";
 import AnimatedReply from "./AnimatedReply";
 import { micVisuals } from "./visualSignals";
-import { ensureProviderMigration, routeProfile } from "./providerRegistry";
+import { ensureProviderMigration, routeProfile, routingReason } from "./providerRegistry";
 import WindowTitlebar from "./WindowTitlebar";
 import InterfaceIcon from "./InterfaceIcon";
 import RuntimeStatus from "./RuntimeStatus";
@@ -98,6 +98,7 @@ function App() {
   const [playbackPhase, setPlaybackPhase] = useState<"idle" | "preparing" | "playing">("idle");
   const [sending, setSending] = useState(false);
   const [chatError, setChatError] = useState("");
+  const [routeNotice, setRouteNotice] = useState("");
   const [memoryReply, setMemoryReply] = useState("");
   const inFlight = useRef(false);
   const consentModel = useRef("");
@@ -407,6 +408,7 @@ function App() {
     suppressSpeech.current = false;
     if (wakeRequested.current && !fromWake) { mic.current?.stop(); setMicMode("idle"); }
     setChatError("");
+    setRouteNotice("");
     setMemoryReply("");
     if (!isTauri()) { setChatError("Откройте Windows-приложение NERO, а не страницу в браузере."); void resumeWake(); return; }
     if (text.length > 8000) { setChatError("Сообщение слишком длинное: максимум 8000 символов."); void resumeWake(); return; }
@@ -459,7 +461,8 @@ function App() {
     void invoke("history_append", { messages: [{ role: "user", content: text }] }).catch(() => {});
     setSending(true);
     try {
-      const result = await invoke<{status: string; text?: string}>("starimg_chat", { provider, modelId, messages: payload });
+      const result = await invoke<{status: string; text?: string; routing_reason?: string}>("starimg_chat", { provider, modelId, messages: payload });
+      setRouteNotice(routingReason(result.routing_reason));
       if (result.status === "ok" && result.text) {
         setReplyStartedAt(performance.now());
         replaceMessages([...messagesRef.current, { role: "nero", text: result.text }]);
@@ -469,6 +472,8 @@ function App() {
         if (!suppressSpeech.current) await speakAnswer(result.text, ticket);
       } else {
         const errors: Record<string, string> = {
+          smart_route_unavailable: "Smart Router: простая модель недоступна или согласие изменилось. Проверьте назначение либо отключите Router в AI-провайдерах. Запрос не перенаправлен.",
+          model_context_too_small: "Окно выбранной модели слишком мало для системных правил и запроса. Увеличьте бюджет в AI-провайдерах.",
           ollama_unavailable: "Ollama недоступна. Запустите Ollama и обновите список моделей.",
           ollama_timeout: "Локальная модель не ответила вовремя. Попробуйте меньшую модель.",
           local_model_required: "Нужна установленная локальная GGUF-модель, не облачная модель Ollama.",
@@ -619,6 +624,7 @@ function App() {
             {sending && <p role="status">Неро отвечает…</p>}
             {speaking && <p role="status">Неро говорит…</p>}
             {chatError && <p role="alert">{chatError}</p>}
+            {routeNotice && !hideConversation && <p className="settings-note" role="status">{routeNotice}</p>}
             {!hideConversation && memoryReply && <p className="memory-reply" role="status">{memoryReply}</p>}
             {voiceError && <p role="alert">{voiceError}</p>}
             {micStatus && <p role="status">{micStatus}</p>}

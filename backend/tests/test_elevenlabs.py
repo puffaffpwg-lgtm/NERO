@@ -10,8 +10,8 @@ from nero_backend import elevenlabs
 HEADERS = {"Authorization": "Bearer " + "a" * 64}
 BODY = {
     "text": "Привет! Я Неро.",
-    "voice_id": "AbCdEfGhIjKlMnOpQrSt",
-    "model_id": "test-model-id",
+    "voice_id": "synthetic-author-default-0",
+    "model_id": "synthetic-author-default-1",
 }
 
 
@@ -35,7 +35,7 @@ def test_fixed_endpoint_and_audio_return(monkeypatch, db_path):
         seen.append(request)
         assert str(request.url) == (
             "https://api.elevenlabs.io/v1/text-to-speech/"
-            "AbCdEfGhIjKlMnOpQrSt?output_format=mp3_44100_128"
+            "synthetic-author-default-0?output_format=mp3_44100_128"
         )
         assert request.headers["xi-api-key"] == "placeholder-key"
         assert request.headers["accept"] == "audio/mpeg"

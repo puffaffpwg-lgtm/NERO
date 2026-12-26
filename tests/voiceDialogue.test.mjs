@@ -1,6 +1,19 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { DesktopDialogue, isFarewell, isFollowup } from "../src/voiceDialogue.ts";
+import { DesktopDialogue, isFarewell, isFollowup, readDialogueSettings } from "../src/voiceDialogue.ts";
+
+test("clean profile requires the name, explicit saved activation settings survive", () => {
+  let saved = null;
+  const previous = globalThis.localStorage;
+  globalThis.localStorage = { getItem: () => saved };
+  try {
+    assert.equal(readDialogueSettings().enabled, false);
+    saved = JSON.stringify({ enabled: true, timeout: 42, speakerOnly: false, repeatCue: true });
+    assert.deepEqual(readDialogueSettings(), { enabled: true, timeout: 42, speakerOnly: false, repeatCue: true });
+    saved = JSON.stringify({ enabled: false });
+    assert.equal(readDialogueSettings().enabled, false);
+  } finally { globalThis.localStorage = previous; }
+});
 
 test("Desktop opens after playback and stale playback cannot reopen after a mode change", () => {
   const d = new DesktopDialogue();

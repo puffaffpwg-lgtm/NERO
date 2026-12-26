@@ -3,6 +3,7 @@ import json
 import re
 
 import httpx
+from nero_backend.voice_usage import attempt, header
 from fastapi import APIRouter
 from fastapi.responses import JSONResponse, Response
 from pydantic import BaseModel, ConfigDict, Field
@@ -77,12 +78,13 @@ def synthesize(payload: SpeechRequest) -> tuple[str, bytes]:
         return "key_unavailable", b""
     try:
         with httpx.Client(timeout=60, follow_redirects=False, trust_env=False) as client:
-            with client.stream(
+            with attempt("elevenlabs_tts", payload.text, payload.model_id) as usage, client.stream(
                 "POST", f"{URL}/{payload.voice_id}",
                 params={"output_format": OUTPUT_FORMAT},
                 headers={"xi-api-key": key, "Accept": "audio/mpeg"},
                 json={"text": payload.text, "model_id": payload.model_id},
             ) as response:
+                header(usage, response)
                 if response.status_code != 200:
                     return provider_failure(response), b""
                 if not response.headers.get("content-type", "").lower().startswith("audio/"):
@@ -94,6 +96,7 @@ def synthesize(payload: SpeechRequest) -> tuple[str, bytes]:
                     audio.extend(chunk)
                 if len(audio) < 100:
                     return "provider_error", b""
+                usage["completed"] = True
                 return "ok", bytes(audio)
     except (httpx.HTTPError, ValueError):
         return "network_or_protocol_error", b""

@@ -41,6 +41,8 @@ pub fn run() {
             backend::stt_model_download,
             backend::backend_retry,
             ai::ai_registry_get,
+            ai::ai_usage_get,
+            ai::ai_usage_configure,
             ai::ai_manage,
             ai::ai_provider_key_save,
             ai::ai_provider_key_delete,

@@ -1,0 +1,7 @@
+{
+  "history_chars": 12000,
+  "history_pairs": 8,
+  "retained_chars": 24000,
+  "retained_pairs": 24,
+  "scopes": 64
+}

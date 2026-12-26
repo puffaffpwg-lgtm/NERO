@@ -4,6 +4,7 @@ import "./Settings.css";
 import SystemPermissions from "./SystemPermissions";
 import UpdateSettings from "./UpdateSettings";
 import ProviderManager from "./ProviderManager";
+import UsageBilling from "./BillingSettings";
 import { activationVolume, desktopAudio, readActivationSettings, saveActivationSettings, type ActivationSettings } from "./activationSound";
 import { readDialogueSettings, saveDialogueSettings, type DialogueSettings } from "./voiceDialogue";
 import { PERSONALITY_STORAGE_KEY, PERSONALITY_STYLES, PersonalityStyle, readPersonalityStyle } from "./personality";
@@ -361,6 +362,7 @@ export default function Settings({ desktopVoiceAvailable, isDesktopVoiceAllowed,
       <h1 id="provider-title">Настройки</h1>
       <UpdateSettings prepare={prepareUpdate} />
       <ProviderManager />
+      <UsageBilling />
       <details className="legacy-settings"><summary>Личность, микрофон и совместимость прежних настроек</summary>
       <p>Существующие значения и ключи сохранены. Явные назначения в AI-провайдерах имеют приоритет; изменение прежнего поля не переключает их автоматически.</p>
       <SystemPermissions />

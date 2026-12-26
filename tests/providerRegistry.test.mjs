@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { legacyMigration, cacheSpeechRoute, routeProfile } from "../src/providerRegistry.ts";
+import { legacyMigration, cacheSpeechRoute, routeProfile, contextWindow } from "../src/providerRegistry.ts";
 
 function storage(initial = {}) {
   const values = new Map(Object.entries(initial));
@@ -48,4 +48,12 @@ test("loopback is labelled local but similar-looking public hosts are cloud", ()
     cacheSpeechRoute({ providers: [{ id: "p", name: "test", revision: 1, base_url: base }], routes: [{ task: "speech", provider_id: "p", enabled: 1 }] }, local);
     assert.equal(JSON.parse(local.getItem("nero.ai.speech.route.v1")).local, expected);
   }
+});
+
+
+test("context window is optional, bounded and never inferred from model IDs", () => {
+  assert.equal(contextWindow(""), null);
+  assert.equal(contextWindow("7500"), 7500);
+  assert.equal(contextWindow("10000000"), 10000000);
+  for (const value of ["0", "1024", "10000001", "1.5", "NaN", "model-128k"]) assert.throws(() => contextWindow(value));
 });

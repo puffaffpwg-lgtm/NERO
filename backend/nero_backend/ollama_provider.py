@@ -63,10 +63,13 @@ def chat(model_id, messages):
             details = read_json(client, "POST", "/api/show", payload={"model": model_id})
             if not is_local(installed) or not is_local(details):
                 return {"status": "local_model_required"}
-            data = read_json(client, "POST", "/api/chat", payload={
-                "model": model_id, "messages": messages, "stream": False,
-                "options": {"num_predict": 1024},
-            })
+            from nero_backend.usage import received
+            with received("ollama", messages, estimate=False) as report:
+                data = read_json(client, "POST", "/api/chat", payload={
+                    "model": model_id, "messages": messages, "stream": False,
+                    "options": {"num_predict": 1024},
+                })
+                report(data, complete=True)
         message = data.get("message")
         text = message.get("content") if isinstance(message, dict) else None
         if not isinstance(text, str) or not text.strip() or len(text) > 32000:

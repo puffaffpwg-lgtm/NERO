@@ -2,6 +2,8 @@
 import re
 import time
 
+from nero_backend.voice_usage import attempt, header, scope
+
 import httpx
 from fastapi import APIRouter, Request, Response
 from fastapi.responses import JSONResponse
@@ -55,7 +57,8 @@ class SpeechAdapter:
         headers.update(host_headers)
         try:
             with self.client_factory() as client:
-                with client.stream("POST", url, json=body, headers=headers, extensions=extensions, follow_redirects=False) as response:
+                with attempt(self.protocol, text, model) as usage, client.stream("POST", url, json=body, headers=headers, extensions=extensions, follow_redirects=False) as response:
+                    header(usage, response, self.protocol == "elevenlabs_tts" and self.base_url == "https://api.elevenlabs.io/v1")
                     _check(response)
                     if response.headers.get("content-type", "").split(";")[0] not in {"audio/mpeg", "audio/mp3", "application/octet-stream"}:
                         raise AdapterError("invalid_audio")
@@ -69,6 +72,7 @@ class SpeechAdapter:
                             raise AdapterError("audio_too_large")
                     if len(audio) < 100 or not (audio[:3] == b"ID3" or audio[0] == 255 and audio[1] & 224 == 224):
                         raise AdapterError("invalid_audio")
+                    usage["completed"] = True
                     return bytes(audio)
         except httpx.TimeoutException:
             raise AdapterError("timeout") from None
@@ -77,8 +81,15 @@ class SpeechAdapter:
 
 
 def configured_speech(registry, text, expected_provider=None, route_token=None):
-    from nero_backend import elevenlabs, resellapi
+    from nero_backend.voice_usage import active
     resolved = registry.resolve("speech")
+    context = active.get()
+    with scope(registry.voice_usage, resolved[0]["id"] if resolved else None, context[2] if context else "desktop"):
+        return _configured_speech(registry, text, expected_provider, route_token, resolved)
+
+
+def _configured_speech(registry, text, expected_provider, route_token, resolved):
+    from nero_backend import elevenlabs, resellapi
     if resolved is None:
         raise AdapterError("legacy_route")
     row, route = resolved

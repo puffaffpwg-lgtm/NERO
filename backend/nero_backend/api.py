@@ -12,7 +12,7 @@ from starlette.concurrency import run_in_threadpool
 from nero_backend.health import HealthResponse, ReadinessResponse
 from nero_backend.identity import LOCAL_PROFILE, ConversationIdentity, DiscordActor, DiscordId, LinkClaim, LinkConfirmation
 from nero_backend.memory import handle_command, personal_discord_fact, safe_fact
-from nero_backend.social_memory import PUBLIC_KINDS, matching_notes, memory_context, memory_summary, note_key, now, scope_for_guild, valid_note
+from nero_backend.social_memory import PUBLIC_KINDS, matching_notes, memory_summary, note_key, now, scope_for_guild, valid_note
 
 
 router = APIRouter()
@@ -97,6 +97,23 @@ class DiscordResponse(BaseModel):
     subject_id: str | None = None
     account_id: str | None = None
     private_text: str | None = None
+
+
+class DiscordHistoryOperation(DiscordActor):
+    server_id: DiscordId | Literal["dm"] | None = None
+    channel_id: DiscordId
+    source: Literal["discord_text", "discord_voice"]
+    action: Literal["status", "enable", "disable", "clear"] = "status"
+    confirm: bool = False
+    all_scopes: bool = False
+
+    @model_validator(mode="after")
+    def voice_requires_guild(self):
+        if self.all_scopes and self.action == "enable":
+            raise ValueError("Enable requires an exact scope")
+        if self.source == "discord_voice" and self.server_id in (None, "dm"):
+            raise ValueError("Discord voice requires a guild")
+        return self
 
 
 class MemoryCommand(BaseModel):
@@ -355,6 +372,37 @@ async def discord_automatic_memory(payload: DiscordConsent, request: Request, re
     return {"enabled": payload.enabled, "consent_required": False}
 
 
+@desktop_router.post("/internal/discord/history")
+async def discord_history(payload: DiscordHistoryOperation, request: Request, response: Response):
+    from nero_backend.discord_history import scope_for, RULES
+    response.headers["Cache-Control"] = "no-store"
+    store = request.app.state.store
+    identity = ConversationIdentity.discord(payload, payload.source,
+        None if payload.server_id in (None, "dm") else payload.server_id, payload.channel_id, None)
+    disk_scope = scope_for(identity)
+    confirmation_required = payload.action == "enable" and payload.confirm is not True
+    action = "status" if confirmation_required else payload.action
+    state = (store.manage_all_discord_history(disk_scope, action) if payload.all_scopes else
+             store.manage_discord_history(disk_scope, action, confirmed=payload.confirm))
+    if action != "status":
+        if payload.all_scopes:
+            epochs = request.app.state.discord_history_epochs
+            epochs[payload.user_id] = epochs.get(payload.user_id, 0) + 1
+            for scope in list(request.app.state.recent_context.scopes):
+                if scope[3] == payload.user_id:
+                    request.app.state.recent_context.scopes.pop(scope, None)
+        else:
+            for private in (False, True):
+                request.app.state.recent_context.scopes.pop((payload.source, identity.guild_id, payload.channel_id, payload.user_id, private), None)
+    label = "включена" if state["enabled"] else "выключена"
+    prefix = "Прочтите правила и подтвердите confirm:True. " if confirmation_required else ""
+    area = ("все ваши Discord-области" if payload.all_scopes else
+            f"{payload.source}, сервер {disk_scope[1]}, канал {payload.channel_id}, только вы")
+    return {**state, "confirmation_required": confirmation_required,
+            "text": f"{prefix}История {label}; сохранено пар: {state['pairs']}. "
+                    f"Область: {area}.\n{RULES}"}
+
+
 def _notes_list(rows, query: str | None, kinds: set[str]) -> str:
     if query:
         rows = matching_notes(rows, query, kinds)
@@ -454,15 +502,30 @@ async def discord_message(payload: DiscordMessage, request: Request, response: R
             return DiscordResponse(status="ok", private_text="Для продолжения темы включите память через /nero memory-consent.", **context)
         if not matching_notes(store.memories(*identity.memory_scope), payload.episode_topic, {"episode"}, title_only=True):
             return DiscordResponse(status="ok", private_text="В этой области нет личного эпизода с такой темой.", **context)
-    memories, guidance = memory_context(store, identity, payload.episode_topic or payload.content,
-                                        room=36_000 - len(system) - len(payload.content) - 400,
-                                        private=payload.episode_topic is not None)
-    if guidance:
-        system += "\n" + guidance
-    previous = []
-    if payload.voice_previous is not None:
-        previous = [ChatMessage(role="user", content=payload.voice_previous.user),
-                    ChatMessage(role="assistant", content=payload.voice_previous.assistant)]
+    # Audience is part of the scope: a private episode reply must never seed voice/public text.
+    scope = (payload.source, identity.guild_id, payload.channel_id, identity.user_id,
+             payload.episode_topic is not None)
+    recent = request.app.state.recent_context
+    from nero_backend.discord_history import scope_for
+    disk_scope = scope_for(identity)
+    history_state = store.discord_history_state(disk_scope)
+    history_epoch = request.app.state.discord_history_epochs.get(identity.user_id, 0)
+    from nero_backend.context_engine import retrieve, RetrievalConsent, wire_size, input_budget
+    from nero_backend.smart_router import for_request, has_pairs
+    selected_registry = for_request(request.app.state.ai_registry, payload.content,
+        has_history=lambda: bool(recent.scopes.get(scope)) or has_pairs(store.discord_history_pairs(disk_scope)),
+        force_main=payload.episode_topic is not None)
+    remaining = input_budget(selected_registry.context_window()) - wire_size([{"role": "system", "content": system},
+                                           {"role": "user", "content": payload.content}]) - 1024
+    retrieved = retrieve(store, identity, payload.episode_topic or payload.content,
+                         consent=RetrievalConsent(), budget=remaining,
+                         pairs=recent.scopes.get(scope, ()), private=payload.episode_topic is not None)
+    memories = retrieved.facts
+    if retrieved.guidance:
+        system += "\n" + retrieved.guidance
+    pairs = retrieved.pairs
+    previous = [ChatMessage(role=role, content=text) for pair in pairs
+                for role, text in zip(("user", "assistant"), pair)]
     result = await run_in_threadpool(chat_with_automatic_memory, ChatRequest(
         model_id=payload.model_id,
         messages=[
@@ -471,13 +534,23 @@ async def discord_message(payload: DiscordMessage, request: Request, response: R
             ChatMessage(role="user", content=payload.content),
         ],
         memories=memories,
-    ), store, identity, payload.content if payload.episode_topic is None else "", request.app.state.ai_registry)
+    ), store, identity, payload.content if payload.episode_topic is None else "", selected_registry)
     if result.get("status") == "ok":
         if payload.episode_topic is not None:
             return DiscordResponse(status="ok", private_text=result["text"], **context)
+        # A disable/clear (even followed by enable) revokes an in-flight turn.
+        if (store.discord_history_state(disk_scope) == history_state
+                and request.app.state.discord_history_epochs.get(identity.user_id, 0) == history_epoch):
+            if history_state[0]:
+                store.append_discord_pair(disk_scope, payload.content, result["text"], history_state[1])
+            recent.accept(scope, payload.content, result["text"])
         return DiscordResponse(status="ok", text=result["text"], **context)
+    if result.get("status") == "smart_route_unavailable":
+        return DiscordResponse(status="ok", private_text="Smart Router: выбранная простая модель недоступна или её согласие изменилось. Проверьте назначение либо отключите Router в AI-провайдерах. Запрос не перенаправлен.", **context)
     if result.get("status") in {"key_unavailable", "network_or_protocol_error"}:
         return DiscordResponse(status="desktop_offline", **context)
+    if result.get("status") == "model_context_too_small":
+        return DiscordResponse(status="ok", private_text="Окно выбранной модели слишком мало для системных правил и текущего запроса. Увеличьте бюджет модели в AI-провайдерах.", **context)
     return DiscordResponse(status="provider_error", **context)
 
 

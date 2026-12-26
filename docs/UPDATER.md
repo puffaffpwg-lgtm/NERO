@@ -1,4 +1,4 @@
-# Signed Alpha updates
+# Signed Alpha updates (not published)
 
 Official Rust and JS updater pinned to 2.14.1 (MIT OR Apache-2.0).
 Exact dependency declarations: packaging/updater-dependencies.json; Cargo.lock
@@ -12,7 +12,7 @@ Settings -> Updates NERO -> Check -> review version/notes -> Update.
 Check is manual. HTTPS channel is fixed to
 https://raw.githubusercontent.com/puffaffpwg-lgtm/NERO/updates/alpha.json .
 This is a dedicated channel branch, not GitHub latest (which excludes prerelease).
-The channel is public; an HTTP 404 is a visible recoverable check error.
+It has not been published: 404 is a visible recoverable check error.
 
 Stop Discord through its existing control after playback completes first. The
 updater conservatively refuses any running bot because cross-process speech
@@ -45,7 +45,8 @@ his build shell/CI only (never commit .env or log environment contents):
 - Upload artifacts first, verify public bytes/signature, update alpha.json last.
   requireSignedVersion=true and allowDowngrades=false remain mandatory.
 
-This is updater signing, separate from Windows Authenticode. Published Alpha releases use an owner-supplied signing key.
+This is updater signing, separate from Windows Authenticode. No key generation,
+production signing, manifest publication or release replacement was performed.
 The current installed 0.1.0 lacks updater: ONE manual install of the new updater-
 enabled build is necessary. Subsequent versions can update from the button.
 
@@ -67,7 +68,7 @@ Live update/installer, invalid-signature runtime and GUI acceptance are pending;
 compilation and offline regressions do not prove these flows.
 Official reference: https://v2.tauri.app/plugin/updater/ .
 
-## Prepared release 0.1.1-alpha.1
+## Prepared local candidate 0.2.0-alpha.1
 
 From the project directory in interactive PowerShell 7:
 
@@ -82,9 +83,10 @@ logging. A password necessarily exists briefly in child process memory.
 The existing release:windows pipeline rebuilds public UI, freezes backend/STT,
 regenerates Rust/Python/JS notices (including updater), then builds signed NSIS
 update artifacts. Runtime resources remain an explicit runtime/ bundle, not the
-project/key directory. No signing was run during preparation.
+project/key directory. The owner built this candidate with updater signing; publication remains pending.
 
 Expected installer and detached signature:
-`src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/NERO_0.1.1-alpha.2_x64-setup.exe`
+`src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis/NERO_0.2.0-alpha.1_x64-setup.exe`
 and the adjacent `.exe.sig`. Confirm actual output names in the build log.
-Verify artifact/notice/source closure before publishing a prerelease. Live upgrade acceptance remains mandatory before stable publication. No secrets belong in the manifest.
+Do not publish until artifact/notice/source closure scans and upgrade acceptance
+are repeated for these newly built binaries. No secrets belong in the manifest.

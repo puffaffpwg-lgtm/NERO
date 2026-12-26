@@ -17,12 +17,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--destination", default="release-artifacts/audio-only")
     args = parser.parse_args()
-    output = ROOT / args.destination / "NERO_0.1.0_sources.zip"
+    version = json.loads((ROOT / "package.json").read_text())["version"]
+    output = ROOT / args.destination / f"NERO_{version}_sources.zip"
     if output.exists():
         raise FileExistsError("Preserve existing source companion; choose a new candidate before replacing it")
     output.parent.mkdir(parents=True, exist_ok=True)
-    texts = ["LICENSE", "docs/ALPHA_FINAL_VERIFICATION.md", "docs/AUDIO_RUNTIME_BUILD.md", "scripts/build-audio-runtime.py", "scripts/build-discord-opus.ps1", "scripts/build-audio-runtime.sh",
+    texts = ["LICENSE", "docs/RELEASE_0_2_0_ALPHA_1.md", "docs/AUDIO_RUNTIME_BUILD.md", "scripts/build-audio-runtime.py", "scripts/build-discord-opus.ps1", "scripts/build-audio-runtime.sh",
              "scripts/build-runtimes.py", "scripts/prepare-release.py", "packaging/runtime.spec", "packaging/backend_entry.py",
+             "packaging/updater-dependencies.json", "docs/UPDATER.md", "package.json", "package-lock.json",
+             "src-tauri/Cargo.toml", "src-tauri/Cargo.lock", "src-tauri/tauri.conf.json",
              "scripts/collect-release-notices.py", "scripts/assemble-audio-sources.py", "packaging/hooks/hook-imageio_ffmpeg.py", "packaging/license-sources.json",
              "packaging/stt_entry.py", "packaging/audio-runtime.json", "packaging/audio-toolchain.json", "packaging/audio-source-closure.json",
              "packaging/audio-pyav-bootstrap.patch", "packaging/build-tools.lock", "packaging/sources.json", "backend/requirements.lock",

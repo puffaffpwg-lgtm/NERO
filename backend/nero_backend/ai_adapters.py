@@ -185,7 +185,7 @@ def parse_result(protocol, data):
         raise AdapterError("invalid_response") from None
 
 
-def parse_stream(protocol, response):
+def parse_stream(protocol, response, report=None):
     pieces, done, stopped = [], False, False
     text_length = 0
     def append(text):
@@ -206,7 +206,23 @@ def parse_stream(protocol, response):
                 done = True
                 break
             data = json.loads(raw)
-            if not isinstance(data, dict) or data.get("error") or data.get("type") in {"error", "response.failed", "response.incomplete"}:
+            if not isinstance(data, dict):
+                raise ValueError()
+            if report is not None:
+                if protocol == "anthropic":
+                    if data.get("type") == "message_start":
+                        initial = data.get("message", {}).get("usage")
+                        if isinstance(initial, dict):
+                            # The initial output count does not confirm the final
+                            # output of an interrupted stream.
+                            report({"usage": {k: v for k, v in initial.items() if k != "output_tokens"}})
+                    else:
+                        report(data)
+                elif protocol == "responses" and data.get("type") in {"response.completed", "response.failed", "response.incomplete"}:
+                    report(data.get("response"))
+                elif protocol == "chat_completions" and "usage" in data:
+                    report(data)
+            if data.get("error") or data.get("type") in {"error", "response.failed", "response.incomplete"}:
                 raise ValueError()
             if protocol == "chat_completions":
                 for choice in data.get("choices", []):
@@ -256,6 +272,8 @@ def build_payload(protocol, model, messages, *, stream=False, probe=None):
     body = {"model": model, "stream": stream}
     if protocol == "chat_completions":
         body.update(messages=messages, max_tokens=1024)
+        if stream:
+            body["stream_options"] = {"include_usage": True}
     elif protocol == "responses":
         body.update(input=[m for m in messages if m["role"] != "system"], instructions=system, max_output_tokens=1024, store=False)
     else:
@@ -299,18 +317,36 @@ class Adapter:
                 method = "GET" if messages is None else "POST"
                 path = "/models" if messages is None else ENDPOINTS[self.protocol]
                 kwargs = {} if messages is None else {"json": build_payload(self.protocol, model, messages, stream=stream, probe=probe)}
-                with client.stream(method, destination + path, headers=headers, extensions=extensions, follow_redirects=False, **kwargs) as response:
-                    _check(response)
-                    if messages is None:
+                from contextlib import nullcontext
+                from nero_backend.usage import received
+                observation = received(self.protocol, messages, estimate=not probe) if messages is not None else nullcontext()
+                with observation as report:
+                    with client.stream(method, destination + path, headers=headers, extensions=extensions, follow_redirects=False, **kwargs) as response:
+                        if messages is not None:
+                            if response.status_code != 200:
+                                try:
+                                    report(_json(response))
+                                except AdapterError:
+                                    pass
+                                _check(response)
+                            if stream:
+                                result = parse_stream(self.protocol, response, report)
+                            else:
+                                data = _json(response)
+                                report(data)
+                                result = parse_result(self.protocol, data)
+                            report(text=result["text"] if not result["tools"] else None, complete=True)
+                            if key and key in json.dumps(result, ensure_ascii=False):
+                                raise AdapterError("invalid_response")
+                            return result
+                        _check(response)
                         items = _json(response).get("data")
                         if not isinstance(items, list):
                             raise AdapterError("catalog_unavailable")
                         result = {"models": sorted({item["id"] for item in items[:2000] if isinstance(item, dict) and isinstance(item.get("id"), str) and 0 < len(item["id"]) <= 200 and item["id"] == item["id"].strip() and not any(ord(c) < 32 or ord(c) == 127 for c in item["id"]) and not looks_like_secret(item["id"])})}
-                    else:
-                        result = parse_stream(self.protocol, response) if stream else parse_result(self.protocol, _json(response))
-                    if key and key in json.dumps(result, ensure_ascii=False):
-                        raise AdapterError("invalid_response")
-                    return result
+                        if key and key in json.dumps(result, ensure_ascii=False):
+                            raise AdapterError("invalid_response")
+                        return result
         except httpx.TimeoutException:
             raise AdapterError("timeout") from None
         except (httpx.HTTPError, UnicodeError):

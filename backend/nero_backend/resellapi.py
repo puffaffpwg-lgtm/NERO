@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from uuid import uuid4
 
 import httpx
+from nero_backend.voice_usage import attempt
 from fastapi import APIRouter
 from fastapi.responses import JSONResponse, Response
 from pydantic import BaseModel, ConfigDict, Field
@@ -89,7 +90,7 @@ def synthesize(payload: SpeechRequest, *, api_key: str | None = None) -> tuple[s
     # the job may already have been created and charged.
     job_key = f"nero-voice-{uuid4().hex}"
     try:
-        with httpx.Client(timeout=20, follow_redirects=False, trust_env=False) as client:
+        with httpx.Client(timeout=20, follow_redirects=False, trust_env=False) as client, attempt("resellapi_jobs", payload.text, payload.model_id) as usage:
             with client.stream("POST", JOBS, headers={**headers, "Idempotency-Key": job_key}, json=body) as created:
                 if created.status_code not in (200, 201, 202):
                     return _error(created), b""
@@ -128,6 +129,7 @@ def synthesize(payload: SpeechRequest, *, api_key: str | None = None) -> tuple[s
                             (audio[0] == 0xff and audio[1] & 0xe0 == 0xe0)
                         ):
                             return "invalid_audio", b""
+                        usage["completed"] = True
                         return "ok", bytes(audio)
                 if state == "failed":
                     return "job_failed", b""
